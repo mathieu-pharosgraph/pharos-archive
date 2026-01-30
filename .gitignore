@@ -1,0 +1,31 @@
+# Whitelist: only track code files
+*
+!*/
+!**/*.py
+!**/*.sh
+!**/*.yaml
+!**/*.yml
+!**/*.md
+!**/*.txt
+!**/*.json
+!**/*.xml
+!**/*.toml
+!**/*.cfg
+!**/*.ini
+!**/*.env.example
+!.gitignore
+
+# Always ignore
+__pycache__/
+*.pyc
+.DS_Store
+*.parquet
+*.csv
+*.jsonl
+*.pkl
+*.zip
+*.tar.gz
+.env
+node_modules/
+.venv/
+venv/

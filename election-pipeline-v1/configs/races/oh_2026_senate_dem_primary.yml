@@ -1,0 +1,200 @@
+id: oh_2026_senate_dem_primary
+label: OH 2026 Democratic Senate Primary
+state: OH
+context: In the context of the 2026 Senate race in Ohio for the U.S. Senate special
+  election (for the remainder of JD Vance's term) features incumbent Sen. Jon Husted
+  (R).  This is the Democratic primary for this race.
+candidates:
+- Sherrod Brown
+- Ron Kincaid
+- Lynnea Lau
+- Chris Volpe
+default candidates:
+- Sherrod Brown
+candidate_parties:
+  Sherrod Brown: DEM
+  Ron Kincaid: DEM
+  Lynnea Lau: DEM
+  Chris Volpe: DEM
+candidate_photos:
+  Sherrod Brown: https://en.wikipedia.org/wiki/Sherrod_Brown#/media/File:Sherrod_Brown_117th_Congress_(2).jpg
+  Ron Kincaid: https://kincaidforsenate.com/wp-content/uploads/2025/08/KincaidPic2-1.jpg
+  Lynnea Lau: https://scontent-cdg4-1.xx.fbcdn.net/v/t39.30808-6/501008435_1440306490498394_251522960730060100_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=Ip99Gu5g-bAQ7kNvwFNZomd&_nc_oc=AdnoR-o68GWD_Uacw7DurdjfTqoK4YXzsLlc4WnJLaxkTvIvIjzX0bqrTiDZim6epkUzY1IMKR1AWzPihCgnDemF&_nc_zt=23&_nc_ht=scontent-cdg4-1.xx&_nc_gid=XfgL2VXoDaHRzjIOnQKq4Q&oh=00_AflcUatP96WbHDJXAe4nGTFKAk46tTTCDL7zrwnF6TqpFA&oe=6938C47F
+  Chris Volpe: https://www.nbc4i.com/wp-content/uploads/sites/18/2025/09/Chris-Volpe_Featured.png?w=876
+issues_20:
+- Economy, inflation, cost of living
+- Threats to democracy and elections
+- Housing affordability and cost of rent
+- Healthcare and insurance
+- Jobs, wages, and economic opportunity
+- Immigration and border security
+- Crime, public safety, and gun violence
+- Abortion and reproductive rights
+- K-12 education and parental rights
+- Taxes and property tax relief
+- Energy, utilities, and grid reliability
+- Gun rights and gun regulation
+- Government spending, debt, and budget
+- Environment, water, and climate resilience
+- Voting rights and access
+- Infrastructure and transportation
+- Housing and homelessness services
+- LGBTQ+ rights and culture wars
+- Corruption, ethics, and extremism
+- Social Security, Medicare, veterans
+issue_hints:
+  Economy, inflation, cost of living:
+  - Inflation crushing Ohio working-class budgets
+  - Affordability of groceries in Cleveland and Cincinnati
+  - Rising costs for gas and utilities in rural counties
+  - Wage stagnation in manufacturing heartland
+  - Job losses in auto and steel sectors
+  - Gas prices hitting truckers on I-71/I-75
+  - Grocery prices straining family pantries
+  - Utility bills amid harsh Ohio winters
+  - Economic security for blue-collar families
+  Threats to democracy and elections:
+  - Threats to democracy from gerrymandering
+  - Election integrity in battleground Ohio
+  - Congressional district lines favoring GOP
+  - Voter ID and absentee ballot rules
+  - Mail-in voting security concerns
+  - Political extremism in state legislature
+  Housing affordability and cost of rent:
+  - Housing costs pricing out young families
+  - Rent hikes in Columbus and Dayton suburbs
+  - Homeownership barriers for first buyers
+  - Property taxes driving rural exodus
+  - Evictions amid factory layoffs
+  - Homelessness in urban encampments
+  Healthcare and insurance:
+  - Healthcare costs burdening Ohio families
+  - Insurance premiums for small manufacturers
+  - Prescription drugs for aging Rust Belt seniors
+  - Rural hospital closures in Apppalachia
+  - Mental health amid opioid recovery
+  - Medicaid work requirements debates
+  Jobs, wages, and economic opportunity:
+  - Job creation in reshoring factories
+  - Living wages without college degrees
+  - Workforce training for EV and steel jobs
+  - Small business survival post-tariffs
+  - Union protections in auto plants
+  - Economic revival from Intel chips plant
+  Immigration and border security:
+  - Mass deportations' impact on Ohio farms
+  - Illegal immigration and job competition
+  - Drug cartels via I-70 corridor
+  - Asylum seekers straining local services
+  - Work visas for agriculture labor
+  - Sanctuary policies in cities
+  Crime, public safety, and gun violence:
+  - Violent crime in Cleaveland and Youngstown
+  - Fentanyl overdoses ravaging small towns
+  - Gun violence prevention measures
+  - School safety post-mass shootings
+  - Law enforcement amid defund debates
+  - Bail reform and repeat offenders
+  Abortion and reproductive rights:
+  - Ohio's 6-week ban enforcement
+  - Exceptions for rape, incest, health
+  - IVF access amid national fights
+  - Reproductive rights ballot measure fallout
+  - Women's clinics in rural counties
+  - Taxpayer funding restrictions
+  K-12 education and parental rights:
+  - School funding via property taxes
+  - Teacher pay in underfunded districts
+  - Curriculum on history and gender
+  - Parents' rights in books and sports
+  - School vouchers and charters
+  - Infrastructure for storm damaged schools
+  Taxes and property tax relief:
+  - Property tax relief for fixed incomes
+  - Income tax cuts amid surpluses
+  - Commercial property tax overhaul
+  - Sales tax on groceries debate
+  - Business incentives for chip plants
+  - Local millage rate caps
+  Energy, utilities, and grid reliability:
+  - Utility rates from FirstEnergy scandals
+  - Natural gas vs. renewables transition
+  - Grid hardening post-storms
+  - Pipeline expansions for Appalachia gas
+  - Nuclear plant restarts
+  - Carbon regulation on coal counties
+  Gun rights and gun regulation:
+  - Second Amendment in hunting culture
+  - Constitutional carry expansions
+  - Background checks loopholes
+  - Assault weapons restrictions
+  - Red-flag laws for threats
+  - School safety measures
+  Government spending, debt, and budget:
+  - State budget surplus allocation
+  - Waste in Columbus pork spending
+  - Rainy-day fund for recessions
+  - Efficiency post-COVID relief
+  - Federal overreach on state dollars
+  - Deficit concerns from expansions
+  Environment, water, and climate resilience:
+  - Lake Erie toxic algae blooms
+  - Fracking wastewater pollution
+  - Flooding in Ohio River Valley
+  - Coal ash cleanup liabilities
+  - Droughts hitting corn farms
+  - PFAS in drinking water
+  Voting rights and access:
+  - Voter purges and registration drives
+  - Drop boxes and early voting hours
+  - Polling access in rural precincts
+  - Proof-of-citizenship requirements
+  - Absentee deadlines
+  - Weekend voting expansions
+  Infrastructure and transportation:
+  - I-71/I-75 bridge repairs
+  - Rural broadband for farms
+  - Port of Cleaveland dredging
+  - High-speed rail to Columbus
+  - EV chargers in Appalachia
+  - Airport upgrades post-storms
+  Housing and homelessness services:
+  - Opioid-driven shelters in cities
+  - Supportive housing for vets
+  - Encampments along Cuyahoga River
+  - Zoning for workforce housing
+  - Mental health crisis response
+  - Eviction moratoriums
+  LGBTQ+ rights and culture wars:
+  - Gender care bans for minors
+  - Sports participation rules
+  - Bathroom policies in schools
+  - DEI in universities like OSU
+  - Religious liberty exemptions
+  - Drag show restrictions
+  Corruption, ethics, and extremism:
+  - Householder bribery scandal fallout
+  - Ethics reform in Statehouse
+  - Lobbyist influence on budgets
+  - Trump loyalty vs. DeWine fights
+  - Campaign finance transparency
+  - Special interest accountability
+  Social Security, Medicare, veterans:
+  - Social Security for steel retirees
+  - Medicare gaps in rural clinics
+  - VA access in Wright-Patt AFB
+  - Pension protections for teachers
+  - Vetern job programs
+  - Military base funding
+llm:
+  provider: deepseek
+  model: deepseek-chat
+context_glob: src/OH_senate_updates/context/*.jsonl
+cbg_data:
+  path: data/cbg/block_level_census_voting_us.csv
+  scope: state
+  id_col: block_group
+  state_col: state_postal
+  shapes_root: data/shapes/tl_2020_bg
+  google_trends_csv: oh_2026_senate_google_trends.csv
+base_race_id: oh_2026_senate

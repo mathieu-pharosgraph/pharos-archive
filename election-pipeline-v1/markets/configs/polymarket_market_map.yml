@@ -1,0 +1,296 @@
+al_2026_senate_dem_primary:
+  markets:
+  - candidate: Dakarai Larriett
+    condition_id: '0x58b3694d040e4daee5afcb3123e369664f4e472906f53586c3e70bbca8ef9042'
+    market_id: '679689'
+    outcome: Will Dakarai Larriett be the Democratic nominee for Senate in Alabama?
+    question: Will Dakarai Larriett be the Democratic nominee for Senate in Alabama?
+    slug: will-dakarai-larriett-be-the-democratic-nominee-for-senate-in-alabama
+  - candidate: Kyle Sweetser
+    condition_id: '0xa4eed684bdfa42fef3fa9e11bf11666c1eea4cbfb11ab7951ec49891341619c9'
+    market_id: '679691'
+    outcome: Will Kyle Sweetser be the Democratic nominee for Senate in Alabama?
+    question: Will Kyle Sweetser be the Democratic nominee for Senate in Alabama?
+    slug: will-kyle-sweetser-be-the-democratic-nominee-for-senate-in-alabama
+  - candidate: Field (other Democrats)
+    condition_id: '0x0c81a974fc4380546db5820f8efe18d6f0c8183428a9ffbec3d4a752ce716220'
+    market_id: '679708'
+    outcome: Will another person be the Democratic nominee for Senate in Alabama?
+    question: Will another person be the Democratic nominee for Senate in Alabama?
+    slug: will-another-person-be-the-democratic-nominee-for-senate-in-alabama
+al_2026_senate_gop_primary:
+  markets:
+  - candidate: Steve Marshall
+    condition_id: '0xbe2113835fff9936d39836cf7a27d371df885a74b77659167361b8e847dc788b'
+    market_id: '679719'
+    outcome: Will Steve Marshall be the Republican nominee for Senate in Alabama?
+    question: Will Steve Marshall be the Republican nominee for Senate in Alabama?
+    slug: will-steve-marshall-be-the-republican-nominee-for-senate-in-alabama
+  - candidate: Morgan Murphy
+    condition_id: '0x2cf9f1cb3931b3335a9cdeb442d1bb163f43c6d2a55075dea1f2533ccad42afd'
+    market_id: '679721'
+    outcome: Will Morgan Murphy be the Republican nominee for Senate in Alabama?
+    question: Will Morgan Murphy be the Republican nominee for Senate in Alabama?
+    slug: will-morgan-murphy-be-the-republican-nominee-for-senate-in-alabama
+  - candidate: Jared Hudson
+    condition_id: '0xb7674b49efd8501f6ebe0d49129c7ef29b0db69660d38752208165a5387966d2'
+    market_id: '679718'
+    outcome: Will Jared Hudson be the Republican nominee for Senate in Alabama?
+    question: Will Jared Hudson be the Republican nominee for Senate in Alabama?
+    slug: will-jared-hudson-be-the-republican-nominee-for-senate-in-alabama
+  - candidate: Barry Moore
+    condition_id: '0x11d4960a26b0696cb8c854e409944e8a69fefba21c68554187f29615ff5d3457'
+    market_id: '679720'
+    outcome: Will Barry Moore be the Republican nominee for Senate in Alabama?
+    question: Will Barry Moore be the Republican nominee for Senate in Alabama?
+    slug: will-barry-moore-be-the-republican-nominee-for-senate-in-alabama
+  - candidate: Rodney Walker
+    condition_id: '0x8cc9fbd5cce96e76b9f05fc5eaf665cd8426c569fbc9b1196bbd60f9a1aaa32e'
+    market_id: '679722'
+    outcome: Will Rodney Walker be the Republican nominee for Senate in Alabama?
+    question: Will Rodney Walker be the Republican nominee for Senate in Alabama?
+    slug: will-rodney-walker-be-the-republican-nominee-for-senate-in-alabama
+  - candidate: Field (other Republicans)
+    condition_id: '0x8528493ba446cb2bd39e105575d0760a5f4b6cad46e7536e1d97374d3a05e3ee'
+    market_id: '679762'
+    outcome: Will another person be the Republican nominee for Senate in Alabama?
+    question: Will another person be the Republican nominee for Senate in Alabama?
+    slug: will-another-person-be-the-republican-nominee-for-senate-in-alabama
+co_2026_senate_dem_primary:
+  markets:
+  - candidate: John Hickenlooper
+    condition_id: '0x3041c7dc3ff913c20b602cee967316eead4ed66f3c57bca532a0cad06fca2796'
+    market_id: '679583'
+    outcome: Will John Hickenlooper be the Democratic nominee for Senate in Colorado?
+    question: Will John Hickenlooper be the Democratic nominee for Senate in Colorado?
+    slug: will-john-hickenlooper-be-the-democratic-nominee-for-senate-in-colorado
+  - candidate: Brashad Hasley
+    condition_id: '0x1766b0ceacfb24d683f0a44986c913182b84e156b828d4dc0380d0925b436e80'
+    market_id: '679585'
+    outcome: Will Brashad Hasley be the Democratic nominee for Senate in Colorado?
+    question: Will Brashad Hasley be the Democratic nominee for Senate in Colorado?
+    slug: will-brashad-hasley-be-the-democratic-nominee-for-senate-in-colorado
+  - candidate: Karen Breslin
+    condition_id: '0x385774c6bf15ef0e7c1726ee8b92d840b1605e25d6b8e34549a69d83e613cc8c'
+    market_id: '679584'
+    outcome: Will Karen Breslin be the Democratic nominee for Senate in Colorado?
+    question: Will Karen Breslin be the Democratic nominee for Senate in Colorado?
+    slug: will-karen-breslin-be-the-democratic-nominee-for-senate-in-colorado
+  - candidate: Field (other Democrats)
+    condition_id: '0x8488a12317017757e3f8827f424a5aef121981223105241cf2e228b91e778b47'
+    market_id: '679604'
+    outcome: Will another person be the Democratic nominee for Senate in Colorado?
+    question: Will another person be the Democratic nominee for Senate in Colorado?
+    slug: will-another-person-be-the-democratic-nominee-for-senate-in-colorado
+co_2026_senate_gop_primary:
+  markets:
+  - candidate: Dathan Jones
+    condition_id: '0x456a25be7a7ccfa16557f646c03bc62c3f062f44c612f7593d6adfb4af310a5e'
+    market_id: '679605'
+    outcome: Will Dathan Jones be the Republican nominee for Senate in Colorado?
+    question: Will Dathan Jones be the Republican nominee for Senate in Colorado?
+    slug: will-dathan-jones-be-the-republican-nominee-for-senate-in-colorado
+  - candidate: Janak Joshi
+    condition_id: '0xa8283451c9f1a16679d7212c8dfbc97c5b04396f6a9468d3c5553649cecbba55'
+    market_id: '679606'
+    outcome: Will Janak Joshi be the Republican nominee for Senate in Colorado?
+    question: Will Janak Joshi be the Republican nominee for Senate in Colorado?
+    slug: will-janak-joshi-be-the-republican-nominee-for-senate-in-colorado
+  - candidate: Field (other Republicans)
+    condition_id: '0x3bf522a793dcfdad3288564417ceeca9b307d9853801d3294f9b53fc036423ff'
+    market_id: '679623'
+    outcome: Will another person be the Republican nominee for Senate in Colorado?
+    question: Will another person be the Republican nominee for Senate in Colorado?
+    slug: will-another-person-be-the-republican-nominee-for-senate-in-colorado
+ga_2026_senate_gop_primary:
+  markets:
+  - candidate: Derek Dooley
+    condition_id: '0x3b408ff1bc692be77ce9c3b1044ca4f6a0af3c1d2f245cb096c299005c4a0d48'
+    market_id: '679654'
+    outcome: Will Derek Dooley be the Republican nominee for Senate in Georgia?
+    question: Will Derek Dooley be the Republican nominee for Senate in Georgia?
+    slug: will-derek-dooley-be-the-republican-nominee-for-senate-in-georgia
+  - candidate: Field (other Republicans)
+    condition_id: '0xd96e05192fe4a5e6f43c79051b40d21510037c4bf33747dfaf63a8699e042481'
+    market_id: '679674'
+    outcome: Will another person be the Republican nominee for Senate in Georgia?
+    question: Will another person be the Republican nominee for Senate in Georgia?
+    slug: will-another-person-be-the-republican-nominee-for-senate-in-georgia
+me_2026_senate_dem_primary:
+  markets:
+  - candidate: Graham Platner
+    condition_id: '0x807a5bd3d52942c2d8b58bf71a583d4aa03a637f3fd9ff7a7c4a1ad818003067'
+    market_id: '599323'
+    outcome: Will Graham Platner be the Democratic nominee for Senate in Maine?
+    question: Will Graham Platner be the Democratic nominee for Senate in Maine?
+    slug: will-graham-platner-be-the-democratic-nominee-for-senate-in-maine
+  - candidate: Janet Mills
+    condition_id: '0x690d504367efdec61936e7dc1c572c1598281f3e91d30d3b6148f3f1f48642d5'
+    market_id: '599324'
+    outcome: Will Janet Mills be the Democratic nominee for Senate in Maine?
+    question: Will Janet Mills be the Democratic nominee for Senate in Maine?
+    slug: will-janet-mills-be-the-democratic-nominee-for-senate-in-maine
+  - candidate: Jordan Wood
+    condition_id: '0x715eb3d786c7d27ff65c28b3122ad0ecb41e3d0ca588dc1e291317a06c1ec47f'
+    market_id: '599327'
+    outcome: Will Jordan Wood be the Democratic nominee for Senate in Maine?
+    question: Will Jordan Wood be the Democratic nominee for Senate in Maine?
+    slug: will-jordan-wood-be-the-democratic-nominee-for-senate-in-maine
+  - candidate: Field (other Democrats)
+    condition_id: '0x19fa81c62d42bff92013a5f8ffbcb7bea84e83bd07c08487ee34fb370f3f87de'
+    market_id: '599330'
+    outcome: Will any other person be the Democratic nominee for Senate in Maine?
+    question: Will any other person be the Democratic nominee for Senate in Maine?
+    slug: will-any-other-person-be-the-democratic-nominee-for-senate-in-maine
+mi_2026_senate_dem_primary:
+  markets:
+  - candidate: Mallory McMorrow
+    condition_id: '0xeb44a06c677ce7a47e5fd2007182e020a577395dc3613ad55d3d576e33964c3d'
+    market_id: '599303'
+    outcome: Will Mallory McMorrow win the 2026 Michigan Democratic Primary?
+    question: Will Mallory McMorrow win the 2026 Michigan Democratic Primary?
+    slug: will-mallory-mcmorrow-win-the-2026-michigan-democratic-primary
+  - candidate: Haley Stevens
+    condition_id: '0x0bde18e0a0220d1f97173850504a1ed4fa90ef2c6a7bc0932952790053ca0c0e'
+    market_id: '599304'
+    outcome: Will Haley Stevens win the 2026 Michigan Democratic Primary?
+    question: Will Haley Stevens win the 2026 Michigan Democratic Primary?
+    slug: will-haley-stevens-win-the-2026-michigan-democratic-primary
+  - candidate: Field (other Democrats)
+    condition_id: '0x03da10519f7c9e2adb9da4182c0e4a016120db33d134258b440d751a975074c2'
+    market_id: '599322'
+    outcome: Will any other person win the 2026 Michigan Democratic Primary?
+    question: Will any other person win the 2026 Michigan Democratic Primary?
+    slug: will-any-other-person-win-the-2026-michigan-democratic-primary
+mn_2026_senate_dem_primary:
+  markets:
+  - candidate: Peggy Flanagan
+    condition_id: '0x125d64e41a8b3225d81e84ec1fbeb58b1d8091fa9d54a9f500e01a00586baf9a'
+    market_id: '799419'
+    outcome: Will Peggy Flanagan be the Democratic nominee for Senate in Minnesota?
+    question: Will Peggy Flanagan be the Democratic nominee for Senate in Minnesota?
+    slug: will-peggy-flanagan-be-the-democratic-nominee-for-senate-in-minnesota
+  - candidate: Angie Craig
+    condition_id: '0xa718870d98c2f9c76efd54629365c24fe87804eb1b28e287ca5344b5924931f0'
+    market_id: '799420'
+    outcome: Will Angie Craig be the Democratic nominee for Senate in Minnesota?
+    question: Will Angie Craig be the Democratic nominee for Senate in Minnesota?
+    slug: will-angie-craig-be-the-democratic-nominee-for-senate-in-minnesota
+mn_2026_senate_gop_primary:
+  markets:
+  - candidate: Royce White
+    condition_id: '0xd67ede2a8455cba13920d995ff5570a40146c6970e6e0a21174682c934c38d29'
+    market_id: '799357'
+    outcome: Will Royce White be the Republican nominee for Senate in Minnesota?
+    question: Will Royce White be the Republican nominee for Senate in Minnesota?
+    slug: will-royce-white-be-the-republican-nominee-for-senate-in-minnesota
+nc_2026_senate_gop_primary:
+  markets:
+  - candidate: Michael Whatley
+    condition_id: '0x44140ac0504e812d05917c3214e38eef26a18ddcd64b2832a616c7cc0222c137'
+    market_id: '799331'
+    outcome: Will Michael Whatley be the Republican nominee for Senate in North Carolina?
+    question: Will Michael Whatley be the Republican nominee for Senate in North Carolina?
+    slug: will-michael-whatley-be-the-republican-nominee-for-senate-in-north-carolina
+  - candidate: Pat Harrigan
+    condition_id: '0xa56d5e2b4e7b2953924a056ef8dd06dc522cca07452b022c2709e7657c5e77d1'
+    market_id: '799333'
+    outcome: Will Pat Harrigan be the Republican nominee for Senate in North Carolina?
+    question: Will Pat Harrigan be the Republican nominee for Senate in North Carolina?
+    slug: will-pat-harrigan-be-the-republican-nominee-for-senate-in-north-carolina
+nh_2026_senate_dem_primary:
+  markets:
+  - candidate: Karishma Manzur
+    condition_id: '0x1cf96ff28b0fa76e23f12a0cf299fc3bced8b26e0addfc1ef11fb58347c0216e'
+    market_id: '706183'
+    outcome: Will Karishma Manzur be the Democratic nominee for Senate in New Hampshire?
+    question: Will Karishma Manzur be the Democratic nominee for Senate in New Hampshire?
+    slug: will-karishma-manzur-be-the-democratic-nominee-for-senate-in-new-hampshire
+  - candidate: Chris Pappas
+    condition_id: '0xf78be595172a9db8c6323e1927aa44b2fa2d52805d97bf4a9664593b42326534'
+    market_id: '706184'
+    outcome: Will Chris Pappas be the Democratic nominee for Senate in New Hampshire?
+    question: Will Chris Pappas be the Democratic nominee for Senate in New Hampshire?
+    slug: will-chris-pappas-be-the-democratic-nominee-for-senate-in-new-hampshire
+nh_2026_senate_gop_primary:
+  markets:
+  - candidate: John E. Sununu
+    condition_id: '0x61c4f9b8b29569661a926fbbf35d8fd9c29f4a49c7d9652e63e8c36635af7e90'
+    market_id: '799453'
+    outcome: Will John E. Sununu be the Republican nominee for Senate in New Hampshire?
+    question: Will John E. Sununu be the Republican nominee for Senate in New Hampshire?
+    slug: will-john-e-sununu-be-the-republican-nominee-for-senate-in-new-hampshire
+  - candidate: Scott Brown
+    condition_id: '0x9156f27ce7f4eccae5ff2d7b952c50b8c6b0b5be2abc60b6b3ecd200d003d735'
+    market_id: '799454'
+    outcome: Will Scott Brown be the Republican nominee for Senate in New Hampshire?
+    question: Will Scott Brown be the Republican nominee for Senate in New Hampshire?
+    slug: will-scott-brown-be-the-republican-nominee-for-senate-in-new-hampshire-648
+nj_2026_senate_dem_primary:
+  markets:
+  - candidate: Saxon Callahan
+    condition_id: '0xb099f3010931487c86c41e8ca31d0cbea28e7d458b537225ee2bc578e28406fd'
+    market_id: '706156'
+    outcome: Will Saxon Callahan be the Democratic nominee for Senate in New Jersey?
+    question: Will Saxon Callahan be the Democratic nominee for Senate in New Jersey?
+    slug: will-saxon-callahan-be-the-democratic-nominee-for-senate-in-new-jersey
+  - candidate: Cory Booker
+    condition_id: '0x6f469bb6d087323e8fe41d5bb3d9c32ae243fafdcee240e4aef3252e8ffc59c4'
+    market_id: '706155'
+    outcome: Will Cory Booker be the Democratic nominee for Senate in New Jersey?
+    question: Will Cory Booker be the Democratic nominee for Senate in New Jersey?
+    slug: will-cory-booker-be-the-democratic-nominee-for-senate-in-new-jersey
+oh_2026_senate_dem_primary:
+  markets:
+  - candidate: Sherrod Brown
+    condition_id: '0x190b4ecbbbdad53110817ba3666e6b5dd735737e0b7b19acebb8e102f7867d68'
+    market_id: '799937'
+    outcome: Will Sherrod Brown be the Democratic nominee for Senate in Ohio?
+    question: Will Sherrod Brown be the Democratic nominee for Senate in Ohio?
+    slug: will-sherrod-brown-be-the-democratic-nominee-for-senate-in-ohio
+tx_2026_senate_dem_primary:
+  markets:
+  - candidate: James Talarico
+    condition_id: '0x301357b52de467d3f71833deb600bc43346aeafe09b7c473a82f436699b459da'
+    market_id: '679229'
+    outcome: Will James Talarico be the Democratic nominee for Senate in Texas?
+    question: Will James Talarico be the Democratic nominee for Senate in Texas?
+    slug: will-james-talarico-be-the-democratic-nominee-for-senate-in-texas
+  - candidate: Jasmine Crockett
+    condition_id: '0x38837354d63a13a8b8707988d10343c0b7c0bb4ed6b2208a1167cd134250fe2e'
+    market_id: '679231'
+    outcome: Will Jasmine Crockett be the Democratic nominee for Senate in Texas?
+    question: Will Jasmine Crockett be the Democratic nominee for Senate in Texas?
+    slug: will-jasmine-crockett-be-the-democratic-nominee-for-senate-in-texas
+  - candidate: Colin Allred
+    condition_id: '0x122ce2d4e1d1cffae82fd0858a1b300bc329f9ed434e51c571cfddc890619875'
+    market_id: '679226'
+    outcome: Will Colin Allred be the Democratic nominee for Senate in Texas?
+    question: Will Colin Allred be the Democratic nominee for Senate in Texas?
+    slug: will-colin-allred-be-the-democratic-nominee-for-senate-in-texas
+  - candidate: Field (other Democrats)
+    condition_id: '0xfa2963577383cdc52b1cbeeecbf937019d0ea04c9b15442c7fd348664704c522'
+    market_id: '679245'
+    outcome: Will another person be the Democratic nominee for Senate in Texas?
+    question: Will another person be the Democratic nominee for Senate in Texas?
+    slug: will-another-person-be-the-democratic-nominee-for-senate-in-texas
+tx_2026_senate_gop_primary:
+  markets:
+  - candidate: Ken Paxton
+    condition_id: '0x99a0fdc1bb6308873bf87eb75a47e21c8340fe20fb6b033444c1d21392da10a9'
+    market_id: '562186'
+    outcome: Will Ken Paxton win the 2026 Texas Republican Primary?
+    question: Will Ken Paxton win the 2026 Texas Republican Primary?
+    slug: will-ken-paxton-win-the-2026-republican-primary
+  - candidate: John Cornyn
+    condition_id: '0x781a06aa5779f97724b75ed8128aaf72c4a8955c893a6fefdc0efd7cb001c513'
+    market_id: '562187'
+    outcome: Will John Cornyn win the 2026 Texas Republican Primary?
+    question: Will John Cornyn win the 2026 Texas Republican Primary?
+    slug: will-john-cornyn-win-the-2026-republican-primary
+  - candidate: Wesley Hunt
+    condition_id: '0xb99ef516a29277c886f65d979143c0cad5eb80b937bf6039b9832eff7389a743'
+    market_id: '562190'
+    outcome: Will Wesley Hunt win the 2026 Texas Republican Primary?
+    question: Will Wesley Hunt win the 2026 Texas Republican Primary?
+    slug: will-wesley-hunt-win-the-2026-republican-primary

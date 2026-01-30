@@ -1,0 +1,187 @@
+id: al_2026_senate_dem_primary
+label: AL 2026 Democratic Senate Primary
+state: AL
+context: In the context of the 2026 Senate race in Alabama for the open seat after
+  incumbent Sen. Tommy Tuberville opted to run for governor.  This is the Democratic
+  primary for this race.
+candidates:
+- Dakarai Larriett
+- Kyle Sweetser
+- Mark Wheeler II
+default candidates:
+- Dakarai Larriett
+candidate_parties:
+  Dakarai Larriett: DEM
+  Kyle Sweetser: DEM
+  Mark Wheeler II: DEM
+candidate_photos:
+  Kyle Sweetser: https://aldailynews.com/wp-content/cache/thumbnails/kyle-sweetser-e1764105447382-830x490-c.jpg
+  Mark Wheeler II: https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Mark_Wheeler_20250204_044605.jpg
+polymarket:
+  event_url: https://polymarket.com/event/alabama-democratic-senate-primary-winner
+issues_20:
+- Economy, inflation, cost of living
+- Immigration and border security
+- Crime, public safety, and gun violence
+- Jobs, wages, and economic opportunity
+- Abortion and reproductive rights
+- Healthcare and insurance
+- Taxes and property tax relief
+- K-12 education and parental rights
+- Energy, oil & gas, and grid reliability
+- Gun rights and gun regulation
+- Government spending, debt, and budget
+- Threats to democracy and elections
+- Environment, water, and climate resilience
+- LGBTQ+ rights and culture wars
+- Voting rights and access
+- Infrastructure and transportation
+- Corruption, ethics, and extremism
+- Housing and homelessness services
+- Social Security, Medicare, veterns
+issue_hints:
+  Economy, inflation, cost of living:
+  - Inflation hitting Alabama working families
+  - Groceries and gas prices in Birmingham and Mobile
+  - Utility bills during hot summers
+  - Wage growth in manufacturing and ports
+  - Job market in aerospace and auto plants
+  - Economic security for rural households
+  Immigration and border security:
+  - Southern border crisis impacting Alabama
+  - Illegal immigration and job competition
+  - Cartels and drug trafficking via I-10
+  - Deportations protecting local workers
+  - Sanctuary policies in cities
+  - Border wall funding priorities
+  Crime, public safety, and gun violence:
+  - Violent crime in Birmingham neighborhoods
+  - Fentanyl overdoses ravaging small towns
+  - Law enforcement support and recruitment
+  - Bail reform and repeat offenders
+  - School safety measures
+  - Second Amendment protections
+  Jobs, wages, and economic opportunity:
+  - Job creation at Huntsville rocket plants
+  - Living wages without college degrees
+  - Workforce training for shipbuilding
+  - Small business tax relief
+  - Union-free right-to-work state
+  - Tourism and beach economy growth
+  Abortion and reproductive rights:
+  - State abortion bans post-Dobbs
+  - Exceptions for rape,incest, health
+  - IVF protections for families
+  - Late-term abortion restrictions
+  - Taxpayer funding bans
+  - Parental consent laws
+  Healthcare and insurance:
+  - Healthcare costs for rural Alabamans
+  - Rural hospital closures in Black Belt
+  - Prescription drugs for seniors
+  - Mental health amid opioid crisis
+  - Medicaid work requirements
+  - Co-pays blocking doctor visits
+  Taxes and property tax relief:
+  - Property tax caps for homeowners
+  - No state income tax preservation
+  - Sales tax rebates for groceries
+  - Business incentives for Boeing, Mazda
+  - Local millage rate controls
+  - Corporate franchise tax reform
+  K-12 education and parental rights:
+  - School choice and vouchers expansion
+  - Teacher pay and classroom funding
+  - Curriculum on history and gender
+  - Parents' rights in books and sport
+  - Charter schools in urban areas
+  - infrastructure for rural schools
+  Energy, oil & gas, and grid reliability:
+  - Natural gas production in Black Warrior Basin
+  - Utility rates from Alabama Power
+  - Grid hardening post-hurricanes
+  - Offshore oil drilling Gulf Coast
+  - Renewables vs. fossil fuels debate
+  - Pipeline infrastructure expansion
+  Gun rights and gun regulation:
+  - Constitutional carry expansions
+  - Second Amendment sanctuary counties
+  - Background checks loopholes
+  - Assault weapons protections
+  - Red-flag law opposition
+  - Hunting culture preservation
+  Government spending, debt, and budget:
+  - State budget surplus allocation
+  - Waste cuts in Montgomery pork
+  - Rainy-day fund for disasters
+  - Efficiency in welfare programs
+  - Federal overreach resistance
+  - Deficit-free budgeting
+  Threats to democracy and elections:
+  - Election integrity and voter ID
+  - Absentee ballot security
+  - Gerrymandering reform debates
+  - Political extremism concerns
+  - Rule of law enforcement
+  - Mail-in voting restrictions
+  Environment, water, and climate resilience:
+  - Gulf Coast beach erosion
+  - Mobile Bay water quality
+  - Hurricane recovery fund
+  - Droughts hitting peanut farmers
+  - Coal ash cleanup sites
+  - PFAS contamination fears
+  LGBTQ+ rights and culture wars:
+  - Gender care bans for minors
+  - Bathroom bills enforcement
+  - Sports participation rules
+  - DEI bans in schools and government
+  - Religious liberty protections
+  - Drag show restrictions
+  Voting rights and access:
+  - Voter ID requirements strengthening
+  - Registration purges accuracy
+  - Early voting hours expansions
+  - Absentee request deadlines
+  - Polling access in rural precincts
+  - Proof-of-citizenship checks
+  Infrastructure and transportation:
+  - I-10/I-65 bridge repairs
+  - Rural broadband for farms
+  - Mobile port dredging expansion
+  - High-speed rail to Atlanta
+  - EV chargers along Gulf Coast
+  - Airport upgrades at BHM
+  Corruption, ethics, and extremism:
+  - Ethics reforms post-Ivey scandals
+  - Lobbyist influence curbing
+  - Campaign finance transparency
+  - Trump loyality vs. establishment
+  - Special prosecutor accountability
+  - Bribery prevention laws
+  Housing and homelessness services:
+  - Storm-displaced shelters
+  - Supportive housing for vets
+  - Encampments in Birmingham parks
+  - Mental health crisis response
+  - Zoning for tiny homes
+  - Eviction prevention aid
+  Social Security, Medicare, veterns:
+  - Social Security Solvency
+  - Medicare gaps in rural clinics
+  - VA access at Maxwell AFB
+  - Pension protections for teachers
+  - Military base funding
+  - Vetern job training
+llm:
+  provider: deepseek
+  model: deepseek-chat
+context_glob: src/AL_senate_updates/context/*.jsonl
+cbg_data:
+  path: data/cbg/block_level_census_voting_us.csv
+  scope: state
+  id_col: block_group
+  state_col: state_postal
+  shapes_root: data/shapes/tl_2020_bg
+  google_trends_csv: AL_2026_senate_google_trends.csv
+base_race_id: al_2026_senate

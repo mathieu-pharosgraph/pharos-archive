@@ -1,0 +1,257 @@
+# Each race has:
+# - id: short, filesystem-safe id
+# - label: human label you like seeing in dashboards/logs
+# - state: optional
+# - context: a one-liner injected into prompts (race framing)
+# - candidates: list of candidate display names
+# - issues_20: your canonical 20 issues for Step 0 selection
+# - llm: provider/model names used by your existing llm_clients.generate_response
+# - context_glob: where to find optional context packs (*.jsonl) for (candidate, issue|None)
+
+id: ne_2nd
+label:  "NE 2nd District (2026)"
+state: "NE"
+context: "In the context of the 2026 House of Representatives race for Nebraska's second congressional district being vacated by Don Bacon." 
+candidates:
+  -  "Evangelos Argyrakis"
+  -  "Kishla Askins"
+  -  "John Cavanaugh"
+  -  "James Leusche"
+  -  "Denise Powell"
+  -  "Crystal Rhoades"
+  -  "Brinker Harding"
+  -  "Brett Lindstrom"
+default candidates:
+  -  "John Cavanaugh"  # Candidate A default
+  -  "Brinker Harding"  # Candidate B default
+candidate_parties:
+  "Evangelos Argyrakis":  DEM 
+  "Kishla Askins":  DEM 
+  "John Cavanaugh":  DEM
+  "James Leusche":  DEM
+  "Denise Powell":  DEM
+  "Crystal Rhoades": DEM
+  "Brinker Harding":  GOP
+  "Brett Lindstrom":  GOP
+candidate_photos: 
+  "Evangelos Argyrakis":   "https://greekreporter.com/wp-content/uploads/2017/12/760eb9ee-022c-11df-a751-001cc4c03286.image_.jpg"
+  "Kishla Askins":  "https://run.imgix.net/accfba82-4d87-484c-b5a7-36940ddd1a88/0b3012ff-8ad1-4304-8e62-0284704665bf/0b3012ff-8ad1-4304-8e62-0284704665bf.jpeg"
+  "John Cavanaugh":  "https://run.imgix.net/3b6b959f-b877-4cf6-9a4a-46ad47a485e4/e94854e0-35bd-4814-a69b-eda8d6754348/e94854e0-35bd-4814-a69b-eda8d6754348.jpeg"
+  "James Leusche":  "https://run.imgix.net/6a13552a-2ba7-4dbe-b99f-be90c169c376/0fece8b6-2409-4e88-b540-8ee35202acb9/0fece8b6-2409-4e88-b540-8ee35202acb9.jpeg"
+  "Denise Powell":  "https://deniseforcongress.org/wp-content/uploads/2025/04/APC-Powell-2025-2-copy-scaled.webp"
+  "Crystal Rhoades": "https://crystal4congress.com/wp-content/uploads/2025/07/crystal-rhoades-congress-scaled.jpg"
+  "Brinker Harding":  "https://images.squarespace-cdn.com/content/v1/686220fecacd134503b4365c/ad1c74a1-fae7-4c06-8247-688e088d63f4/HEADSHOT_BRINKER_NOBG_2_Compressed.png"
+  "Brett Lindstrom":  "https://framerusercontent.com/images/a8dgB2NgowMpJQHSGBKFZlrC9Y.jpeg"
+polymarket:
+  dem_primary_event_url: "https://polymarket.com/event/ne-02-democratic-primary-winner" 
+  gop_primary_event_url: "https://polymarket.com/event/ne-02-republican-primary-winner"
+kalshi: 
+  dem_primary_event_url: "https://kalshi.com/markets/kxne2d/ne-2-democratic-primary/kxne2d-26" 
+  gop_primary_event_url: "https://kalshi.com/markets/kxne2r/ne-2-republican-primary/kxne2r-26"
+issues_20:
+     - "Inflation and Cost of Living"
+     - "Property Taxes and Local Tax Burden"
+     - "Healthcare Access and Costs"
+     - "Jobs, Wages, and Economic Opportunity"
+     - "Crime and Public Safety"
+     - "Immigration and Border Security"
+     - "Housing Affordability and Availability"
+     - "Education and School Funding (K-12)"
+     - "Abortion and Reproductive Rights"
+     - "Government Spending, Debt, and Fiscal Responsibility"
+     - "Social Security and Medicare"
+     - "Gun Rights and Gun Safety"
+     - "Infrastructure (Roads, Bridges, Broadband)"
+     - "Opioids, Fentanyl, and Addiction Treatment"
+     - "Veterans’ Affairs"
+     - "National Security and Military Readiness (including Offutt AFB)"
+     - "Election Integrity and Voting Access"
+     - "Small Business and Local Economic Growth"
+     - "Agriculture, Farm Policy, and Biofuels (regional spillover)"
+     - "Trade, Supply Chains, and China Competition"
+     - "Energy Costs and Grid Reliability"
+     - "Climate Resilience and Extreme Weather (flooding/heat)"
+     - "Political Polarization, Bipartisanship, and Governance Competence"
+     - "Foreign Policy and International Conflict (Ukraine/Israel/China)"
+issue_hints: 
+  "Inflation and Cost of Living":
+    - "inflation"
+    - "grocery prices"
+    - "gas prices"
+    - "utility bills"
+    - "childcare costs"
+    - "everyday expenses"
+  "Property Taxes and Local Tax Burden":
+    - "property taxes"
+    - "tax assessments"
+    - "local tax burden"
+    - "homeowner taxes"
+    - "tax relief"
+    - "cost pass-throughs"
+  "Healthcare Access and Costs":
+    - "healthcare affordability"
+    - "insurance premiums"
+    - "Medicare policy"
+    - "prescription drug prices"
+    - "provider shortages"
+    - "ACA protections"
+  "Jobs, Wages, and Economic Opportunity":
+    - "job growth"
+    - "wage growth"
+    - "workforce training"
+    - "manufacturing jobs"
+    - "economic mobility"
+    - "labor market"
+  "Crime and Public Safety":
+    - "public safety"
+    - "violent crime"
+    - "property crime"
+    - "law enforcement support"
+    - "federal grants"
+    - "community safety"
+  "Immigration and Border Security":
+    - "border security"
+    - "asylum policy"
+    - "immigration enforcement"
+    - "fentanyl trafficking"
+    - "border management"
+    - "visa system"
+  "Housing Affordability and Availability":
+    - "housing affordability"
+    - "rent increases"
+    - "home prices"
+    - "housing supply"
+    - "mortgage rates"
+    - "federal housing programs"
+  "Education and School Funding (K-12)":
+    - "school funding"
+    - "Title I"
+    - "special education funding"
+    - "teacher shortages"
+    - "student achievement"
+    - "federal education grants"
+  "Abortion and Reproductive Rights":
+    - "reproductive rights"
+    - "Dobbs decision"
+    - "federal protections"
+    - "abortion access"
+    - "national abortion policy"
+    - "women's healthcare"
+  "Government Spending, Debt, and Fiscal Responsibility":
+    - "federal spending"
+    - "budget deficits"
+    - "national debt"
+    - "spending oversight"
+    - "waste and fraud"
+    - "fiscal discipline"
+  "Social Security and Medicare":
+    - "retirement benefits"
+    - "trust fund solvency"
+    - "Medicare coverage"
+    - "COLA"
+    - "senior healthcare"
+    - "benefit protection"
+  "Gun Rights and Gun Safety":
+    - "Second Amendment"
+    - "background checks"
+    - "gun safety laws"
+    - "firearm access"
+    - "school safety"
+    - "federal gun policy"
+  "Infrastructure (Roads, Bridges, Broadband)":
+    - "roads and bridges"
+    - "broadband expansion"
+    - "infrastructure funding"
+    - "transportation grants"
+    - "public works"
+    - "IIJA"
+  "Opioids, Fentanyl, and Addiction Treatment":
+    - "opioid crisis"
+    - "fentanyl overdoses"
+    - "drug trafficking"
+    - "treatment access"
+    - "recovery services"
+    - "public health response"
+  "Veterans’ Affairs":
+    - "VA healthcare"
+    - "veterans benefits"
+    - "mental health services"
+    - "PACT Act"
+    - "benefits backlog"
+    - "military families"
+  "National Security and Military Readiness (including Offutt AFB)":
+    - "military readiness"
+    - "Offutt Air Force Base"
+    - "defense spending"
+    - "strategic command"
+    - "force modernization"
+    - "service member support"
+  "Election Integrity and Voting Access":
+    - "election security"
+    - "voting access"
+    - "ballot integrity"
+    - "election administration"
+    - "federal standards"
+    - "democratic processes"
+  "Small Business and Local Economic Growth":
+    - "small business loans"
+    - "SBA programs"
+    - "entrepreneurship"
+    - "access to capital"
+    - "regulatory burden"
+    - "local growth"
+  "Agriculture, Farm Policy, and Biofuels (regional spillover)":
+    - "farm policy"
+    - "crop insurance"
+    - "biofuels"
+    - "ag exports"
+    - "USDA programs"
+    - "rural economy"
+  "Trade, Supply Chains, and China Competition":
+    - "trade policy"
+    - "supply chains"
+    - "China competition"
+    - "tariffs"
+    - "reshoring"
+    - "export markets"
+  "Energy Costs and Grid Reliability":
+    - "energy prices"
+    - "grid reliability"
+    - "utility costs"
+    - "domestic energy"
+    - "power outages"
+    - "energy policy"
+  "Climate Resilience and Extreme Weather (flooding/heat)":
+    - "flood mitigation"
+    - "disaster preparedness"
+    - "extreme weather"
+    - "resilience funding"
+    - "FEMA assistance"
+    - "climate adaptation"
+  "Political Polarization, Bipartisanship, and Governance Competence":
+    - "bipartisanship"
+    - "governance competence"
+    - "gridlock"
+    - "problem solving"
+    - "cross-party cooperation"
+    - "effective leadership"
+  "Foreign Policy and International Conflict (Ukraine/Israel/China)":
+    - "Ukraine war"
+    - "Israel conflict"
+    - "China relations"
+    - "alliances"
+    - "diplomacy"
+    - "security assistance"
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+context_glob:  "src/NE_2nd_updates/context/*.jsonl"
+cbg_data:
+  path:  "data/cbg/block_level_census_voting_us.csv"
+  scope:  "cd"
+  id_col:  "block_group"
+  state_col:  "state_postal"
+  cd_col: "cd119"
+  cd_value: 2
+  shapes_root:  "data/shapes/tl_2020_bg"   #  optional;  default  if  omitted
+  google_trends_csv:  "ne_2nd_2026_cd_google_trends.csv" 

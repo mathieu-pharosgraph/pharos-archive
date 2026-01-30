@@ -1,0 +1,2 @@
+pandas numpy pdfplumber camelot-py[cv] PyPDF2 scikit-learn scipy statsmodels rapidfuzz
+us-census-api censusdata geopandas shapely pyarrow tqdm

@@ -1,0 +1,198 @@
+id: ga_2026_senate_gop_primary
+label: GA 2026 GOP Senate Primary
+state: GA
+context: 'In the context of the 2026 Senate race in Georgia (incumbent: Jon Ossof)  This
+  is the Republican primary for this race.'
+candidates:
+- Buddy Carter
+- Derek Dooley
+default candidates:
+- Buddy Carter
+candidate_parties:
+  Buddy Carter: GOP
+  Derek Dooley: GOP
+candidate_photos:
+  Buddy Carter: https://en.wikipedia.org/wiki/Buddy_Carter#/media/File:Official_portrait_of_Congressman_Buddy_Carter_2025.jpg
+  Derek Dooley: https://en.wikipedia.org/wiki/Derek_Dooley_(American_football)#/media/File:Derekdooleyorangewhite.jpg
+polymarket:
+  event_url: https://polymarket.com/event/georgia-republican-senate-primary-winner
+issues_20:
+- Economy, inflation, cost of living
+- Threats to democracy and elections
+- Immigration and border/national security
+- Healthcare and insurance
+- Crime, public safety, and gun violence
+- Jobs, wages, and economic opportunity
+- K-12 education and parental rights
+- Abortion and reproductive rights
+- Housing affordability and cost of rent
+- Energy, utilities, and climate resilience
+- Gun rights and gun regulation
+- Environment,water,and disaster reilience
+- Housing and homelessness services
+- Taxes and state budget priorities
+- Government spending, debt, and fiscal management
+- Voting rights and access
+- LGBTQ+ rights and culture war debates
+- Infrastructure and transportation
+- Corruption, ethics, and political extremism
+- Race, policing, and civil rights
+issue_hints:
+  Economy, inflation, cost of living:
+  - Inflation impact on Georgia households
+  - Affordability of everyday goods and services in metro and rural Georgia
+  - Rising cost of living in Atlanta and fast-growing suburbs
+  - Wage growth and paycheck security for working families
+  - Local job market strength unemployment rates
+  - Overall Georgia economic outlook and investment climate
+  - Gas prices for commuters and delivery drivers
+  - Grocery and food prices straining family budgets
+  - Utility and electricity bills under Georgia's energy mix
+  - Economic security for middle and working class Georgians
+  Threats to democracy and elections:
+  - Concerns about threats to democratic institutions in Georgia
+  - Upholding the rule of law after clost elections
+  - Election integrity and secure vote counting
+  - Confidence in Georgia's voting systems and audits
+  - Voter ID requirements and their fairness
+  - Mail-in and absentee ballot rules and trust
+  - Proection of voting rights for all communities
+  - Political extremism and January-6-style concerns
+  Immigration and border/national security:
+  - Federal immigration policy's impact on Georgia communities
+  - Concerns about illegal immigration and enforcement in the state
+  - Invasion rhetoric versus labor and business needs
+  - Drug trafficking and cartel activity moving through Georgia
+  - Asylum and refugee resettlement in local communities
+  - Deportation policy and family impacts
+  Healthcare and insurance:
+  - Rising heathcare costs for Georgia families
+  - Insurance premiums and marketplace plan affordability
+  - High co-pays and deductibles limiting access to care
+  - Medicaid expasion debate and rural hospital closures
+  - Availability of mental health and addiction services
+  - Prescription drugs afforability and access
+  - Health coverage gaps, especially in rural and low-income areas
+  Crime, public safety, and gun violence:
+  - Violent crime rate in Atlanta and other cities
+  - Public safety and policing reforms or support
+  - Gun violence and everyday shootings
+  - High profile mass shootings and school safety
+  - Regulation of assault-style weapons and high-capacity magazines
+  - Community-based violence prevention programs
+  - Support, training, and accountability for law enforcement
+  Jobs, wages, and economic opportunity:
+  - New job creation in logistics, tech, film, and manufacturing
+  - Access to good-paying jobs without a four-year degree
+  - Wage growth and cost-of-living adjustments
+  - Workforce training and apprenticeships for emerging industries
+  - Small-business support and access to capital
+  - Role of unions and labor standards in Georgia's economy
+  K-12 education and parental rights:
+  - Funding and quality of Georgia public schools
+  - Teacher pay, retention, and classroom support
+  - School building infrastructure and safety
+  - Curriculum debates over race, history, and gender topics
+  - Parents' rights in curriculum and school policies
+  - Charter schools, magnet programs, and school choice options
+  - Voucher or education-savings-account proposals
+  Abortion and reproductive rights:
+  - State abortion bans and gestation limits
+  - Exceptions for rape, incest, and maternal health
+  - Enforcement of Georgia's post-Dobbs abortion laws
+  - Women's reproductive rights and medical privacy
+  - Bodily autonomy and government involvement in pregnancy decisions
+  - Fights over taxpayer funding for reproductive health services
+  Housing affordability and cost of rent:
+  - Rising rent in Atlanta, Savannah, Augusta, and college towns
+  - Affordable housing shortages near job centers
+  - Mortgage access and homeownership barriers
+  - Property insurance costs in storm-prone areas
+  - Homelessness in urban encampments and shelters
+  - Evictions, tenant protections, and landlord regulations
+  - Gentrification and displacement in redeveloping neighborhoods
+  Energy, utilities, and climate resilience:
+  - Electric rates and utility bills across Georgia
+  - Role of natural gas, nuclear (Plant Vogtle), and renewables
+  - Grid reliability during storms, heat waves, and cold snaps
+  - Renewable energy jobs in solar and clean tech
+  - Climate change impacts on Georgia's coasts and agriculture
+  - Environmental regulations on power plants and industry
+  Gun rights and gun regulation:
+  - Second Amendment rights and concealed-/permitless-carry lawa
+  - Background checks and closing loopholes
+  - Red-flag or extreme-risk-protection-order proposals
+  - Limits on assult-style weapons and large magazines
+  - School safety measures involving firearms
+  - Influence of gun-rights groups in Georgia politics
+  Environment,water,and disaster reilience:
+  - Drought management and water sharing e.g. tri-state water disputes
+  - Drinking water infrastructure and contamination concerns
+  - Flooding and storm-surge risks along the Georgia coast
+  - Conservation of forests, wetlands, and wildlife habits
+  - Climate-driven extreme weather and preparedness
+  - Disaster response and long-term recovery funding
+  Housing and homelessness services:
+  - Shelters and transitional housing availability
+  - Supportive housing for people with mental illness or addiction
+  - Encampment policies in cities and suburbs
+  - Coordination between state and local governments on homelessness
+  - Zoning and land-use rules affecting housing supply
+  Taxes and state budget priorities:
+  - State income tax and proposals to cut or flatten it
+  - Property tax pressures via local millage rates
+  - Sales tax and exemptions for essentials
+  - Use of state surpluses for relief or investment
+  - Business tax climate and incentives to attract employers
+  - Trade-offs in funding education, health, and infrastructures
+  Government spending, debt, and fiscal management:
+  - Overall size and growth of Georgia's state budget
+  - Calls for spending cuts versus targeted investments
+  - Use of rainy-day funds and reserves
+  - Concerns about waste, fraud, and mismanagement
+  - Efficiency reforms in state agencies and programs
+  Voting rights and access:
+  - Voter registration rules and proof-of-citizenship debates
+  - Impact of SB 202-style laws on access and turnout
+  - Voter roll maintenance and purges
+  - Early voting hours and weekend availabilty
+  - Absentee and mail voting rules and ballot drop boxes
+  - Polling-place locations and wait times
+  - ID requirements and effects on different groups
+  LGBTQ+ rights and culture war debates:
+  - Access to gender-affirming care for minors and adults
+  - School policies on pronouns, bathrooms, and sports participation
+  - Restrictions on drag performance and LGBTQ+ expression
+  - Religious-liberty exemptions versus anti-discrimination rules
+  - Debates over woke ideology and DEI policies in school and government
+  Infrastructure and transportation:
+  - Highway expansion and congestion relief around Atlanta and Savannah
+  - Public transit expansion (MARTA and regional systems)
+  - Freight and port infrastructure in Savannah and Brunswick
+  - Broadband build-out in rural communities
+  - Water and sewer system upgrades in aging cities
+  - Funding via state bonds, tolls, and federal dollars
+  Corruption, ethics, and political extremism:
+  - Corruption, ethics, and political extremism
+  - Lobbyist and special-interest influence at the Capitol
+  - Investigations or scandals involving state or local officials
+  - Concerns about far-right or far-left extremism shaping policy
+  - Transparency in campaign finance and outside spending
+  Race, policing, and civil rights:
+  - Racial disparities in policing and criminal justice
+  - Civil-rights protections in voting, housing, and employment
+  - Confederate monuments, history, and public sybolism
+  - Community-police relations and accountabilty measures
+  - Protests, movements, and public responses
+llm:
+  provider: deepseek
+  model: deepseek-chat
+context_glob: src/GA_senate_updates/context/*.jsonl
+cbg_data:
+  path: data/cbg/block_level_census_voting_us.csv
+  scope: state
+  id_col: block_group
+  state_col: state_postal
+  shapes_root: data/shapes/tl_2020_bg
+  google_trends_csv: ga_2026_senate_google_trends.csv
+base_race_id: ga_2026_senate

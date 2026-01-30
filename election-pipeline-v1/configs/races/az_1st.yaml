@@ -1,0 +1,300 @@
+# Each race has:
+# - id: short, filesystem-safe id
+# - label: human label you like seeing in dashboards/logs
+# - state: optional
+# - context: a one-liner injected into prompts (race framing)
+# - candidates: list of candidate display names
+# - issues_20: your canonical 20 issues for Step 0 selection
+# - llm: provider/model names used by your existing llm_clients.generate_response
+# - context_glob: where to find optional context packs (*.jsonl) for (candidate, issue|None)
+
+id: az_1st
+label:  "AZ 1st District (2026)"
+state: "AZ"
+context: "In the context of the 2026 House of Representatives race for Arizona's first congressional district being vacated by David Schweikert." 
+candidates:
+  -  "Christopher Ajluni"
+  -  "Brian Del Vecchio"
+  -  "Brandon Donnelly"
+  -  "Marlene Galán-Woods"
+  -  "Mark Robert Gordon"  
+  -  "Daniel Lucio"
+  -  "Rick McCartney"
+  -  "Angie Montoya"
+  -  "David Redkey"
+  -  "Amish Shah"
+  -  "Jonathan Treble"
+  -  "Jason Duey"
+  -  "Derrick Gallego"
+  -  "Kaitlin Purrington"
+  -  "Paul Reevs"
+  -  "Brandon Sowers"
+  -  "Gina Swoboda"
+  -  "John Trobough"
+default candidates:
+  -  "Jason Duey"  # Candidate A default
+  -  "Amish Shah"  # Candidate B default
+candidate_parties:
+  "Christopher Ajluni":  IND 
+  "Brian Del Vecchio":  DEM 
+  "Brandon Donnelly":  DEM
+  "Marlene Galán-Woods":  DEM
+  "Mark Robert Gordon":  DEM
+  "Daniel Lucio":  DEM
+  "Rick McCartney":  DEM
+  "Angie Montoya":  DEM
+  "David Redkey":  DEM
+  "Amish Shah":  DEM
+  "Jonathan Treble":  DEM
+  "Jason Duey":  GOP
+  "Derrick Gallego":  GOP
+  "Kaitlin Purrington":  GOP
+  "Paul Reevs":  GOP
+  "Brandon Sowers":  GOP
+  "Gina Swoboda":  GOP
+  "John Trobough":  GOP
+candidate_photos:
+  "Christopher Ajluni":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/ChristopherAjluni2025.jpeg" 
+  "Brian Del Vecchio":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Brian_Del_Vecchio_20250507_053004.png" 
+  "Brandon Donnelly":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Brandon_Donnelly_2025.jpeg"
+  "Marlene Galán-Woods":  "https://www.marleneforcongress.com/wp-content/uploads/sites/19/2023/08/Copy-of-_DSC6737.jpg"
+  "Mark Robert Gordon":  "https://images.squarespace-cdn.com/content/v1/6864cf8d88d0ce13f66b4a9d/2d49ba3c-92d6-46e5-b7f6-796b1c6ccf60/mrg_headshot_bg+-+final.png"
+  "Daniel Lucio":  "https://images.squarespace-cdn.com/content/v1/688fec20212e5736e815031a/0a9e1612-a6cc-4bd3-bbab-a66bfc61422c/PXL_20250305_182642925.PORTRAIT%7E2+%281%29.jpg"
+  "Rick McCartney":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Rick_McCartney_20250423_122040.jpg"
+  "Angie Montoya":  "https://run.imgix.net/aa7e7d40-418c-475b-8566-dc99c98e60c7/672fe644-3c23-465f-9d20-f7291e85e85d/672fe644-3c23-465f-9d20-f7291e85e85d.jpeg"
+  "David Redkey":  "https://lh3.googleusercontent.com/sitesv/AAzXCkeEQpSzR8WDI_ocovBErLTsO3NCKKLxVvDy2zIoGfXYGY8bm5-QekXR3kZewzIVte_MJE6ALV6dJqNcqoShESq7TFUHbfpS5ZKVX9M8-PczNSAeXMuAhtp7Ks-nQQ89_AWt5mD1m_fl0g2632E3Kw4ZEHO-iJjK_UOoL0HQM4apnCvStoun40PmTeIiBN3dAy45g6stD8_iF-M7UnqbAXovU2S5tJq6idTNluA=w1280"
+  "Amish Shah":  "https://azleg.gov/alisImages/MemberPhotos/55leg/House/SHAH.jpg"
+  "Jonathan Treble":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Jonathan_Treble_20250430_052651.png"
+  "Jason Duey":  "https://images.squarespace-cdn.com/content/v1/68f7fb393fb95a37a39cfd52/1dc6cd40-b136-462b-9909-788f6ba8e158/Larger+Pic.png?format=1000w"
+  "Derrick Gallego":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Derrick_Gallego_20250920_104101.jpg"
+  "Kaitlin Purrington": ""
+  "Paul Reevs":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Paul_Reevs_20251205_021743.jpg"
+  "Brandon Sowers":  ""
+  "Gina Swoboda":  "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Gina_Swoboda_%28cropped%29.jpg/500px-Gina_Swoboda_%28cropped%29.jpg"
+  "John Trobough":  "https://www.troboughforaz.com/assets/header-logo-vlJ3mxK3.avif"
+polymarket:
+  gop_primary_event_url: "https://polymarket.com/event/az-01-republican-primary-winner"
+issues_20:
+  - "Inflation and Cost of Living"
+  - "Housing Supply, Zoning, and Development Pressures"
+  - "Housing Affordability and Cost of Rent"
+  - "Immigration and Border Security"
+  - "Fentanyl Crisis and Substance Use"
+  - "Water and Environmental Conservation"
+  - "Extreme Heat, Heat Deaths, and Climate Resilience"
+  - "Crime and Public Safety"
+  - "Healthcare Access and Costs"
+  - "Economic Development and Jobs"
+  - "Taxes"
+  - "Energy Policy and Production"
+  - "Infrastructure"
+  - "Short-Term Rentals and Neighborhood Quality of Life"
+  - "Education Policy"
+  - "Technology and Artificial Intelligence (AI) Regulation"
+  - "Tech and Semiconductor Industry Growth"
+  - "Abortion and Reproductive Rights"
+  - "Gun Rights and Gun Control"
+  - "Homelessness and Public Space Safety"
+  - "Veterans' Affairs"
+  - "Social Security and Medicare Solvency"
+  - "Political Polarization and Bipartisanship"
+  - "Election Integrity and Voting Rights"
+  - "Foreign Policy and International Conflict"
+  - "National Debt and Fiscal Responsibility"
+issue_hints: 
+   "Inflation and Cost of Living":
+    - "rising prices"
+    - "grocery bills"
+    - "gas costs"
+    - "utility bills"
+    - "insurance premiums"
+    - "cost of living"
+    - "Phoenix inflation"
+   "Housing Supply, Zoning, and Development Pressures":
+    - "zoning battles"
+    - "density disputes"
+    - "development approvals"
+    - "Scottsdale planning commission"
+    - "NIMBY vs YIMBY"
+    - "land use decisions"
+   "Housing Affordability and Cost of Rent":
+    - "high rent"
+    - "home prices"
+    - "mortgage rates"
+    - "affordable housing"
+    - "inventory shortages"
+    - "rent spikes"
+   "Immigration and Border Security":
+    - "border crossings"
+    - "fentanyl trafficking"
+    - "migrant surge"
+    - "cartels"
+    - "border wall"
+    - "E-Verify"
+   "Fentanyl Crisis and Substance Use":
+    - "fentanyl overdoses"
+    - "opioid crisis"
+    - "drug treatment"
+    - "Narcan"
+    - "youth overdoses"
+    - "street drugs"
+   "Water and Environmental Conservation":
+    - "Colorado River"
+    - "drought"
+    - "groundwater pumping"
+    - "water restrictions"
+    - "lake levels"
+    - "water rights" 
+   "Extreme Heat, Heat Deaths, and Climate Resilience":
+    - "extreme heat alerts"
+    - "heat-related deaths"
+    - "cooling centers"
+    - "urban heat island"
+    - "grid strain from heat"
+    - "heat emergencies"
+   "Crime and Public Safety":
+    - "property crime"
+    - "auto theft"
+    - "violent crime"
+    - "police staffing"
+    - "school safety"
+    - "community safety"
+   "Healthcare Access and Costs":
+    - "premiums"
+    - "provider shortages"
+    - "insurance networks"
+    - "prescription costs"
+    - "Medicare coverage"
+    - "urgent care access"
+   "Economic Development and Jobs":
+    - "job growth"
+    - "tech hiring"
+    - "workforce development"
+    - "business expansion"
+    - "entrepreneurship"
+    - "labor demand"
+   "Taxes":
+    - "property taxes"
+    - "tax relief"
+    - "sales tax"
+    - "income tax rates"
+    - "business taxes"
+    - "assessment increases"
+   "Energy Policy and Production":
+    - "grid reliability"
+    - "power outages"
+    - "renewables"
+    - "natural gas"
+    - "solar expansion"
+    - "utility rates"
+   "Infrastructure":
+    - "road improvements"
+    - "freeway expansion"
+    - "traffic congestion"
+    - "101/51 corridor"
+    - "public transit"
+    - "water infrastructure"
+   "Short-Term Rentals and Neighborhood Quality of Life":
+    - "Airbnb regulation"
+    - "party houses"
+    - "STR licensing"
+    - "neighborhood complaints"
+    - "Scottsdale STR rules"
+    - "noise enforcement"
+   "Education Policy":
+    - "school choice"
+    - "vouchers"
+    - "curriculum transparency"
+    - "teacher shortages"
+    - "K-12 performance"
+    - "school funding"
+   "Technology and Artificial Intelligence (AI) Regulation":
+    - "AI oversight"
+    - "data privacy"
+    - "deepfakes"
+    - "content moderation"
+    - "algorithm transparency"
+    - "cybersecurity"
+   "Tech and Semiconductor Industry Growth":
+    - "TSMC construction"
+    - "Intel expansion"
+    - "chip manufacturing"
+    - "fab workforce"
+    - "semiconductor supply chains"
+    - "engineering job growth"
+   "Abortion and Reproductive Rights":
+    - "state abortion laws"
+    - "Dobbs decision"
+    - "clinic access"
+    - "fetal viability"
+    - "exceptions debate"
+    - "women's reproductive health"
+   "Gun Rights and Gun Control":
+    - "Second Amendment"
+    - "open carry"
+    - "background checks"
+    - "red flag laws"
+    - "gun safety"
+    - "concealed carry"
+   "Homelessness and Public Space Safety":
+    - "encampments"
+    - "public space concerns"
+    - "homeless services"
+    - "street homelessness"
+    - "tent cities"
+    - "city cleanups"
+   "Veterans' Affairs":
+    - "VA care"
+    - "veteran benefits"
+    - "PTSD support"
+    - "VA backlog"
+    - "veteran healthcare"
+    - "military retirement"
+   "Social Security and Medicare Solvency":
+    - "trust fund"
+    - "retirement benefits"
+    - "Medicare solvency"
+    - "COLA"
+    - "benefit protection"
+    - "senior healthcare"
+   "Political Polarization and Bipartisanship":
+    - "partisan division"
+    - "gridlock"
+    - "cross-aisle cooperation"
+    - "political extremism"
+    - "civility"
+    - "governance challenges"
+   "Election Integrity and Voting Rights":
+    - "mail ballots"
+    - "voter ID"
+    - "Maricopa vote issues"
+    - "ballot counting disputes"
+    - "early voting"
+    - "voting access"
+   "Foreign Policy and International Conflict":
+    - "China relations"
+    - "Israel conflict"
+    - "Ukraine war"
+    - "NATO"
+    - "defense spending"
+    - "global tensions"
+   "National Debt and Fiscal Responsibility":
+    - "national debt"
+    - "deficit reduction"
+    - "spending cuts"
+    - "government waste"
+    - "budget caps"
+    - "fiscal discipline"
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+context_glob:  "src/AZ_1st_updates/context/*.jsonl"
+cbg_data:
+  path:  "data/cbg/block_level_census_voting_us.csv"
+  scope:  "cd"
+  id_col:  "block_group"
+  state_col:  "state_postal"
+  cd_col: "cd119"
+  cd_value: 1
+  shapes_root:  "data/shapes/tl_2020_bg"   #  optional;  default  if  omitted
+  google_trends_csv:  "az_1st_2026_cd_google_trends.csv" 

@@ -1,0 +1,210 @@
+# Each race has:
+# - id: short, filesystem-safe id
+# - label: human label you like seeing in dashboards/logs
+# - state: optional
+# - context: a one-liner injected into prompts (race framing)
+# - candidates: list of candidate display names
+# - issues_20: your canonical 20 issues for Step 0 selection
+# - llm: provider/model names used by your existing llm_clients.generate_response
+# - context_glob: where to find optional context packs (*.jsonl) for (candidate, issue|None)
+
+id: mn_2026_senate
+label:  "MN 2026 Senate Race"
+state: "MN"
+context: "In the context of the 2026 Senate race in Minnesota for the open seat following Sen. Tina Smith's (D) retirement"
+candidates:
+  -  "Angie Craig"
+  -  "Peggy Flanagan"
+  -  "Billy Nord"
+  -  "Adam Schwarze"
+  -  "Tom Weiler"
+  -  "Royce White"
+default candidates:
+  -  "Angie Craig"  # Candidate A default
+  -  "Adam Schwarze"  # Candidate B default
+candidate_parties:
+  "Angie Craig":  DEM 
+  "Peggy Flanagan":  DEM 
+  "Billy Nord":  DEM
+  "Adam Schwarze":  GOP
+  "Tom Weiler":  GOP 
+  "Royce White":  GOP
+candidate_photos:
+  "Angie Craig":  "https://en.wikipedia.org/wiki/Angie_Craig#/media/File:Angie_Craig,_official_portrait_(119th_Congress).jpg" 
+  "Peggy Flanagan":  "https://en.wikipedia.org/wiki/Peggy_Flanagan#/media/File:Peggy_Flanagan_and_Premier_Kinew_(cropped).jpg"
+  "Billy Nord":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Billy_Nord_20250410_013423.jpeg"
+  "Adam Schwarze":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Adam_Schwarze_20250411_103131.jpeg"
+  "Tom Weiler":  "https://www.eplocalnews.org/wp-content/uploads/2022/04/tomweiler-450x563.jpeg"
+  "Royce White":  "https://en.wikipedia.org/wiki/Royce_White#/media/File:Royce_White_speaks_at_Native_Lives_Matter_Rally_(cropped).jpg"
+polymarket:
+  dem_primary_event_url: "https://polymarket.com/event/minnesota-democratic-senate-primary-winner"
+  gop_primary_event_url: "https://polymarket.com/event/minnesota-republican-senate-primary-winner"
+kalshi:
+issues_20:
+  -  "Economy, inflation, cost of living"
+  -  "Healthcare and insurance"
+  -  "Abortion and reproductive rights"
+  -  "Jobs, wages, and economic opportunity"
+  -  "K-12 education and parental rights"
+  -  "Threats to democracy and elections"
+  -  "Housing affordability and cost of rent"
+  -  "Crime, public safety, and gun violence"
+  -  "Energy, utilities, and climate resilience"
+  -  "Taxes and property tax relief"
+  -  "Gun rights and gun regulation"
+  -  "Government spending, debt, and budget"
+  -  "Immigration and border security"
+  -  "Environment, water, and climate resilience"
+  -  "Voting rights and access"
+  -  "Infrastructure and transportation"
+  -  "Housing and homelessness services"
+  -  "LGBTQ+ rights and culture wars"
+  -  "Corruption, ethics, and extremism"
+  -  "Social Security, Medicare, veterans"
+issue_hints: 
+   "Economy, inflation, cost of living":
+     -  "Inflation hitting Minnesota family budgets"
+     -  "Affordability of groceries in Twin Cities and outstate"
+     -  "Rising costs for heating and utilities in winter"
+     -  "Wage growth for manufacturing and service jobs"
+     -  "Gas prices for rural commuters and trucking"
+     -  "Grocery prices straining food-shelf demand"
+     -  "Utility bills amid harsh Minnesota winters"
+     -  "Economic security for working families"
+   "Healthcare and insurance":
+     -  "Healthcare costs for Minnesota families"
+     -  "Insurance premiums and MNsure marketplace"
+     -  "Prescription drug affordability for seniors"
+     -  "Rural hospital closures and access gaps"
+     -  "Mental health services post-opioid crisis"
+     -  "Medicaid expansion and coverage debates"
+     -  "Co-pays blocking specialist care"
+   "Abortion and reproductive rights":
+     -  "Post-Dobbs abortion access protections"
+     -  "Exceptions for rape, incest, health risks"
+     -  "IVF and fertility clinic safeguards"
+     -  "Reproductive rights in state consistution"
+     -  "Bodily autonomy vs. gestational limits"
+     -  "Taxpayer funding restrictions"
+   "Jobs, wages, and economic opportunity":
+     -  "Job creation in Mayo Clinic and 3M hubs"
+     -  "Living wages without college degrees"
+     -  "Workforce training for clean energy"
+     -  "Small business support post-inflation"
+     -  "Union rights in iron range mining"
+     -  "Economic diversification from farming"
+   "K-12 education and parental rights": 
+     -  "School funding and teacher pay rises"
+     -  "Classroom shortages in growing suburbs"
+     -  "Parents' rights in books and policies"
+     -  "School choice and charter expansions"
+     -  "Infrastructure for rural one-room schools"
+   "Threats to democracy and elections":
+     -  "Election integrity in close state races"
+     -  "Voter ID and same-day registration"
+     -  "Mail-in absentee ballot security"
+     -  "Gerrymandering and redistricting figths"
+     -  "Political extremism in legislature"
+     -  "Rule of law post-national events"
+   "Housing affordability and cost of rent":
+     -  "Rent spikes in Minneapolis-St. Paul"
+     -  "Home prices pricing out first buyers"
+     -  "Property taxes driving outstate flight"
+     -  "Evictions amid seasonal job economy"
+     -  "Homelessness in urban shelters"
+     -  "Zoning for multifamily near transit"
+   "Crime, public safety, and gun violence":
+     -  "Urban crime in Minneapolis recovery"
+     -  "Fentanyl overdoses amid opioid response"
+     -  "Gun violence prevention measures"
+     -  "School safety and active shooter drills"
+     -  "Law enforcement recruitment challenges"
+     -  "Bail reform impacts"
+   "Energy, utilities, and climate resilience":
+     -  "Carbon-free energy mandates by 2040"
+     -  "Utility rates from Xcel dominance"
+     -  "Grid reliability in polar vortex winters"
+     -  "Solar and wind farm expansions"
+     -  "Pipeline fights over Line 3/5"
+     -  "Flooding risks in Red River Valley"
+   "Taxes and property tax relief":
+     -  "Property tax caps for homeowners"
+     -  "Income tax brackets and rebates"
+     -  "Sales tax on essentials exemptions"
+     -  "Corporate tax climate for med-tech"
+     -  "Budget surplus for rebates or spending"
+     -  "Local aid formulas"
+   "Gun rights and gun regulation":
+     -  "Second Amendment in hunting culture"
+     -  "Permit-to-carry reforms"
+     -  "Background checks and red-flag laws"
+     -  "Assault weapon restrictions"
+     -  "School safety without arming staff"
+     -  "NRA vs. Everytown influence"
+   "Government spending, debt, and budget":
+     -  "State surplus allocation priorities"
+     -  "Pork in St. Paul session spending"
+     -  "Rainy-day fund for recessions"
+     -  "Efficiency in welfare programs"
+     -  "Federal matching funds debates"
+   "Immigration and border security":
+     -  "Refugee resettlement in rural towns"
+     -  "Asylum impacts on social welfare"
+     -  "Work visas for dairy farm labor"
+     -  "Sanctuary city policies in cities"
+     -  Drug trafficking via I-94
+   "Environment, water, and climate resilience": 
+     -  "Clean water from mining pollution"
+     -  "Lake Superior and Boundry Waters protection"
+     -  "PFAS contamination cleanups"
+     -  "Droughts hitting corn and soy farms"
+     -  "Wildfire smoke health impacts"
+     -  "Moose habitat conservation"
+   "Voting rights and access":
+     -  "Voter registration at DMVs"
+     -  "Early voting and no-excuse absentee"
+     -  "Polling access in Iron Range"
+     -  "Automatic registration proposals"
+     -  "Drop box security"
+   "Infrastructure and transportation":
+     -  "I-94 congestion relief"
+     -  "Rural broadband for farms"
+     -  "Bridge repairs post-floods"
+     -  "Light rail to southwest suburbs"
+     -  "Duluth port dredging"
+     -  "EV charging in North Woods"
+   "Housing and homelessness services":
+     -  "Winter shelters in Twin Cities"
+     -  "Supportive housing for vets"
+     -  "Encampments along Mississippi"
+     -  "Zoning for density near jobs"
+     -  "Mental health crisis teams"
+   "LGBTQ+ rights and culture wars":
+     -  "Gender-affirming care bans debate"
+     -  "School sports participation rules"
+     -  "Drag restrictions in public"
+     -  "DEI in universities like UMN"
+     -  "Religious exemptions for counseling"
+   "Corruption, ethics, and extremism": 
+     -  "Ethics scandals in DFL-Farmer-Labor"
+     -  "Lobbyist influence on mining bills"
+     -  "Campaign finance for primaries"
+     -  "Progressive vs. moderate fights"
+     -  "Transparency in PAC spending"
+   "Social Security, Medicare, veterans":
+     -  "Medicare for All expansions"
+     -  "VA access in rural VA hospitals"
+     -  "Social Security for iron miners"
+     -  "Pension protections for teachers"
+     -  "Veteran suicide prevention"
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+context_glob:  "src/MN_senate_updates/context/*.jsonl"
+cbg_data:
+  path:  "data/cbg/block_level_census_voting_us.csv"
+  scope:  "state"
+  id_col:  "block_group"
+  state_col:  "state_postal"
+  shapes_root:  "data/shapes/tl_2020_bg"   #  optional;  default  if  omitted
+  google_trends_csv:  "mn_2026_senate_google_trends.csv" 

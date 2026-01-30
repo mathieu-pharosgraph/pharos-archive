@@ -1,0 +1,256 @@
+# ======================
+# Basic race metadata
+# ======================
+id: wi_2026_governor
+label: "WI 2026 GOVERNOR Race"
+state: "WI"
+context: "In the context of the WI 2026 Governor race (open seat race with crowded primaries in both parties)"
+# ======================
+# Candidates
+# ======================
+candidates:
+  - "Mandela Barnes"
+  - "Tom Tiffany"
+  - "Francesca Hong"
+  - "Josh Schoemann"
+  - "Brett Hulsey"
+  - "Andy Manske"
+  - "David Crowley"
+  - "Sara Rodriguez"
+  - "Kelda Roys"
+  - "Joel Brennan"
+  - "Missy Hughes"
+  - "Zach Roper"
+
+default_candidates:
+  - "Mandela Barnes" #Candidate A default
+  - "Tom Tiffany" #Candidate B default
+candidate_parties:
+  - "Mandela Barnes": DEM 
+  - "Tom Tiffany": GOP
+  - "Francesca Hong": DEM
+  - "Josh Schoemann": GOP
+  - "Brett Hulsey": DEM
+  - "Andy Manske": GOP
+  - "David Crowley": DEM
+  - "Sara Rodriguez": DEM
+  - "Kelda Roys": DEM
+  - "Joel Brennan": DEM
+  - "Missy Hughes": DEM
+  - "Zach Roper": DEM
+candidate_photos:
+  - "Mandela Barnes": "https://weac.org/wp-content/uploads/2022/08/Mandela-Barnes.jpg"
+  - "Tom Tiffany": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1000w,f_auto,q_auto:best/rockcms/2023-08/230801-tom-tiffany-jm-1019-56b5c7.jpg"
+  - "Francesca Hong": "https://wisconsinpublictv.s3.us-east-2.amazonaws.com/wp-content/uploads/2025/09/politics-election-2026-governor-hong-committee-1536x864.jpg"
+  - "Josh Schoemann": "https://www.gannett-cdn.com/authoring/authoring-images/2025/05/04/PMJS/83447697007-mjs-schoemann-4.jpg?width=2560"
+  - "Brett Hulsey": "https://wisconsinexaminer.com/wp-content/uploads/2025/09/brett-hulsey.jpg"
+  - "Andy Manske": "https://npr.brightspotcdn.com/dims4/default/f6446d7/2147483647/strip/true/crop/400x400+0+0/resize/1760x1760!/format/webp/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F65%2F5a%2F645b499d4b40bac37bc993482fae%2Fmanske.jpg"
+  - "David Crowley": "https://npr.brightspotcdn.com/dims4/default/4241ca3/2147483647/strip/true/crop/640x427+0+0/resize/1760x1174!/format/webp/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F4c%2Fcb%2F7204622c4b719f385cec70074ec1%2Fcrowley.jpg"
+  - "Sara Rodriguez": "https://www.milwaukeemag.com/wp-content/uploads/2026/01/Sara-Rodriguez-1024x683.jpg"
+  - "Karla Roys": "https://www.milwaukeemag.com/wp-content/uploads/2026/01/Kelda-Roys-for-Governor-1536x1081.jpg"
+  - "Joel Brennan": "https://www.milwaukeemag.com/wp-content/uploads/2026/01/20251114-R4_09055-1024x683.jpg"
+  - "Missy Hughes": "https://www.milwaukeemag.com/wp-content/uploads/2026/01/250906-Missy-Hughes-0010-1536x1024.jpg"
+  - "Zach Roper": "https://snworksceo.imgix.net/car/eca5796f-ffc7-4235-8355-7c3287372ec7.sized-1000x1000.jpg?w=1000&dpr=2"
+polymarket:
+  
+  dem_primary_event_url: "https://polymarket.com/event/wisconsin-governor-democratic-primary-winner"
+  gop_primary_event_url: "https://polymarket.com/event/wisconsin-governor-republican-primary-winner"
+ 
+kalshi:
+  gop_primary_market_url: "https://kalshi.com/markets/kxgovwinomr/wisconsin-republican-governor-nomination/kxgovwinomr-26"
+  dem_primary_market_url: "https://kalshi.com/markets/kxgovwinomr/wisconsin-republican-governor-nomination/kxgovwinomr-26"
+# ======================
+# Issues (pick ~20 canonical issues for this race)
+# ======================
+issues_20:
+  - "Cost of Living & Inflation"
+  - "State and Local Taxes"
+  - "Affordable Housing"
+  - "Health care access and costs"
+  - "Jobs, wages and growth"
+  - "Education funding and K-12 policy"
+  - "Childcare and family supports"
+  - "Abortion and reproductive rights"
+  - "Crime, policing, and public safety"
+  - "Immigration and border policy framing"
+  - "Rural-urban divide and regional equity"
+  - "Infrastructure, transportation and transit"
+  - "Energy costs and climate policy"
+  - "Democracy, elections and voting rules"
+  - "Higher education and workforce pipelines"
+  - "Public health and mental health"
+  - "Environment, water and agriculture"
+  - "Government size, efficiency and regulation"
+  - "Social and cultural issues"
+  - "Safefy net and poverty programs"
+  # If you include more than 20, be aware that some scripts may only use the first 20.
+# ======================
+# Issue hints
+# IMPORTANT: keys must exactly match items from issues_20 above
+# ======================
+issue_hints:
+  "Cost of Living & Inflation":
+    - "Grocery, fuel, and utilities prices outpacing wage growth"
+    - "Trade-offs households make between rent/mortage and essentials"
+    - "Pressure on retireees and fixed-income voters in small towns"
+    - "Differing candidate prescriptions: tax cuts vs targeted subsidies vs wage policy"
+    - "Salience among swing-suburban voters who feel one bad bill away from crisis"
+    
+  "State and Local Taxes":
+    - "Property-tax freezes vs school and municipal funding needs"
+    - "Perceptions of Wisconsin's overall tax burden vs neighboring states"
+    - "Middle-class tax relief vs cuts tilted towards high earners"
+    - "Business-tax incentives tied to manufacturing and rural employers"
+    - "Linking tax reform to population retention and in-migration"
+  
+  "Affordable Housing":
+    - "Starter home shortage and rising rents in Madison/Milwaukee suburbs"
+    - "Zoning reform vs local control debates"
+    - "Incentives for infill, mixed income and workforce housing near job centers"
+    - "Rural housing stock and aging/low-quality units in small towns"
+    - "Property-tax and assessment practices driving housing insecurity"
+
+  "Health care access and costs":
+    - "Premiums, deductibles, and out-of-pocket costs for working families"
+    - "BadgerCare expansion vs cost and dependency framing"
+    - "Hospital and clinic access in rural northern and western counties"
+    - "Behavioral and mental-health service shortages statewide"
+    - "Reproductive health, contraception, and abortion-related care access"
+
+  "Jobs, wages and growth":
+    - "Manufacturing job stability vs automation and offshoring"
+    - "Attracting high-wage sectors (advanced manufacturing, tech, clean energy)"
+    - "Small-business climate: permitting, regulation, and access to capital"
+    - "Regional disparities in job opportunities between Milwaukee/Madison and rural north/central areas"
+    - "Aligning workforce training with employer demand (tech schools, apprenticeships)"
+ 
+  "Education funding and K-12 policy":
+    - "Per-pupil funding levels and revenue caps post-Evers"
+    - "Teacher shortages, pay, and classroom conditions"
+    - "Voucher and school-choice expansion vs support for traditional public schools"
+    - "Culture-war curriculum fights (DEI, race, gender, civics)"
+    - "Rural school consolidation and long bus routes"   
+
+  "Childcare and family supports":
+    - "Shortage of childcare slots, especially in rural and exurban areas"
+    - "Cost of childcare vs typical earnings for two-parent working households"
+    - "Proposals for universal pre-K or expanded public subsidies"
+    - "Regulatory burdens on small childcare providers vs quality standards"
+    - "Intersection with workforce participation, especially among women" 
+   
+  "Abortion and reproductive rights":
+    - "State-level protections vs bans, exceptions, and gestational limits"
+    - "Interaction with old zombie statutes and recent court decisions"
+    - "Impact on suburban, college-educated, and younger female turnout"
+    - "Messaging linking abortion rights to broader personal-freedom frames"
+    - "GOP attempts to shift discussion to contraception and maternal health" 
+     
+  "Crime, policing, and public safety":
+    - "Perceptions of violent crime in Milwaukee vs actual trend lines"
+    - "State aid for local law enforcement recruitment and retention"
+    - "Prosecutorial discretion, bail reform, and repeat-offender narratives"
+    - "Gun safety laws vs Second Amendment mobilization"
+    - "Community-policing, violence-interruption, and youth-program investments"
+      
+  "Immigration and border policy framing":
+    - "Use of national border-security frames in a state-level governor's race"
+    - "Local law-enforcement cooperation with federal immigration authorities"
+    - "Economic reliance on immigration labor in agriculture and food processing"
+    - "Services for undocumented or mixed-status families (education, health)"
+    - "Voter fatigue vs continued salience of immigration messaging" 
+       
+  "Rural-urban divide and regional equity":
+    - "Perceived neglect of rural infrastructure and health care"
+    - "Economic development strategies tailored to small towns vs metros"
+    - "Cultural resentments toward Madison or Milwaukee politics"
+    - "Broadband, roads, and transit as tangible equity metrics"
+    - "Party strategies to break even in hostile regions vs full permission"
+     
+  "Infrastructure, transportation and transit":
+    - "Highway and local road maintenance backlogs"
+    - "Transit options in Milwaukee/Madison vs car-dependence in suburbs and rural areas"
+    - "Debates over high-speed rail and intercity connections"
+    - "Use of federal infrastructure dollars and fair-share distribution"
+    - "Climate resiliance infrastructure (stormwater, grid resilience)"
+     
+  "Energy costs and climate policy":
+    - "Electricity and heating costs for households and manufacturers"
+    - "Renewable-energy expansion vs reliability and siting fights"
+    - "Carbon reduction targets for buildings and industry"
+    - "Role of utilities, regulators, and the governor in setting energy mix"
+    - "Energy projects as drivers of jobs in rural counties"   
+     
+  "Democracy, elections and voting rules":
+    - "Early voting, mail voting, and ballot drops box rules"
+    - "Election-administration oversight and pressure on local clerks"
+    - "Legislative and gubernatorial powers over certification and electors"
+    - "Positions on 2020 election legitimacy and Jan. 6th"
+    - "Voter-ID modifications and their impact on turnout" 
+   
+  "Higher education and workforce pipelines":
+    - "UW campus funding and program cuts in regional centers"
+    - "Tutition levels vs in-state aid/grant expansions"
+    - "Tech-college and apprenticeship pipelines for skilled trades"
+    - "Campus free-speech, DEI, and ideological battles"
+    - "Brain-drain and graduate retention within Wisconsin" 
+  
+  "Public health and mental health":
+    - "Post pandemic public-health infrastructure and funding"
+    - "Youth mental-health crises and school-based services"
+    - "Addiction treatment and opioid-crisis responses in rural and urban areas"
+    - "County human-services capacity and wait lists"
+    - "Telehealth access tied to broadband expansion"   
+
+  "Environment, water and agriculture":
+    - "PFAS and other contaminant in drinking water"
+    - "Agricultural runoff and lake/river water quality"
+    - "Farm income stability, consolidation, and dairy prices"
+    - "Land-use conflicts between development, agriculture, and conservation"
+    - "Renewable-energy siting on farmland (wind, solar)"  
+  
+  "Government size, efficiency and regulation":
+    - "Regulatory burden on small businesses, housing, energy, and health care sectors"
+    - "Digitalization/AI proposals to streamline state services"
+    - "Sunset reviews and rule-reduction targets"
+    - "Framing government employees as partners vs bureaucrats"
+    - "Anti-corruption, transparency, and ethics enforcement narratives"
+ 
+  "Social and cultural issues":
+    - "LGBTQ+ rights, especially trans youth health care and sports participation"
+    - "Book bans, school-library content, and parental-rights claims"
+    - "Campus and workplace DEI programs"
+    - "Confederate/controversial monuments and naming debates are lower-salience but symbolically potent"
+    - "Use of national culture war cues to mobilize base voters"   
+
+  "Safefy net and poverty programs":
+    - "Food assistance adequacy as grocery prices climb"
+    - "Rent assistance and homelessness responses in metro areas"
+    - "Cash assistance and work requirements debates"
+    - "Supports for seniors, disabled residents and caregivers"
+    - "Integration/coordination of benefits to reduce red tape"
+  # ...continue for every issue defined in issues_20...
+
+# ======================
+# LLM configuration
+# ======================
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+
+# ======================
+# Optional context packs
+# ======================
+context_glob: "src/WI_governor_updates/context/*.jsonl"
+
+# ======================
+# CBG / precinct-level data configuration
+# scope: "state" means: all block groups for the given state
+# ======================
+cbg_data:
+  path: "data/cbg/block_level_census_voting_us_with_cd.csv"
+  scope: "state"
+  id_col: "block_group"
+  county_col: "county"
+  state_col: "state_postal"
+  shapes_root: "data/shapes/tl_2020_bg"   # optional
+  google_trends_csv: "data/trends/wi_2026_governor_google_trends.csv"

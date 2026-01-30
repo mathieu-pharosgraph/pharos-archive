@@ -1,0 +1,362 @@
+id: mi_2026_senate_dem_primary
+label: MI 2026 Democratic Senate Primary
+state: MI
+context: In the context of the 2026 statewide primary and general election in Michigan
+  for the open Senate seat being vacated by Gary Peters.  This is the Democratic primary
+  for this race.
+candidates:
+- Haley Stevens
+- Mallory McMorrow
+- Abdul El‑Sayed
+- Rachel Howard
+default_candidates:
+- Haley Stevens
+- Mike Roges
+candidate_parties:
+  Haley Stevens: DEM
+  Mallory McMorrow: DEM
+  Abdul El‑Sayed: DEM
+  Rachel Howard: DEM
+candidate_photos:
+  Haley Stevens: https://stevens.house.gov/sites/evo-subsites/stevens.house.gov/files/styles/large/public/evo-media-image/Haley_Stevens.jpg
+  Mallory McMorrow: https://senatedems.com/mcmorrow/wp-content/uploads/sites/14/2023/02/MDS_McMorrow_DSC5342_dec20.jpg
+  Abdul El‑Sayed: https://abdulforsenate.com/wp-content/uploads/2025/04/Group-1311-2-1024x729.png
+  Rachel Howard: https://rachelforussenate.org/Rachel_Professional.jpg
+polymarket:
+  event_url: https://polymarket.com/event/michigan-democratic-senate-primary-winner
+issues_20:
+- Inflation and Cost of Living
+- Economic Development and Jobs
+- Trade, Tariffs, and Global Competition
+- Union Rights and Labor Power
+- Electric Vehicles and Auto Industry Transition
+- Abortion and Reproductive Rights
+- Healthcare Access and Costs
+- Housing Affordability and Property Taxes
+- Energy Policy and Production
+- Infrastructure
+- Taxes
+- Social Security and Medicare Solvency
+- Opioids, Fentanyl, and Addiction
+- Crime and Public Safety
+- Immigration and Border Security
+- Gun Rights and Gun Control
+- Education Policy
+- Water and Environmental Conservation
+- Election Integrity and Voting Rights
+- Democracy, Political Violence, and Institutional Stability
+- National Debt and Fiscal Responsibility
+- Veterans' Affairs
+- Agriculture and Rural Development
+- Political Polarization and Bipartisanship
+- Foreign Policy and International Conflict
+- Technology and Artificial Intelligence (AI) Regulation
+issue_hints:
+  Inflation and Cost of Living:
+  - inflation
+  - cost of living
+  - grocery prices
+  - gas prices
+  - consumer prices
+  - household budgets
+  - wage growth
+  - supply chain
+  - CPI
+  - rent increases
+  - affordability
+  - insurance premiums
+  - utility bills
+  Economic Development and Jobs:
+  - job creation
+  - small business
+  - workforce training
+  - manufacturing
+  - investment
+  - entrepreneurship
+  - tax incentives
+  - industrial parks
+  - rural jobs
+  - reshoring
+  - plant expansion
+  - union jobs
+  - factory investment
+  Trade, Tariffs, and Global Competition:
+  - tariffs
+  - China trade
+  - USMCA
+  - import competition
+  - export markets
+  - supply chain reshoring
+  - trade retaliation
+  Union Rights and Labor Power:
+  - collective bargaining
+  - right to work
+  - labor strikes
+  - union contracts
+  - UAW
+  - organizing
+  - wage negotiations
+  Electric Vehicles and Auto Industry Transition:
+  - EV production
+  - battery plants
+  - auto manufacturing
+  - automation
+  - non-union plants
+  - clean vehicle mandates
+  - auto supplier layoffs
+  Abortion and Reproductive Rights:
+  - Dobbs
+  - abortion exceptions
+  - women's health
+  - fetal heartbeat
+  - late-term
+  - parental consent
+  - contraception
+  - clinic regulations
+  - reproductive freedom
+  - constitutional protections
+  Healthcare Access and Costs:
+  - premiums
+  - drug prices
+  - price transparency
+  - Medicare
+  - Medicaid
+  - rural hospitals
+  - telehealth
+  - preexisting conditions
+  - provider shortage
+  - hospital closures
+  - mental health access
+  - prescription affordability
+  Housing Affordability and Property Taxes:
+  - rent hikes
+  - home prices
+  - property tax increases
+  - housing shortages
+  - first-time buyers
+  - zoning reform
+  Energy Policy and Production:
+  - oil and gas
+  - natural gas
+  - nuclear
+  - renewables
+  - pipelines
+  - permits
+  - EPA rules
+  - grid reliability
+  - domestic energy
+  - battery plants
+  - EV manufacturing
+  - energy transition
+  Infrastructure:
+  - roads and bridges
+  - highways
+  - airports
+  - rail
+  - ports
+  - broadband
+  - water systems
+  - IIJA
+  - permits
+  - EV charging stations
+  - public transit
+  - freight corridors
+  Taxes:
+  - tax relief
+  - tax reform
+  - small business taxes
+  - corporate tax
+  - middle-class tax
+  - child tax credit
+  - R&D credit
+  - IRS enforcement
+  - marginal rates
+  - retirement income taxes
+  - property taxes
+  Social Security and Medicare Solvency:
+  - trust fund
+  - solvency
+  - entitlement reform
+  - means testing
+  - retirement age
+  - COLA
+  - Part D
+  - fraud prevention
+  - retirement security
+  - pension protection
+  Opioids, Fentanyl, and Addiction:
+  - opioid crisis
+  - overdose deaths
+  - fentanyl trafficking
+  - drug treatment
+  - rehab access
+  - Narcan
+  Crime and Public Safety:
+  - violent crime
+  - policing
+  - law enforcement
+  - bail reform
+  - prosecution
+  - fentanyl
+  - drug trafficking
+  - community policing
+  - juvenile crime
+  - carjackings
+  - gang violence
+  - repeat offenders
+  Immigration and Border Security:
+  - border security
+  - E-Verify
+  - asylum
+  - border wall
+  - visa system
+  - deportation
+  - sanctuary cities
+  - cartels
+  - human trafficking
+  - migrant crime
+  - border surge
+  - fentanyl smuggling
+  Gun Rights and Gun Control:
+  - Second Amendment
+  - background checks
+  - red flag laws
+  - assault weapons
+  - concealed carry
+  - school safety
+  - firearm safety
+  - NICS
+  - mass shootings
+  - gun buybacks
+  Education Policy:
+  - school choice
+  - charter schools
+  - parents' rights
+  - curriculum
+  - teacher pay
+  - K-12
+  - career and technical
+  - STEM
+  - higher education
+  - skilled trades
+  - community colleges
+  - apprenticeships
+  Water and Environmental Conservation:
+  - clean water
+  - watersheds
+  - flood mitigation
+  - drought
+  - wetlands
+  - water permits
+  - conservation
+  - lead pipes
+  - PFAS
+  - industrial contamination
+  - Great Lakes
+  - lead contamination
+  - chemical spills
+  - toxic runoff
+  - drinking water safety
+  - industrial dumping
+  - environmental remediation
+  Election Integrity and Voting Rights:
+  - voter ID
+  - vote by mail
+  - absentee ballots
+  - audits
+  - HAVA
+  - redistricting
+  - gerrymandering
+  - campaign finance
+  - ballot access
+  - election interference
+  Democracy, Political Violence, and Institutional Stability:
+  - election workers
+  - political threats
+  - domestic extremism
+  - government legitimacy
+  - democratic institutions
+  National Debt and Fiscal Responsibility:
+  - national debt
+  - deficit
+  - balanced budget
+  - spending cuts
+  - entitlements
+  - budget caps
+  - debt ceiling
+  - waste fraud abuse
+  - PAYGO
+  - government overspending
+  - fiscal discipline
+  Veterans' Affairs:
+  - VA care
+  - PACT Act
+  - mental health
+  - PTSD
+  - homelessness
+  - benefits backlog
+  - transition to civilian life
+  - TBI
+  - burn pit exposure
+  - veterans housing
+  Agriculture and Rural Development:
+  - farm bill
+  - USDA
+  - crop insurance
+  - ag exports
+  - rural broadband
+  - livestock
+  - farm credit
+  - biofuels
+  - ag research
+  - fertilizer costs
+  - tariff impacts
+  - family farms
+  Political Polarization and Bipartisanship:
+  - civility
+  - cross-aisle cooperation
+  - regular order
+  - gridlock
+  - problem solvers
+  - compromise
+  - governance
+  - extremism
+  - party division
+  Foreign Policy and International Conflict:
+  - NATO
+  - Ukraine
+  - Israel
+  - Indo-Pacific
+  - China
+  - Iran
+  - sanctions
+  - defense spending
+  - alliances
+  - supply chain security
+  - trade wars
+  Technology and Artificial Intelligence (AI) Regulation:
+  - AI safety
+  - data privacy
+  - content moderation
+  - Section 230
+  - cybersecurity
+  - chips
+  - semiconductors
+  - misinformation
+  - deepfakes
+  - algorithm regulation
+llm:
+  provider: deepseek
+  model: deepseek-chat
+context_glob: src/MI_senate_updates/context/*.jsonl
+cbg_data:
+  path: data/cbg/block_level_census_voting_us.csv
+  scope: state
+  id_col: block_group
+  county_col: county
+  state_col: state_postal
+  shapes_root: data/shapes/tl_2020_bg
+  google_trends_csv: mi_2026_senate_google_trends.csv
+default candidates:
+- Haley Stevens
+base_race_id: mi_2026_senate

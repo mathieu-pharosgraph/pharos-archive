@@ -1,0 +1,231 @@
+id: tx_2026_senate_gop_primary
+label: TX 2026 GOP Senate Primary
+state: TX
+context: 'In the context of the 2026 Senate race in Texas (incumbent: John Cornyn)  This
+  is the Republican primary for this race.'
+candidates:
+- John Cornyn
+- Ken Paxton
+- Wesley Hunt
+default candidates:
+- John Cornyn
+candidate_parties:
+  John Cornyn: GOP
+  Ken Paxton: GOP
+  Wesley Hunt: GOP
+candidate_photos:
+  John Cornyn: https://en.wikipedia.org/wiki/John_Cornyn#/media/File:John_Cornyn.jpg
+  Ken Paxton: https://en.wikipedia.org/wiki/Ken_Paxton#/media/File:Ken_Paxton_(54816860552)_(cropped).jpg
+  Wesley Hunt: https://en.wikipedia.org/wiki/Wesley_Hunt#/media/File:Rep._Wesley_Hunt_official_photo.jpg
+polymarket:
+  event_url: https://polymarket.com/event/texas-republican-senate-primary-winner
+issues_20:
+- Economy, inflation, cost of living
+- Immigration and border security
+- Threats to Democracy and elections
+- Healthcare and insurance
+- Crime, public safety, and gun violence
+- K-12 education and partental rights
+- Taxes and property tax relief
+- Housing affordability and cost of rent
+- Energy, oil & gas, and the electric grid
+- Jobs, wages, and economic opportunity
+- Abortion and reproductive rights
+- Detailed immigration policy and reform
+- Gun rights and gun regulation
+- Environment, water, and climate resilience
+- Housing and homelessness services
+- Government spending, debt, and budget priorities
+- Voting rights and access
+- LGBTQ+ rights and culture war issues
+- Infrastructure and transportation
+- Corruption, ethics, and political extremism
+issue_hints:
+  Economy, inflation, cost of living:
+  - Inflation impact on Texas households
+  - Affordability of everyday goods and services
+  - Rising cost of living in Texas cities and rural areas
+  - Wage growth and stagnation concerns
+  - Job market health and umemployment rates
+  - Overall Texas economic strength and outlook
+  - Gasoline price fluctuations affecting commuters
+  - Grocery prices affecting family budgets
+  - Ultility bills, including water, gas, and electricity
+  - Economic security for middle and working class families
+  Immigration and border security:
+  - Securing the Texas-Mexico border
+  - Illegal immigration enforcement and control
+  - Perception of invasion at the border
+  - Cartel activity and its local impacts
+  - Human smuggling operations across the border
+  - Drug trafficking through Texas border regions
+  - Construction and maintenance of the border wall
+  - Asylum process and backlogs
+  - Deportation policies and practices
+  - Sanctuary city policies and controversies
+  - Border Patrol resource adequacy and effectiveness
+  Threats to Democracy and elections:
+  - Concerns about threats to democractic institutions
+  - Upholding the rule of law in elections
+  - Election integrity safeguards
+  - Ensuring secure elections from tampering
+  - Voter identification laws and requirements
+  - Use and regulation of mail-in ballots
+  - Protection and expansion of voting rights
+  - Political extremism's impact on democracy
+  Healthcare and insurance:
+  - Rising healthcare costs burdening families
+  - Insurance premium increases
+  - High co-pays and deductibles limiting access
+  - Medicaid expansion debate and rural hospital funding
+  - Mental healthcare availabilty and funding
+  - Prescription drug affordability
+  - Health coverage accessibility for Texas
+  Crime, public safety, and gun violence:
+  - Rates of violent crime in Texas communities
+  - Public safety and policing effectiveness
+  - Gun violence incidents and prevention strategies
+  - Responses to mass shootings
+  - Regulation or ban of assualt-style weapons
+  - Community safety programs and initiatives
+  - Support and resources for law enforcement
+  - Pretrial detention policies and bail reform
+  K-12 education and partental rights:
+  - Funding levels for public schools
+  - Teacher pay and retention issues
+  - State of school infrastructure
+  - Curriculum content controversies
+  - Expanding parents' rights in schooling decisions
+  - Education savings accounts (ESAs) and vouchers
+  - School choice and charter school policies
+  Taxes and property tax relief:
+  - Property tax levels and reforms
+  - Tax relief measures for homeowners
+  - Homestead exemption updates
+  - Calls for tax cuts generally
+  - Texas' lack of a state income tax
+  - Sales tax rates and impacts
+  Housing affordability and cost of rent:
+  - Availability of affordable housing options
+  - Rising rent prices impacting families
+  - Mortgage availabilty and rates
+  - Property insurance costs and controversies
+  - Utility costs for housing
+  - Housing shortages and growth barriers
+  - Homelessness rates and services
+  - Eviction protections and policies
+  - Effects of gentrification in urban areas
+  Energy, oil & gas, and the electric grid:
+  - Role of oil and gas in Texas Economy
+  - Energy independence and security arguements
+  - Texas Energy Fund and state energy policy
+  - Electric grid reliability and blackouts
+  - Renewable energy development, wind, and solar
+  - Pipeline infrastructure maintenance and expansion
+  - Climate regulations affecting energy sector
+  Jobs, wages, and economic opportunity:
+  - Job creation efforts and programs
+  - Availability of good-paying jobs
+  - Wage growth strategies
+  - Workforce training and apprenticeships
+  - Support for small businesses
+  - Role and regulation of unions
+  - Right-to-work laws and debates
+  - Economic growth projections and policies
+  Abortion and reproductive rights:
+  - Abortion bans and restrictions
+  - Exceptions allowed under abortion laws
+  - Heartbeat bill specifics
+  - Hyde Amendment concerning taxpayer funding
+  - Women's reproductive rights protections
+  - Bodily autonomy debates
+  - Opposition to taxpayer-funded abortion
+  Detailed immigration policy and reform:
+  - Paths to citizenship proposals
+  - Policies for Dreamers and DACA recipients
+  - Humane detention and treatment standards
+  - Due process in deportation proceedings
+  - Family separation policies and criticism
+  - Improvements to asylum system
+  - Work permits for immigrants
+  Gun rights and gun regulation:
+  - Second Amendment Protections
+  - Gun ownership rights
+  - Constitutional carry laws
+  - Background check requirements
+  - Red flag laws for gun violence prevention
+  - Restrictions on assault-style weapons
+  - School safety gun policies
+  - National Rifle Association(NRA) influence
+  Environment, water, and climate resilience:
+  - Drought management and planning
+  - Water infrastructure projects
+  - Flood control and prevention
+  - Conservation efforts
+  - Climate change impacts and responses
+  - Air quality regulations
+  - Environmental protection rules
+  - Extreme weather event prevention
+  - Disaster recovery efforts
+  Housing and homelessness services:
+  - Services for homeless populations
+  - Shelter availability and quality
+  - Supportive housing programs
+  - Mental health services for homeless
+  - Encampment management policies
+  - Zoning laws affecting housing
+  - Local government control over housing issues
+  Government spending, debt, and budget priorities:
+  - State budget surplus management
+  - Calls for spending cuts
+  - Fiscal responsbility debates
+  - Rainy day fund policies
+  - Government savings and reserves
+  - Addressing state deficits
+  - Efforts to reduce wasteful spending
+  - Improving government efficiency
+  Voting rights and access:
+  - Voter registraction requirements
+  - Proof of citizenship controversies
+  - Voter roll purge policies
+  - Early voting access
+  - Mail-in voting rules and restrictions
+  - Number and location of polling places
+  - Identification requirements for voters
+  LGBTQ+ rights and culture war issues:
+  - Access to transgender care and health  services
+  - Bathroom bill legislation
+  - Restrictions on drag shows and performances
+  - Religious liberty claims and exemptions
+  - Anti-discrimination protections for LGBTQ+
+  - Opposition to woke ideology in schools and government
+  - Diversity, equality, and includion (DEI) policies
+  Infrastructure and transportation:
+  - Road and highway conditions and expansion
+  - Traffic congestion solutions
+  - Public transit development
+  - Broadband internet expansion
+  - Water infrastructure updates
+  - Port and shipping facilities improvements
+  - Funding through bonds and taxes
+  Corruption, ethics, and political extremism:
+  - Corruption investigations and prevention
+  - Ethics reform efforts
+  - Influence of special interests and lobbyists
+  - Concerns about political extremism
+  - Trumpism influence in Texas politics
+  - Establishment vs. MAGA factionalism
+  - Accountability measures for public officials
+  - Transparency in government operations
+llm:
+  provider: deepseek
+  model: deepseek-chat
+context_glob: src/TX_senate_updates/context/*.jsonl
+cbg_data:
+  path: data/cbg/block_level_census_voting_us.csv
+  scope: state
+  id_col: block_group
+  state_col: state_postal
+  shapes_root: data/shapes/tl_2020_bg
+  google_trends_csv: tx_2026_senate_google_trends.csv
+base_race_id: tx_2026_senate

@@ -1,0 +1,233 @@
+# ======================
+# Basic race metadata
+# ======================
+id: az_2026_governor
+label: "AZ 2026 GOVERNOR Race"
+state: "AZ"
+context: "In the context of the AZ 2026 Governor race (incumbent Katie Hobbs a democrat faces Andy Biggs, Karrin Taylor Robson & David Schweikert)."
+# ======================
+# Candidates
+# ======================
+candidates:
+  - "Katie Hobbs"
+  - "Andy Biggs"
+  - "Karrin Taylor Robson"
+  - "David Schweikert"
+  - "Leezah Sun"
+default_candidates:
+  - "Katie Hobbs" #Candidate A default
+  - "Andy Biggs" #Candidate B default
+candidate_parties:
+  - "Katie Hobbs": DEM 
+  - "Andy Biggs": GOP
+  - "Karrin Taylor Robson": GOP
+  - "David Schweikert": GOP
+  - "Leezah Sun": IND
+candidate_photos:
+  - "Katie Hobbs": "https://www.nga.org/wp-content/uploads/2023/01/governor-katie-hobbs-scaled.jpeg"
+  - "Andy Biggs": "https://accountability.gop/wp-content/uploads/2021/01/image-13-683x1024-500x500-c-default.jpeg"
+  - "Karrin Taylor Robson": "https://fedsoc.org/cdn-cgi/image/fit=scale-down,width=320,format=jpeg/https://fedsoc-cms-public.s3.amazonaws.com/headshots/W2mUWMg0fPipbGEWoK24LPYdzrMa8QFbi5aZzBi9.png"
+  - "David Schweikert": "https://npr.brightspotcdn.com/dims4/default/68ef457/2147483647/strip/true/crop/948x701+0+0/resize/1760x1302!/format/webp/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fs3fs-public%2FDavid-Schweikert-cover-20181221.png"
+  - "Leezah Sun": "https://images.axios.com/NtI95Fx2cyaa1eFuNNslL-Uldbs=/0x0:1920x1080/1920x1080/2023/12/07/1701975363916.png?w=3840"
+polymarket:
+  # no dem market for govenor in AZ
+  gop_primary_event_url: "https://polymarket.com/event/arizona-governor-republican-primary-winner"
+ 
+kalshi:
+  gop_primary_market_url: "https://kalshi.com/markets/kxgovaznomr/arizona-governor-republican-nominee/kxgovaznomr-26"
+# ======================
+# Issues (pick ~20 canonical issues for this race)
+# ======================
+issues_20:
+  - "Economy and affordability"
+  - "Immigration and border security"
+  - "Threats to democracy/election integrity"
+  - "Housing affordability"
+  - "Education (K-12 quality and funding)"
+  - "Healthcare access and cost"
+  - "Abortion and reproductive rights"
+  - "Cost of Living"
+  - "Election rules and voting access"
+  - "Public safety and crime"
+  - "Water security and drought management"
+  - "State budget and potential deficit"
+  - "Future of education funding (Prop 123 replacement and ESA/vouchers)"
+  - "Checks and balances/power of the governorship"
+  - "Tax policy (state tax cuts vs. services)"
+  - "Infrastructure and growth management"
+  - "Environment and climate resiliance"
+  - "Gun policy and public safety measures"
+  - "Immigration integration and community relations"
+  - "Social insurance and safety net (including healthcare programs)"
+  # If you include more than 20, be aware that some scripts may only use the first 20.
+# ======================
+# Issue hints
+# IMPORTANT: keys must exactly match items from issues_20 above
+# ======================
+issue_hints:
+  "Economy and affordability":
+    - "Wage growth vs. price increases for everyday essentials"
+    - "Small-business climate, permitting, and regulatory burden"
+    - "Attracting high-wage industries vs. low-wage service jobs"
+    - "Rural vs. metro job opportunities and development"
+    - "Evaluating Trump/Hobbs economic records in Arizona context"
+    
+  "Immigration and border security":
+    - "Physical border security measures and Naitonal Guard deployment"
+    - "State vs. federal roles in immigration enforcement"
+    - "Fentanyl trafficking and cross-border crime narratives"
+    - "Impacts on local communities and border-county resources"
+    - "Balancing enforcement with treatment of asylum seekers"
+  
+  "Threats to democracy/election integrity":
+    - "Confidence in election administration and vote counting"
+    - "Rules for mail voting, ballot drop boxes, and ID"
+    - "Response to 2020/2022 election denial politics"
+    - "Role of state officials as checks on abuses of power"
+    - "Independent redistricting and gerrymandering concerns"
+
+  "Housing affordability":
+    - "Shortage of starter homes and rental units"
+    - "Zoning reforms vs. local control in metro Phoenix/Tucson"
+    - "Tension between new development and groundwater limits"
+    - "State incentives for affordable and workforce housing"
+    - "Evictions, homelessness, and housing insecurity"
+
+  "Education (K-12 quality and funding)":
+    - "Per-pupil funding levels vs. national averages"
+    - "Teacher pay, retention, and classroom sizes"
+    - "Curriculum fights (civics, race, LGBTQ issues)"
+    - "Accountability and outcomes in public schools"
+    - "Urban,suburban, and rural school disparities"
+ 
+  "Healthcare access and cost":
+    - "Insurance premiums, deductibles, and surprise billing"
+    - "Rural hospital viability and provider deserts"
+    - "Medicaid eligibility, coverage, and reimbursement"
+    - "Mental health and addiction treatment capacity"
+    - "Reproductive and maternal healthcare access post-Dobbs"   
+
+  "Abortion and reproductive rights":
+    - "Scope and durability of Arizona's new abortion protections"
+    - "Access to clinics, providers, and rural services"
+    - "Conscience protections and regulation of providers"
+    - "Criminalization concerns for doctors and patients"
+    - "Role of governor and AG in enforcing or resisting restrictions" 
+   
+  "Cost of Living":
+    - "Gas, groceries, and utility bills as daily pain points"
+    - "State tax/free decisions that raise or lower household costs"
+    - "Childcare affordability and access to slots"
+    - "Medical debt relief and consumer protections"
+    - "Regional differences in affordability within state" 
+     
+  "Election rules and voting access":
+    - "Early voting periods and ballot by mail access"
+    - "Drop-box locations, security, and surveillance debates"
+    - "Rules for ballot curing and signature matching"
+    - "Protections against harassment of election workers"
+    - "Legislators' attempts to alter election certification powers"
+      
+  "Public safety and crime":
+    - "Property crime and violent crime trends in Phoenix/Tucson"
+    - "Policing budgets and recruitment/retention challenges"
+    - "Fentanyl overdoses and drug trafficking response"
+    - "Gun violence and school safety debates"
+    - "Criminal justice reform vs. tough on crime policies" 
+       
+  "Water security and drought management":
+    - "Colorado River allocations and interstate compacts"
+    - "Groundwater pumping and rual aquifer depletion"
+    - "Development moratoria tied to assured water supply rules"
+    - "Agriculture vs. suburban growoth in water use priorities"
+    - "State funding for conservation, reuse, and new infrastructure"
+     
+  "State budget and potential deficit":
+    - "Projected shortfalls from economic softening and federal cuts"
+    - "Spending priorities: education vs. tax cuts vs. safety net"
+    - "Rainy day fund use and long term structural balance"
+    - "One time vs. recurring spending commitments"
+    - "Transparency and accountability in budget process"   
+    
+  "Future of education funding (Prop 123 replacement and ESA/vouchers)":
+    - "Replacement or extension of expiring Prop. 123 funding"
+    - "Growth and cost of universal ESA voucher program"
+    - "Oversight, fraud risks, and reporting requirements"
+    - "Impact on rural and high-need public schools"
+    - "Equity debates: who benefits most from ESAs"   
+     
+  "Checks and balances/power of the governorship":
+    - "Use of veto power in divided government"
+    - "Emergency powers and executive orders"
+    - "Independent institutions (courts, election officials) as safeguards"
+    - "Public appetite for stronger institutional checks"
+    - "Rhetoric about one-party rule vs. needed guardrail" 
+   
+  "Tax policy (state tax cuts vs. services)":
+    - "Income and sales tax rates vs. neighboring states"
+    - "Property tax burdens and assessment practices"
+    - "Business tax incentives and credits"
+    - "Trade offs between tax cuts and service levels"
+    - "Long-term revenue stability in a volitile economy" 
+  
+  "Infrastructure and growth management":
+    - "Road, highway, and transit congestion in booming metros"
+    - "Impact fees and who pays for growth-driven infrastructure"
+    - "Coordination between state, county, and city planning"
+    - "Infrastructure resilience to extreme heat and floods"
+    - "Broadband access in rural and tribal communities"   
+
+  "Environment and climate resiliance":
+    - "Extreme heat mitigation (cooling centers, urban shade)"
+    - "wildfire prevention, response, and forest management"
+    - "Air quality and pollution in metro corridors"
+    - "Renewable energy, grid reliability, and rate impacts"
+    - "Land-use decisions affecting habitats and open space"  
+
+  "Gun policy and public safety measures":
+    - "Background checks and loopholes at gun shows or private sales"
+    - "Red-flag laws and crisis intervention tools"
+    - "School security measures and training"
+    - "Stand your ground and self defense statutes"
+    - "Balancing Second Amendment rights with urban safety concerns"
+  
+  "Immigration integration and community relations":
+    - "Driver's licenses and in-state tuition for undocumented youth"
+    - "Language access and public-service navigation for new arrivals"
+    - "Cooperation or non-cooperation with ICE at local level"
+    - "Small-business support in immigration communities"
+    - "Anti-discrimination protections and commmunity policing"
+ 
+  "Social insurance and safety net (including healthcare programs)":
+    - "Medicaid and CHIP coverage levels and eligibility"
+    - "Food assistance, housing supports, and cash aid"
+    - "Unemployment insurance adequacy and administration"
+    - "Targeted supports for seniors and disabled Arizonans"
+    - "Integration of social services to reduce bureaucracy"   
+
+  # ...continue for every issue defined in issues_20...
+
+# ======================
+# LLM configuration
+# ======================
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+
+# ======================
+# Optional context packs
+# ======================
+context_glob: "src/AZ_governor_updates/context/*.jsonl"
+
+# ======================
+# CBG / precinct-level data configuration
+# scope: "state" means: all block groups for the given state
+# ======================
+cbg_data:
+  path: "data/cbg/block_level_census_voting_us_with_cd.csv"
+  scope: "state"
+  id_col: "block_group"
+  county_col: "county"
+  state_col: "state_postal"
+  shapes_root: "data/shapes/tl_2020_bg"   # optional
+  google_trends_csv: "data/trends/az_2026_governor_google_trends.csv"

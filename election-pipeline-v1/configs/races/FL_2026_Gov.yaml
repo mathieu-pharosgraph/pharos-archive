@@ -1,0 +1,241 @@
+# ======================
+# Basic race metadata
+# ======================
+id: fl_2026_governor
+label: "FL 2026 GOVERNOR Race"
+state: "FL"
+context: "In the context of the FL 2026 Governor race is an open seat contest due to term limits for incumbent Brian Kemp (GOP)."
+# ======================
+# Candidates
+# ======================
+candidates:
+  - "Byron Donalds"
+  - "Jay Collins"
+  - "Paul Renner"
+  - "David Jolly"
+  - "Jerry Demings"
+  - "Scott Jewett"
+      
+default_candidates:
+  - "byron Donalds" #Candidate A default
+  - "David Jolly" #Candidate B default
+candidate_parties:
+  - "Byron Donalds": GOP
+  - "Jay Collins": GOP
+  - "Paul Renner": GOP
+  - "David Jolly": DEM
+  - "Jerry Demings": DEM
+  - "Scott Jewett": IND
+
+candidate_photos:
+  - "Byron Donalds": "https://donalds.house.gov/images/headshot.jpg"
+  - "Jay Collins": "https://kbindependent.org/wp-content/uploads/2026/01/Jay-Collins.jpeg"
+  - "Paul Renner": "https://voterenner.com/wp-content/uploads/2025/05/Paul-Renner-scaled.jpg"
+  - "David Jolly": "https://wslr.org/wp-content/uploads/2025/09/jolly-headshot-image-3.jpg"
+  - "Jerry Demings": "https://www.naco.org/sites/default/files/PIC_Demings%2C%20Jerry.jpg"
+  - "Scott Jewett": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Scott_Jewett_20250429_112600.jpeg"
+
+polymarket:
+  
+  # no dem market for govenor in FL
+  # no gop market for govenor in FL
+   
+kalshi:
+  dem_primary_event_url: "https://kalshi.com/markets/kxgovflnomd/florida-governor-democratic-nominee/kxgovflnomd-26"
+  gop_primary_market_url: "https://kalshi.com/markets/kxgovflnomr/florida-governor-republican-nominee/kxgovflnomr-26"
+# ======================
+# Issues (pick ~20 canonical issues for this race)
+# ======================
+issues_20:
+  - "Economy/Inflation (Cost of Living)"
+  - "Housing Affordability"
+  - "Property Insurance"
+  - "Education"
+  - "Immigration and Border Security"
+  - "Healthcare Access"
+  - "Environment and Climate"
+  - "Taxes"
+  - "Crime and Public Safety"
+  - "Guns and 2nd Amendment"
+  - "Abortion Rights"
+  - "Transportation Infrastructure"
+  - "Water Quality"
+  - "Tourism"
+  - "Energy Policy"
+  - "Election Integrity"
+  - "Cannabis Legalization"
+  - "Social Security and Medicare"
+  - "Redistricting"
+  - "Foreign Policy and National Security"
+  
+  # If you include more than 20, be aware that some scripts may only use the first 20.
+# ======================
+# Issue hints
+# IMPORTANT: keys must exactly match items from issues_20 above
+# ======================
+issue_hints:
+  "Economy/Inflation (Cost of Living)":
+    - "Calls for tax relief on groceries and energy"
+    - "Post hurricanes, tourism and service sectors focus of job retention in Miami and Orlando"
+    - "Small business burdens from regulations and high energy costs amid insurer exits"
+    - "Regional disparities between booming South Florida metros and struggling Panhandle rural areas"
+    - "State incentives to attract tech firms and manaufacturing away from high-tax states"
+    
+  "Housing Affordability":
+    - "Skyrocketing home prices and rents linked with population influx and construction shortages"
+    - "Zoning restrictions versus developer incentives to boost supply in urban corridors"
+    - "Impact of remote workers driving up coastal market competition"
+    - "Affordable units for teachers and first responders amid shortages"
+    - "Federal aid integration for storm damaged housing stock rebuilds"
+  
+  "Property Insurance":
+    - "Premiums double after Ian and Helene, causing insurer bankruptcies and market flight"
+    - "Litigation reform to curb lawsuit abuse driving up rates"
+    - "State reinsurance fund expansions versus private market competition"
+    - "Coverage gaps for flood and wind damage in vulnerable coastal zones"
+    - "Rate stablization tied to building code enforcement post-storms"
+
+  "Education":
+    - "School voucher expansions criticized for defunding public schools"
+    - "Teacher pay raises and shortages in rural districts"
+    - "Parental rights in curriculum over woke topics like gender ideology"
+    - "Universal school choice versus standardized testing reforms"
+    - "Workforce training alignment with tourism and tech job needs"
+
+  "Immigration and Border Security":
+    - "Mirgrant surges straining resources in border-proximal areas like the Keys"
+    - "E-Verify mandates for employers to curb illegal hiring"
+    - "Sanctuary city bans and state-federal cooperation on deportations"
+    - "Human trafficking and fentanyl flows via coastal routes"
+    - "Legal immigration pathways for agriculture and hospitality workers"
+ 
+  "Healthcare Access":
+    - "Rising premiums and provider shortages for seniors on Medicare"
+    - "Hospital closures in rural areas post-storm budget strains"
+    - "Mental health services expension after hurricane trauma"
+    - "Prescription drug price controls, especially for GLP-1 meds"
+    - "Telehealth expansions for remote Panhandle communities"   
+
+  "Environment and Climate":
+    - "Sea-level rise threatening Miami infrastructure and property values"
+    - "Everglades restoration funding versus development pressures"
+    - "Red tide and algal blooms impacting fishing and tourism"
+    - "Hurricane resilience through elevated building mandates"
+    - "Balancing clean energy transitions with fossil fuel reliability" 
+   
+  "Taxes":
+    - "Property tax caps amid insurance-driven assessment hikes"
+    - "Corporate tax cuts to compete with Texas and Tennessee"
+    - "Sales tax holidays on storm preparedness supplies"
+    - "Homestead exemption expansions for long-term residents"
+    - "No income tax preservation as a migration draw" 
+     
+  "Crime and Public Safety":
+    - "Urban crime spikes in Miami and Tampa tied to gang activity"
+    - "Bail reform reversing catch and release policies"
+    - "Police funding boosts and qualified immunity protections"
+    - "Fentanyl crisis response via interdiction at ports"
+    - "Youth crime prevention through school resource officers"
+      
+  "Guns and 2nd Amendment":
+    - "Post-Parkland red-flag laws versus permitless carry expansions"
+    - "Age limits for purchases debated by Jolly and Donalds"
+    - "Armed teacher training in high risk schools"
+    - "Suppressors and assault weapon access for hunters"
+    - "Reciprocity with national concealed carry standards" 
+       
+  "Abortion Rights":
+    - "Six-weeks ban exceptions for rape, incest, and health risks"
+    - "Ballot measures for broader access post-Roe"
+    - "Provider protections amid interstate travel restrictions"
+    - "Faith-based opt-outs for hospitals and pharmacies"
+    - "IVF access amid embryo rights debates"
+     
+  "Transportation Infrastructure":
+    - "Gridlock relief on I-4 corridor between Tampa and Daytona"
+    - "Brightline rail expansions to connect major cities"
+    - "Port deepening for larger cargo ships post-Panama Canal issues"
+    - "EV charging networks versus gas tax revenue shortfalls"
+    - "Hurricane evacuation route hardening"
+     
+  "Water Quality":
+    - "Everglades agricultural runoff causing phosphorus pollution"
+    - "Septic-to-sewer conversions in coastal communities"
+    - "Coral reef protection funding from tourism taxes"
+    - "Wastewater treatment upgrades after spills"
+    - "Indian River Lagooon rescue initiatives"   
+     
+  "Tourism":
+    - "Post-storm beach renourishment to sustain $100B industry"
+    - "Cruise port expansions in PortMiami and Canaveral"
+    - "Worker housing near resorts to fill seasonal jobs"
+    - "Marketing Florida as resiliant to climate fears"
+    - "Theme park compeition with international destinations" 
+   
+  "Energy Policy":
+    - "Natural gas expansions for grid reliability during peaks"
+    - "Solar subsidies versus fossil fuel phase-outs"
+    - "Offshore wind debates over marine life impacts"
+    - "Battery storage for hurricane blackouts"
+    - "Nuclear small modular reactors near existing plants" 
+  
+  "Election Integrity":
+    - "Voter ID requirements and same-day registration bans"
+    - "Mail-in ballots audits and drop box restrictions"
+    - "Non-citizens voting prevention measures"
+    - "Rank-choice voting opposition by GOP"
+    - "Poll watcher expansions for transparency"   
+
+  "Cannabis Legalization":
+    - "Recreational amendment ballot push for tax revenue"
+    - "Medical program expansions for veterans and chronic pain"
+    - "Hemp industry deregulation for CBD products"
+    - "Safe harbor for home grows under legalization"
+    - "Interstate commerce challenges post-legalization"  
+  
+  "Social Security and Medicare":
+    - "Protecting retiree benefits amid federal solvency fears"
+    - "Fraud prevention in Florida's large senior population"
+    - "Long-term care facility storm hardening"
+    - "Prescription assistance for fixed incomes"
+    - "Tele-senior care to reduce in-person visits"
+ 
+  "Redistricting":
+    - "Congressional map redraws to counter court challenges"
+    - "Fair districts amendment compliance debates"
+    - "Minority voting power preservation claims"
+    - "Primary competitiveness in safe GOP seats"
+    - "Impact on 2026 House Control"   
+
+  "Foreign Policy and National Security":
+    - "Trade tariffs protecting Florida ports and agriculture exports"
+    - "China influence in real estate purchases near military bases"
+    - "Cuba migration pressures on state resources"
+    - "National Guard deployments for border and disaster aid"
+    - "Cyber threats to election and utility infrastructures"
+  # ...continue for every issue defined in issues_20...
+
+# ======================
+# LLM configuration
+# ======================
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+
+# ======================
+# Optional context packs
+# ======================
+context_glob: "src/FL_governor_updates/context/*.jsonl"
+
+# ======================
+# CBG / precinct-level data configuration
+# scope: "state" means: all block groups for the given state
+# ======================
+cbg_data:
+  path: "data/cbg/block_level_census_voting_us_with_cd.csv"
+  scope: "state"
+  id_col: "block_group"
+  county_col: "county"
+  state_col: "state_postal"
+  shapes_root: "data/shapes/tl_2020_bg"   # optional
+  google_trends_csv: "data/trends/fl_2026_governor_google_trends.csv"

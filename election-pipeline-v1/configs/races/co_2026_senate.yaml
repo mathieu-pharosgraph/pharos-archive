@@ -1,0 +1,198 @@
+# Each race has:
+# - id: short, filesystem-safe id
+# - label: human label you like seeing in dashboards/logs
+# - state: optional
+# - context: a one-liner injected into prompts (race framing)
+# - candidates: list of candidate display names
+# - issues_20: your canonical 20 issues for Step 0 selection
+# - llm: provider/model names used by your existing llm_clients.generate_response
+# - context_glob: where to find optional context packs (*.jsonl) for (candidate, issue|None)
+
+id: co_2026_senate
+label:  "CO 2026 Senate Race"
+state: "CO"
+context: "In the context of the 2026 Senate race in Colorado where incumbent Sen. John Hickenlooper is seeking re-election." 
+candidates:
+  -  "John Hickenlooper"
+  -  "Karen Breslin"
+  -  "Brashad Hasley"
+  -  "A.J. Zimpfer"
+  -  "Janak Joshi"
+  -  "George Markert"
+  -  "Dathan Jones"
+default candidates:
+  -  "John Hickenlooper"  # Candidate A default
+  -  "Janak Joshi"  # Candidate B default
+candidate_parties:
+  "John Hickenlooper":  DEM
+  "Karen Breslin":  DEM
+  "Brashad Hasley": DEM 
+  "A.J. Zimpfer":  DEM
+  "Janak Joshi":  GOP
+  "George Markert":  GOP
+  "Dathan Jones":  GOP
+candidate_photos:
+  "John Hickenlooper":  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/John_Hickenlooper%2C_official_portrait%2C_117th_Congress.jpeg/500px-John_Hickenlooper%2C_official_portrait%2C_117th_Congress.jpeg"
+  "Karen Breslin":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/KarenBreslin2024.JPG"
+  "Brashad Hasley":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Brashad_Hasley_20250925_123613.jpeg"
+  "A.J. Zimpfer":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Anthony_Zimpfer_20250905_080801.jpg"
+  "Janak Joshi":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Janak_Joshi.jpg"
+  "George Markert":  "https://markertforsenate.com/wp-content/uploads/2025/05/Markert-Strong-cutout-600.png" 
+  "Dathan Jones":  "https://images.squarespace-cdn.com/content/v1/68ed498b77f2d8084764ee2f/b3396e51-3847-4db5-8b2d-386eadbf925a/Jones+Flag.jpg?format=2500w" 
+polymarket:
+  dem_primary_event_url: "https://polymarket.com/event/colorado-democratic-senate-primary-winner"
+  gop_primary_event_url: "https://polymarket.com/event/colorado-republican-senate-primary-winner"
+kalshi:
+issues_20:
+  -  "Economy, inflation, cost of living"
+  -  "Housing affordability and cost of rent"
+  -  "Healthcare and insurance"
+  -  "Jobs, wages, and economic opportunity"
+  -  "Climate change, wildfires, and environment"
+  -  "Energy transition and utilities"
+  -  "Water rights and Western drought"
+  -  "Threats to democracy and elections"
+  -  "Abortion and reproductive rights"
+  -  "Crime, public safety, and fentanyl"
+  -  "K-12 education and school funding"
+  -  "Transportation, congestion, and transit"
+  -  "Homelessness and housing services"
+  -  "LGBTQ+ rights and social policy"
+  -  "Guns, hunting culture, and gun regulation"
+  -  "Government spending, taxes, and TABOR"
+  -  "Immigration and newcomers"
+  -  "Rural-urban divide and regional equity"
+  -  "Corruption, ethics, and trust in government"
+  -  "Social Security, Medicare, and aging"
+issue_hints: 
+   "Economy, inflation, cost of living":
+     -  "Inflation squeezing Colorado families in Denver, Colorado Springs, and the Front Range"
+     -  "High grocery and gas prices in mountain and resort communities"
+     -  "Rising utility and heating bills in winter"
+     -  "Wage growth lagging behind housing and service costs"
+     -  "Economic security for renters and young families"
+   "Housing affordability and cost of rent":
+     -  "Skyrocketing rents in Denver, Boulder, and resort towns"
+     -  "Home prices pushing workers out of job centers"
+     -  "Short-term rentals tightening local housing supply"
+     -  "Homelessness and encampments in urban corridors"
+     -  "Zoning and density fights along transit and in suburbs"
+   "Healthcare and insurance":
+     -  "High health insurance premiums on the exchange"
+     -  "Rural hospital and clinic access on the Western Slope and Eastern Plains"
+     -  "Mental health and substance-use treatment gaps"
+     -  "Prescription drug affordability, especially for seniors"
+     -  "Coverage and networks for gig and seasonal workers"
+   "Jobs, wages, and economic opportunity":
+     -  "Job growth in tech, aerospace, and clean-energy sectors"
+     -  "Access to good-paying jobs without four-year college degrees"
+     -  "Workforce training for renewables, construction, and healthcare"
+     -  "Support for small businesses in tourism and services"
+     -  "Economic diversification beyond oil, gas, and tourism"
+   "Climate change, wildfires, and environment":
+     -  "Increasing wildfire risk in foothills and mountain communities"
+     -  "Drought and water-supply pressures on the Colorado River"
+     -  "Smoke and air-quality alerts affecting public health"
+     -  "Conservation of public lands and outdoor recreation areas"
+     -  "Climate policies to cut emissions while protecting jobs"
+   "Energy transition and utilities":
+     -  "Shift from coal and oil to wind, solar, and other renewables"
+     -  "Electric utility rates and grid reliability during extreme weather"
+     -  "Siting of wind and solar projects near rural communities"
+     -  "Debate over new drilling, fracking, and setback rules"
+     -  "Transmissio build-out to move clean energy to load centers"
+   "Water rights and Western drought":
+     -  "Colorado River compact pressures and interstate negotiations"
+     -  "Agricultural water use vs. urban growth demands"
+     -  "Groundwater depletion and rural well reliability"
+     -  "Conservation, reuse, and storage projects"
+     -  "Protecting streams and ecosystems under lower snowpack"
+   "Threats to democracy and elections":
+     -  "Election security and voter confidence after national disputes"
+     -  "Voting access for rural, tribal, and transient populations"
+     -  "Concerns over political extremism and political violence"
+     -  "Campaign-finance transparency and outside money"
+     -  "Redistricting fairness and representation"
+   "Abortion and reproductive rights":
+     -  "Colorado's status as a regional access state post-Dobbs"
+     -  "Travel to Colorado for abortion care from neighboring states"
+     -  "Protection of reproductive decision-making in state law"
+     -  "Debates over later-term abortion regulations"
+     -  "Funding and support for reproductive-health providers"
+   "Crime, public safety, and fentanyl":
+     -  "Fentanyl overdoses and opioid-related deaths"
+     -  "Property crime and car theft in Front Range cities"
+     -  "Police staffing, training, and accountability reforms"
+     -  "Behavioural-health responses vs. traditional policing"
+     -  "Public safety in tourist and nightlife districts"
+   "K-12 education and school funding":
+     -  "Per-pupil funding and teacher pay competitiveness"
+     -  "Rural teacher shortages and multi-grade classrooms"
+     -  "Curriculum debates around race, gender, and U.S. history"
+     -  "School safety and mental health supports for students"
+     -  "Charter schools and school choice expansions"
+   "Transportation, congestion, and transit":
+     -  "I-25 and I-70 congestion along the Front Range and to the mountains"
+     -  "Investment in RTD light rail and bus rapid transit"
+     -  "Road maintenance in mountain passes and rural counties"
+     -  "EV charging stations build-out statewide"
+     -  "Safety concerns for cyclists and pedestrians"
+   "Homelessness and housing services":
+     -  "Visible encampments in Denver and other cities"
+     -  "Shelter capacity and housing first approaches"
+     -  "Supportive housing for people with mental illness or addiction"
+     -  "Coordination between state, cities, and service providers"
+     -  "Local ordinances on camping and sweeps"
+   "LGBTQ+ rights and social policy":
+     -  "Protections for LBGTQ+ Coloradans in housing and employment"
+     -  "Access to gender-affirming care, especially for youth"
+     -  "School and sports participation policies for trans students"
+     -  "Pushback against or support for culture war legislation"
+     -  "Pride events and public-accomodation debates"
+   "Guns, hunting culture, and gun regulation":
+     -  "Firearms-safety laws and universal background checks"
+     -  "Red-flag, extreme risk, protection orders"
+     -  "Assault-style weapons and high-capacity-magazine debates"
+     -  "Respect for hunting and outdoor traditions"
+     -  "School and public-place shooting prevention"
+   "Government spending, taxes, and TABOR":
+     -  "Taxpayer's Bill of Rights (TABOR) refunds vs. long-term investment"
+     -  "Statebudget priorities: education, health, climate, transportation"
+     -  "Use of surpluses and ballot measures to adjust TABOR limits"
+     -  "Concerns about waste duplication in Denver"
+     -  "Local vs. state revenue authority debates"
+   "Immigration and newcomers":
+     -  "Arrival of migrants and asylum seekers in Denver"
+     -  "Coordination of shelter, legal aid, and workplaces"
+     -  "Integration of newcomers into schools and workplaces"
+     -  "Enforcement priorities vs. sanctuary policies"
+     -  "Labor supply for agriculture, hospitality, and construction"
+   "Rural-urban divide and regional equity":
+     -  "Perception of Denver-centric politics vs. rural needs"
+     -  "Broadband, health, and education access on the Eastern Plains and Western Slope"
+     -  "Resource and revenue sharing between booming metros and small towns"
+     -  "Representation of rural interests in statewide policy"
+     -  "Local control over land use and energy projects"
+   "Corruption, ethics, and trust in government": 
+     -  "Ethical standards for statewide and legislative officials"
+     -  "Transparency in lobbying and campaign contributions"
+     -  "Revolving-door concerns between politics and industry"
+     -  "Public trust in agencies managing environment and energy"
+     -  "Enforcement of ethics and disclosure rules"
+   "Social Security, Medicare, and aging":
+     -  "Retirement security for older Coloradans in high-cost communities"
+     -  "Medicare coverage and provider access, especially in rural areas"
+     -  "Long-term-care and assisted-living affordability"
+     -  "Support services to help seniors stay in their homes"
+     -  "Integration tax and spending tradeoffs"
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+context_glob:  "src/CO_senate_updates/context/*.jsonl"
+cbg_data:
+  path:  "data/cbg/block_level_census_voting_us.csv"
+  scope:  "state"
+  id_col:  "block_group"
+  state_col:  "state_postal"
+  shapes_root:  "data/shapes/tl_2020_bg"   #  optional;  default  if  omitted
+  google_trends_csv:  "CO_2026_senate_google_trends.csv"

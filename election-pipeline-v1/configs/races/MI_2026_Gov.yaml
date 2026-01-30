@@ -1,0 +1,239 @@
+# ======================
+# Basic race metadata
+# ======================
+id: mi_2026_governor
+label: "MI 2026 GOVERNOR Race"
+state: "MI"
+context: "In the context of the MI 2026 Governor race (open seat race Whitmer the incumbent has a limited term)"
+# ======================
+# Candidates
+# ======================
+candidates:
+  - "Jocelyn Benson"
+  - "John James"
+  - "Aric Nesbitt"
+  - "Tom Leonard"
+  - "Mike Cox"
+  - "Anthony Hudson"
+  - "Karla Wagner"
+default_candidates:
+  - "Jocelyn Benson" #Candidate A default
+  - "John James" #Candidate B default
+candidate_parties:
+  - "Jocelyn Benson": DEM 
+  - "John James": GOP
+  - "Aric Nesbitt": GOP
+  - "Tom Leonard": GOP
+  - "Mike Cox": GOP
+  - "Anthony Hudson": GOP
+  - "Karla Wagner": GOP
+candidate_photos:
+  - "Jocelyn Benson": "https://pac.blackeconomicalliance.org/app/uploads/2022/08/jocelyn-benson.jpg"
+  - "John James": "https://en.wikipedia.org/wiki/John_James_%28Michigan_politician%29#/media/File:Rep._John_James_official_photo,_118th_Congress.jpg"
+  - "Aric Nesbitt": "https://wdet.org/wp-content/uploads/2025/01/Aric-Nesbitt-scaled-e1736963376128-2048x1154.jpg"
+  - "Tom Leonard": "https://images.foxtv.com/static.fox2detroit.com/www.fox2detroit.com/content/uploads/2025/06/764/432/tom-leonard.jpg?ve=1&tl=1"
+  - "Mike Cox": "https://ewscripps.brightspotcdn.com/dims4/default/48e5289/2147483647/strip/true/crop/1079x607+0+0/resize/1280x720!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fc1%2Fa6%2F880a7fe84e47a2007b92954fb67d%2Fmike-cox-governor-2026.jpg"
+  - "Anthony Hudson": "https://res.cloudinary.com/graham-media-group/image/upload/f_auto/q_auto/c_scale,w_900/v1/media/gmg/ZRLXHG4CKFG6JKEIALTKPESUWI.png?_a=DAJHqpE+ZAAA"
+  - "Karla Wagner": "https://www.gannett-cdn.com/authoring/authoring-images/2025/08/10/PDTN/85596870007-85580731007.png?crop=998,560,x1,y140&width=1588"
+polymarket:
+  # no dem market for govenor in MI
+  gop_primary_event_url: "https://polymarket.com/event/michigan-governor-republican-primary-winner"
+ 
+kalshi:
+  gop_primary_market_url: "https://kalshi.com/markets/kxgovminomr/michigan-governor-republican-nominee/kxgovminomr-26"
+  dem_primary_market_url: "https://kalshi.com/markets/kxgovminomd/michigan-governor-democratic-nominee/kxgovminomd-26"
+# ======================
+# Issues (pick ~20 canonical issues for this race)
+# ======================
+issues_20:
+  - "Economy, jobs, and wages"
+  - "Inflation and cost of living"
+  - "Auto industry and EV transition"
+  - "Education (K-12 quality and funding)"
+  - "Public safety and crime"
+  - "Roads, bridges, and fix the damn roads"
+  - "Healthcare access and cost"
+  - "Abortion and reproductive rights"
+  - "Democracy, election administration, and voting access"
+  - "Labor rights and Right-to-Work/Unions"
+  - "Great Lakes, water quality, and environment"
+  - "Climate, energy, and utilities"
+  - "State budget, taxes, and fiscal policy"
+  - "Housing affordability and homelessness"
+  - "Higher education, skills, and workforce"
+  - "Public health and opioids/addiction"
+  - "Guns and gun policy"
+  - "Race, policing, and equity"
+  - "Infrastructure beyond roads (transit, broadband, water system)"
+  - "Social safety net and family supports"
+  # If you include more than 20, be aware that some scripts may only use the first 20.
+# ======================
+# Issue hints
+# IMPORTANT: keys must exactly match items from issues_20 above
+# ======================
+issue_hints:
+  "Economy, jobs, and wages":
+    - "Auto and manufacturing job security in the EV transition"
+    - "Rural plant closures vs. re-shoring/Made in Michigan investments"
+    - "Union strength, collective bargaining, and post-Right-to-Work politics"
+    - "Minimum wage, wage theft, and pay inequality"
+    - "Small-business climate, licensing, and red-tape narratives"
+    
+  "Inflation and cost of living":
+    - "Grocery, gas, and utility costs as day-to-day pain points"
+    - "Impact of state taxes and fees on household budgets"
+    - "Childcare affordability and availability"
+    - "Insurance premiums (health, auto, home) as a cumulative burden"
+    - "Regional differences in cost of living (Detroit metro vs. out-state)"
+  
+  "Auto industry and EV transition":
+    - "Support for EV battery plants and associated subsidies"
+    - "Community backlash over land use, pollution, and tax breaks for plants"
+    - "Job quality: union vs. non-union, wages in new EV/EV-supply jobs"
+    - "Charging infrastructure and grid capacity across the state"
+    - "Michigan's competitive position vs. southern right-to-work EV hubs"
+
+  "Education (K-12 quality and funding)":
+    - "Per-pupil funding levels and adequacy in poorer districts"
+    - "Teacher pay, staffing shortages, and class sizes"
+    - "Reading/math proficiency and post-pandemic learning loss"
+    - "Curriculum and culture war content (history, race, sexuality)"
+    - "Oversight and performance of characters and online schools"
+
+  "Public safety and crime":
+    - "Gun violence trends in Detroit, Grand Rapids, and other cities"
+    - "Police staffing, retention, and community-policing models"
+    - "Opioid and fentanyl overdoses and law-enforcement response"
+    - "Court backlogs, prosecution priorities, and repeat offender narratives"
+    - "Violence prevention and youth intervention programs"
+ 
+  "Roads, bridges, and fix the damn roads":
+    - "Condition of highways, local roads, and bridges after years of under-investment"
+    - "Funding sources (fuel taxes, tolling, borrowing, federal aid)"
+    - "Regional equity: southeast Michigan vs. rural roads"
+    - "Construction delays and perceived mismanagement"
+    - "Integration with public transit and freight/logistics needs"   
+
+  "Healthcare access and cost":
+    - "Hospital and clinic closures in rural and small-town Michigan"
+    - "Medicaid coverage levels and reimbursement rates"
+    - "Mental-health and addiction-treatment capacity"
+    - "primary-care deserts and wait times"
+    - "Reproductive and maternal health care accesss" 
+   
+  "Abortion and reproductive rights":
+    - "Status and durability of Michigan's post-Roe legal protections"
+    - "Access to clinics and providers outside major metros"
+    - "Parental consent, waiting periods, and procedural restrictions debates"
+    - "Criminalization fears for providers and patients"
+    - "Cross-border dynamics with more restrictive neighboring states" 
+     
+  "Democracy, election administration, and voting access":
+    - "Confidence in election results and fighting big lie narratives"
+    - "Early voting, absentee/mail-ballot rules, and drop-box access"
+    - "Election worker protection and penalities for harassment"
+    - "Redistricting independence and perceived partisan gerrymandering"
+    - "Tranparency of campaign finance and dark-money role in Lansing"
+      
+  "Labor rights and Right-to-Work/Unions":
+    - "Repeal vs restoration of Right to Work and its economic effects"
+    - "Union density in auto, public-sector and service industries"
+    - "Strike activity and public support for organized labor"
+    - "Collective bargaining in education and public safety"
+    - "Worker freedom vs union busting messaging" 
+       
+  "Great Lakes, water quality, and environment":
+    - "PFAS contamination, lead pipes and drinking water safety"
+    - "Great Lakes protection, invasive species, and shoreline erosion"
+    - "Factory and agriculture runoff into rivers and lakes"
+    - "Enforcement capacity of environmental regulators"
+    - "Balancing industrial projects with environmental justice in legacy communities"
+     
+  "Climate, energy, and utilities":
+    - "State clean energy targets vs reliability and cost concerns"
+    - "Coal and natural gas plant retirements and replacement capacity"
+    - "Utility rate hikes and shutoff protections"
+    - "Siting of wind, solar and transmission infrastructure"
+    - "Climate resiliance to flooding, storms, and extreme weather"
+     
+  "State budget, taxes, and fiscal policy":
+    - "Use of surplus or gap-closing measures post-federal-stimulus"
+    - "Income, sales, and property-tax levels and potential cuts or hikes"
+    - "Long-term pension and retiree-health obligations"
+    - "K-12, higher-ed, and infrastructure shares of budget"
+    - "Transparency and accountability in tax incentives for corporations"   
+     
+  "Housing affordability and homelessness":
+    - "Shortage of affordable rental units and starter homes"
+    - "Zoning reform vs local control in suburbs and small towns"
+    - "Homelessness and encampments in urban cores"
+    - "State support for affordable housing construction and preservation"
+    - "Tenant protections and eviction process" 
+   
+  "Higher education, skills, and workforce":
+    - "Tutition levels at public universities and community colleges"
+    - "Student-debt burden and completion rates"
+    - "Non-degree workforce training aligned with new industries (EV, tech)"
+    - "Regional campus viability and program cuts"
+    - "Partnerships between employers and training providers" 
+  
+  "Public health and opioids/addiction":
+    - "Opioid and meth usage trends and overdose deaths"
+    - "Harm-reduction strategies (naloxone, syringe services) vs punitive approaches"
+    - "Integration of behavioral health with primary care"
+    - "Support for families and children affected by addiction"
+    - "Criminal-justice diversion and treatment-focused courts"   
+
+  "Guns and gun policy":
+    - "Background checks and potential loophole closures"
+    - "Red-flag laws and their use or non-use in Michigan"
+    - "Safe-storage requirements and school-safety measures"
+    - "Urban gun-violence prevention vs rural gun-culture concerns"
+    - "Framing around rights, self-defense, and public safety"  
+  
+  "Race, policing, and equity":
+    - "Policing reforms after high-profile incidents in Detroit/Flint/etc."
+    - "Racial disparities in stops, arrests, and incarceration"
+    - "Economic and health inequalities between Black/Latino and white communities"
+    - "State contracts and procurement fairness"
+    - "DEI efforts in public agencies vs backlashand proposed rollbacks"
+ 
+  "Infrastructure beyond roads (transit, broadband, water system)":
+    - "Transit options and reliability in Detroit region and other metros"
+    - "Broadband access and speed in rural and small-town Michigan"
+    - "Sewer and stormwater systems and flooding in older cities"
+    - "Airport and rail investments for economic development"
+    - "Federal infrastructure funds: where they go and who benefits"   
+
+  "Social safety net and family supports":
+    - "SNAP, cash assistance, and housing-voucher adequacy"
+    - "Childcare assistance and pre-K expansion"
+    - "Services for disabled, elderly, and long-term-care populations"
+    - "Coordination across agencies to reduce bureaucracy for families"
+    - "Work-requirement debates vs stability and support narratives"
+  # ...continue for every issue defined in issues_20...
+
+# ======================
+# LLM configuration
+# ======================
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+
+# ======================
+# Optional context packs
+# ======================
+context_glob: "src/MI_governor_updates/context/*.jsonl"
+
+# ======================
+# CBG / precinct-level data configuration
+# scope: "state" means: all block groups for the given state
+# ======================
+cbg_data:
+  path: "data/cbg/block_level_census_voting_us_with_cd.csv"
+  scope: "state"
+  id_col: "block_group"
+  county_col: "county"
+  state_col: "state_postal"
+  shapes_root: "data/shapes/tl_2020_bg"   # optional
+  google_trends_csv: "data/trends/mi_2026_governor_google_trends.csv"

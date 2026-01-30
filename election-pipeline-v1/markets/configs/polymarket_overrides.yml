@@ -1,0 +1,69 @@
+# src/markets/configs/polymarket_overrides.yml
+
+######## Senate races
+
+al_2026_senate_gop_primary:
+  event_url: "https://polymarket.com/event/alabama-republican-senate-primary-winner"
+
+al_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/alabama-democratic-senate-primary-winner"
+
+co_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/colorado-democratic-senate-primary-winner"
+
+co_2026_senate_gop_primary:
+  event_url: "https://polymarket.com/event/colorado-republican-senate-primary-winner"
+
+ga_2026_senate_gop_primary:
+  event_url: "https://polymarket.com/event/georgia-republican-senate-primary-winner"
+
+# ga senate dem primary market not available as of Dec 9 2025
+
+me_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/maine-democratic-senate-primary-winner"
+
+# me senate gop primary market not available as of Dec 9 2025
+
+mi_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/michigan-democratic-senate-primary-winner"
+
+# mi senate gop primary market not available as of Dec 9 2025
+
+mn_2026_senate_gop_primary:
+  event_url: "https://polymarket.com/event/minnesota-republican-senate-primary-winner"
+
+mn_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/minnesota-democratic-senate-primary-winner"
+
+nc_2026_senate_gop_primary:
+  event_url: "https://polymarket.com/event/north-carolina-republican-senate-primary-winner"
+
+# nc senate dem primary market not available as of Dec 9 2025
+
+nh_2026_senate_gop_primary:
+  event_url: "https://polymarket.com/event/new-hampshire-republican-senate-primary-winner-296"
+
+nh_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/new-hampshire-democratic-senate-primary-winner"
+
+nj_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/new-jersey-democratic-senate-primary-winner"
+
+# nh senate gop primary market not available as of Dec 9 2025
+
+oh_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/ohio-democratic-senate-primary-winner"
+
+# oh senate gop primary market not available as of Dec 9 2025
+
+tx_2026_senate_gop_primary:
+  event_url: "https://polymarket.com/event/texas-republican-senate-primary-winner"
+
+tx_2026_senate_dem_primary:
+  event_url: "https://polymarket.com/event/texas-democratic-senate-primary-winner"
+
+######## House of Representatives races
+
+# ARK 2nd cd gop and dem primary markets not available as of Dec 9 2025
+
+######## Governor races

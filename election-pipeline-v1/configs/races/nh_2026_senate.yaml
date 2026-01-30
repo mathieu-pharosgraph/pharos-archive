@@ -1,0 +1,211 @@
+# Each race has:
+# - id: short, filesystem-safe id
+# - label: human label you like seeing in dashboards/logs
+# - state: optional
+# - context: a one-liner injected into prompts (race framing)
+# - candidates: list of candidate display names
+# - issues_20: your canonical 20 issues for Step 0 selection
+# - llm: provider/model names used by your existing llm_clients.generate_response
+# - context_glob: where to find optional context packs (*.jsonl) for (candidate, issue|None)
+
+id: nh_2026_senate
+label:  "NH 2026 Senate Race"
+state: "NH"
+context: "In the context of the 2026 Senate race in New Hampshire for the open seat following Sen. Jeanne Shaheen's (D) retirement"
+candidates:
+  -  "Chris Pappas"
+  -  "Karishma Manzur"
+  -  "Jared Sullivan"
+  -  "John E. Sununu"
+  -  "Scott Brown"
+default candidates:
+  -  "Chris Pappas"  # Candidate A default
+  -  "John E. Sununu"  # Candidate B default
+candidate_parties:
+  "Chris Pappas":  DEM 
+  "Karishma Manzur":  DEM 
+  "Jared Sullivan":  DEM
+  "John E. Sununu":  GOP
+  "Scott Brown":  GOP  
+candidate_photos:
+  "Chris Pappas":  "https://en.wikipedia.org/wiki/Chris_Pappas_(American_politician)#/media/File:Chris_Pappas,_official_portrait,_116th_Congress.jpg" 
+  "Karishma Manzur":  "https://www.citizenscount.org/sites/default/files/styles/profile_140x176/public/2025-08/karishma-manzur.jpg?itok=El9A6NMo"
+  "Jared Sullivan":  "https://static.wixstatic.com/media/c0f9e6_7c38f22b038848d385b58d34747df8f9~mv2.jpg/v1/fill/w_1512,h_612,al_c,q_85,enc_avif,quality_auto/jared-hero.jpg"
+  "John E. Sununu":  "https://en.wikipedia.org/wiki/John_E._Sununu#/media/File:John_E._Sununu.jpg"
+  "Scott Brown":  "https://en.wikipedia.org/wiki/Scott_Brown_(politician)#/media/File:Ambassador_Scott_Brown.jpg"
+polymarket:
+  dem_primary_event_url: "https://polymarket.com/event/new-hampshire-democratic-senate-primary-winner"
+  gop_primary_event_url: "https://polymarket.com/event/new-hampshire-republican-senate-primary-winner-296"
+kalshi:
+issues_20:
+  -  "Economy, inflation, cost of living"
+  -  "Healthcare and insurance"
+  -  "Housing affordability and cost of rent"
+  -  "Job, wages, and economic opportunity"
+  -  "Threats to democracy and elections"
+  -  "K-12 education and parental rights"
+  -  "Abortion and reproductive rights"
+  -  "Crime, public safety, and gun violence"
+  -  "Energy, utilities, and climate resilience"
+  -  "Taxes and property tax relief"
+  -  "Gun rights and gun regulation"
+  -  "Government spending, debt, and budget"
+  -  "Immigration and border security"
+  -  "Environment, water, and climate resilience"
+  -  "Voting rights and access"
+  -  "Infrastructure and transportation"
+  -  "Housing and homelessness services"
+  -  "LGBTQ+ rights and culture wars"
+  -  "Corruption, ethics, and extremism"
+  -  "Social Security, Medicare, veterans"
+issue_hints: 
+   "Economy, inflation, cost of living":
+     -  "inflation squeezing New Hampshire household budgets"
+     -  "Affordability crisis in Portsmouth and Manchester"
+     -  "Rising everyday costs for groceries and heating oil"
+     -  "Wage growth lagging behind regional expenses"
+     -  "Job market in tech, tourism, and manufacturing"
+     -  "Gas prices impacting rural commuters"
+     -  "Grocery prices hitting family weekly shopping"
+     -  "Utility bills during harsh winters"
+     -  "Economic security for independents and seniors"
+   "Healthcare and insurance":
+     -  "Healthcare costs burdening working families"
+     -  "Insurance premiums in small-group markets"
+     -  "Prescription drug affordability for seniors"
+     -  "Rural access to primary care and specialists"
+     -  "Mental health services post-COVID"
+     -  "Medicaid gaps for low-income Granite Staters"
+     -  "Co-pay blocking routine doctor visits"
+   "Housing affordability and cost of rent":
+     -  "Skyrocketing rents in southern New Hampshire"
+     -  "Home prices pricing out first-time buyers"
+     -  "Property taxes driving relocation debates"
+     -  "Short-term rental impacts on housing stock"
+     -  "Evictions amid seasonal tourism economy"
+     -  "Homelessness in Concord and Nashua shelters"
+     -  "Zoning fights over multifamily development"
+   "Job, wages, and economic opportunity":
+     -  "Job growth in biotech and defense sectors"
+     -  "Living wages without Boston commuting"
+     -  "Workforce shortages in trades and healthcare"
+     -  "Small business survival post-inflation"
+     -  "Remote work policies and state incentives"
+     -  "Union protections in public sector"
+     -  "Economic diversification beyond tourism"
+   "Threats to democracy and elections":
+     -  "Election integrity in close Granite State races"
+     -  "Voter ID and same-day registration rules"
+     -  "Mail-in absentee ballot security"
+     -  "Influence of national extremism locally"
+     -  "Rule of law and independent judiciary"
+     -  "Gerrymandering avoidance in legislature"
+   "K-12 education and parental rights":
+     -  "School funding amid enrollment shifts"
+     -  "Teacher shortages and competitive pay"
+     -  "Curriculum debates on history and civics"
+     -  "Parents' rights in library books and policies"
+     -  "School choice and ESA proposals"
+     -  "Infrastructure for aging rural schools"
+   "Abortion and reproductive rights":
+     -  "Post-Dobbs access to reproductive care"
+     -  "Exceptions in state law enforcement"
+     -  "IVF and fertility treatments protections"
+     -  "Women's health clinics in rural areas"
+     -  "Bodily autonomy vs. late-term limits"
+     -  "Taxpayer funding restrictions"
+   "Crime, public safety, and gun violence":
+     -  "Opioid crisis and fentanyl overdoses"
+     -  "Urban crime in Manchester recovery"
+     -  "Gun violence prevention measures"
+     -  "School safety drills and resources"
+     -  "Law enforcement recruitment challenges"
+     -  "Bail reform and pretrial release"
+   "Energy, utilities, and climate resilience":
+     -  "Heating oil dependency and price volatility"
+     -  "Renewable energy mandates vs. reliability"
+     -  "Electric grid for winter peaks"
+     -  "Solar incentives and offshore wind"
+     -  "Flooding risks in coastal Seacoast"
+     -  "Carbon tax opposiiton"
+   "Taxes and property tax relief":
+     -  "Property tax relief for seniors and vets"
+     -  "Interest and dividends tax elimination"
+     -  "Sales tax-free state advantages"
+     -  "Business tax climate for startups"
+     -  "Budget surplus allocation debates"
+     -  "Local aid vs. state mandates"
+   "Gun rights and gun regulation":
+     -  "Second Amendment in hunting culture"
+     -  "Constitutional carry expansions"
+     -  "Background checks and red-flag laws"
+     -  "Assault weapons restrictions"
+     -  "School safety without arming teachers"
+     -  "NRA vs. Giffords influence"
+   "Government spending, debt, and budget":
+     -  "State budget restraint and surpluses"
+     -  "Pork spending in Concord legislature"
+     -  "Rainy-day fund for emergencies"
+     -  "Efficiency in education and welfare"
+     -  "Federal overreach on state funds"
+   "Immigration and border security":
+     -  "Illegal immigration sanctuary debates"
+     -  "Asylum seekers in border states spillover"
+     -  "Work visas for seasonal tourism"
+     -  "Deportation impacts on dairy farms"
+     -  "Drug trafficking via I-95"
+   "Environment, water, and climate resilience":
+     -  "PFAS contamination in drinking water"
+     -  "Lake and river cleanup efforts"
+     -  "Forest conservation vs. development"
+     -  "Coastal erosion from storms"
+     -  "Extreme weather preparedness"
+     -  "Bear and moose habitat protection"
+   "Voting rights and access":
+     -  "Voter registration at town clerks"
+     -  "Early voting and Election Day access"
+     -  "Absentee rules for independents"
+     -  "Polling hours in rural North Country"
+     -  "Proof-of-residency requirements"
+   "Infrastructure and transportation":
+     -  "I-93 widening and traffic congestion"
+     -  "Rural broadband expansion"
+     -  "Bridge repairs on aging infrastructure"
+     -  "Public transit to Dartmouth and UNH"
+     -  "Airport upgrades at MHT"
+     -  "EV charging network buildout"
+   "Housing and homelessness services":
+     -  "Winter shelters in Seacoast cities"
+     -  "Supportive housing for mental health"
+     -  "Encampments along rail trails"
+     -  "Zoning reforms for density"
+     -  "Veteran housing vouchers"
+   "LGBTQ+ rights and culture wars":
+     -  "Gender-affirming care access debates"
+     -  "Bathroom policies in schools"
+     -  "Drag events and public restrictions"
+     -  "DEI in state colleges"
+     -  "Religious exemptions for business"
+   "Corruption, ethics, and extremism":
+     -  "Ethics probes in State House scandals"
+     -  "Lobbyist influence on right-to-work"
+     -  "Campaign finance for independents"
+     -  "Trumpism vs. moderate GOP fights"
+     -  "Transparency in executive council"
+   "Social Security, Medicare, veterans":
+     -  "Social Security solvency protections"
+     -  "Medicare expansion for seniors"
+     -  "VA hospital access in White Mountains"
+     -  "Veteran job training programs"
+     -  "Pension security for state retirees"
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+context_glob:  "src/NH_senate_updates/context/*.jsonl"
+cbg_data:
+  path:  "data/cbg/block_level_census_voting_us.csv"
+  scope:  "state"
+  id_col:  "block_group"
+  state_col:  "state_postal"
+  shapes_root:  "data/shapes/tl_2020_bg"   #  optional;  default  if  omitted
+  google_trends_csv:  "nh_2026_senate_google_trends.csv"

@@ -1,0 +1,238 @@
+# ======================
+# Basic race metadata
+# ======================
+id: pa_2026_governor
+label: "PA 2026 GOVERNOR Race"
+state: "PA"
+context: "In the context of the PA 2026 Governor race is a contest between incumbent Gov. Josh Shapiro (DEM) and likely GOP nominee Stacy Garrity (REP) with other candidates also expected."
+# ======================
+# Candidates
+# ======================
+candidates:
+  - "Josh Shapiro"
+  - "Stacy Garrity"
+  - "Doug Mastriano"
+  - "John Ventre"
+  - "Ken Krawchuk"
+  - "Bill Messner"
+  
+default_candidates:
+  - "Josh Shapiro" #Candidate A default
+  - "Stacy Garrity" #Candidate B default
+candidate_parties:
+  - "Josh Shapiro": DEM 
+  - "Stacy Garrity": GOP
+  - "Doug Mastriano": GOP
+  - "John Ventre": GOP
+  - "Ken Krawchuk": IND
+  - "Bill Messner": IND
+
+candidate_photos:
+  - "Josh Shapiro": "https://s7d9.scene7.com/is/image/statepa/headshot?ts=1754061229127&dpr=off"
+  - "Stacy Garrity": "https://www.patreasury.gov/img/treasurer/Treasurer-Garrity-Portrait.jpg"
+  - "Doug Mastriano": "https://73f3e7d5672db1849e6c-6434aaf008a29447cc424990bc6a54a7.ssl.cf2.rackcdn.com/stories/202208010078/1140x_a10-7_cTC/1397825685_1759800018.jpg"
+  - "John Ventre": "https://assets-varnish.triblive.com/2019/01/624673_web1_gtr-VentreRun-011119.jpg"
+  - "Ken Krawchuk": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Ken_Krawchuk.jpg"
+  - "Bill Messner": "https://external-cdg4-2.xx.fbcdn.net/emg1/v/t13/17846494450396565114?url=https%3A%2F%2Fbloximages.chicago2.vip.townnews.com%2Fncnewsonline.com%2Fcontent%2Ftncms%2Fassets%2Fv3%2Feditorial%2F9%2Fd2%2F9d26465b-c772-49db-b6c4-35bb2d148f8a%2F68f004f5bbaf4.image.jpg%3Fcrop%3D1004%252C527%252C0%252C376&fb_obo=1&utld=townnews.com&stp=c0.5000x0.5000f_dst-jpg_flffffff_p500x261_q75_tt6&_nc_gid=YPkgGn7RhGzIl8RRMbyXRw&_nc_oc=AdnbQSqBY8Hh5ptn65S3_zK9Wl6_48rzbAw_BgmlqIrvVPnZ-VARa3luVmQ728WoBoZ4esbti2DPXedTFAFZpQul&ccb=13-1&oh=06_Q3-7ARPrdnJ-Tx7iRpq0Jsfhqy58_PWwLQm2HrihBU3v3PKl&oe=6968043D&_nc_sid=c97757"
+
+polymarket:
+  
+    # no dem market for govenor in PA
+  gop_primary_event_url: "https://polymarket.com/event/pennsylvania-governor-republican-primary-winner"
+ 
+kalshi:
+  gop_primary_market_url: "https://kalshi.com/markets/kxgovpanomr/pa-gov-republican-nominee/kxgovpanomr-26"
+# ======================
+# Issues (pick ~20 canonical issues for this race)
+# ======================
+issues_20:
+  - "Economy and jobs"
+  - "State budget and taxes"
+  - "Abortion and Reproductive Rights"
+  - "Democracy, elections, and voting rules"
+  - "Education funding and school equity"
+  - "Public safety and crime"
+  - "Health care and mental health"
+  - "Energy, environment, and climate"
+  - "Infrastructure and transportation"
+  - "Housing affordability and homelessness"
+  - "Labor rights and minimum wage"
+  - "Gun Policy and violence protection"
+  - "Immigration and state-level response"
+  - "LGBTQ+ rights and civil rights"
+  - "Campaign finance and ethics"
+  - "Criminal justice reform"
+  - "Rural-urban divide and regional equity"
+  - "Governance style and bipartisanship"
+  - "Pennslyvania's national role in 2026-2028"
+  # If you include more than 20, be aware that some scripts may only use the first 20.
+# ======================
+# Issue hints
+# IMPORTANT: keys must exactly match items from issues_20 above
+# ======================
+issue_hints:
+  "Economy and jobs":
+    - "Cost of living, inflation, and wage growth, including pushes for a 15-dollar minimum wage"
+    - "Manufacturing and energy jobs (particularly in natural gas regions) and reshoring"
+    - "Small-business climate, taxes, and regulatory burden"
+    - "Regional economic disparities between Philadelphia/Pittsburgh metros and rural counties"
+    - "Use of state incentives to attract employers and high-tech industries"
+    
+  "State budget and taxes":
+    - "Debates over personal income and property tax burdens, especially for homeowners and seniors"
+    - "Corporate tax rates and credits tied to investment or hiring"
+    - "Fiscal responsibilty vs. new investments in schools, infrastructure, and social programs"
+    - "Rainy-day fund levels and long-term structural balance"
+    - "Transparency in state spending and earmarks"
+  
+  "Abortion and Reproductive Rights":
+    - "Protection or rollback of Pennsylvania's current 24-week abortion framework"
+    - "Whether to pursue constitutional amendments declaring no right to abortion"
+    - "Access to reproductive health services in rural and underserved areas"
+    - "Messaging toward independent women, where abortion salience is very high"
+    - "Role of the governor's veto pen against stricter GOP-backed limits"
+
+  "Democracy, elections, and voting rules":
+    - "Perceptions of future of democracy and election integrity framing"
+    - "Rules on mail voting, drop boxes, and voter ID"
+    - "Certification of presidential results and pressure from national actors"
+    - "Redistricting, fair maps, and legislative control stakes"
+    - "Safeguards against partisan interference in election administration"
+
+  "Education funding and school equity":
+    - "Compliance with Pennsylvania school-funding court ruling and adequacy for poor districts"
+    - "Property-tax-based school finance and relief proposals"
+    - "Teacher shortages, pay, and working conditions"
+    - "Charter schools, vouchers, and school choice debates"
+    - "Curriculum fights over history, race, and gender issues"
+ 
+  "Public safety and crime":
+    - "Violent crime and gun violence in Philadelphia and other cites"
+    - "State support for local policing, prosecution, and community-based prevention"
+    - "Debate over progressive prosecutors (e.g. Philadelphia DA context) and soft on crime attacks"
+    - "Opioids, fentanyl, and treatment-vs-enforcement balance"
+    - "Gun policy, background checks, and Second Amendment positioning"   
+
+  "Health care and mental health":
+    - "Affordability of coverage and access to primary care in rural counties"
+    - "Mental-health and addiction services capacity, especially for youth"
+    - "Hospital consolidations and closures in smaller communities"
+    - "Women's health beyond abortion (maternal mortality, contraception)."
+    - "Public-health readiness for future crises and pandemic aftershocks" 
+   
+  "Energy, environment, and climate":
+    - "Future of fracking and natual gas development in Marcellus Shale counties"
+    - "Environmental regulations versus jobs argument in energy-producing regions"
+    - "Air and water quality, including legacy industrial pollution"
+    - "Investments in renewable energy and grid modernization"
+    - "Pennslyvania's role in regional climate compacts or emissions programs" 
+     
+  "Infrastructure and transportation":
+    - "Road and bridge repair backlogs across the commonwealth"
+    - "Public transit funding in Philadelphia, Pittsburgh, and smaller metros"
+    - "Broadband expansion for rural and exurban communities"
+    - "Use of federal infrastructure dollars and project selection"
+    - "Electric-vehicle charging networks and freight logistics corridors"
+      
+  "Housing affordability and homelessness":
+    - "Rising rents and home prices, espeically around metro job hubs"
+    - "Property-tax pressures on fixed-income homeowners"
+    - "State support for affordable housing development and vouchers"
+    - "Zoning, land-use rules, and local resistance to dense housing"
+    - "Homelessness services and encampment responses in cities" 
+       
+  "Child care and family supports":
+    - "Shortage of child-care slots and low wages for providers"
+    - "State subsidies and tax credits for families with young children"
+    - "Paid family leave and sick leave proposals"
+    - "Early-childhood education quality and access"
+    - "Support for caregivers of seniors and people with disabilities"
+     
+  "Labor rights and minimum wage":
+    - "Raising the state minimum wage toward or to 15 dollars per hour"
+    - "Union rights, public-sector bargaining, and right to work debates"
+    - "Workplace safety and scheduling protections"
+    - "Classification of gig workers and contractors"
+    - "Enforcement of wage-theft and overtime laws"
+     
+  "Gun Policy and violence protection":
+    - "Universal background checks and closing loopholes"
+    - "Red-flag laws vs. opposition from gun-rights advocates"
+    - "Community-violence intervention programs in high-crime neighborhoods"
+    - "School security investments and training"
+    - "Framing around constitutional rights vs public safety"   
+     
+  "Immigration and state-level response":
+    - "Support or resistance to federal immigration enforcement in Pennslyvania"
+    - "Services for immigrant and refugee communities in cities and smaller towns"
+    - "Labor-market impacts in agriculture, construction, and services sectors"
+    - "Language access in schools, courts, and health systems"
+    - "Ties to broader national border-security debates" 
+   
+  "LGBTQ+ rights and civil rights":
+    - "Non-discrimination protections in housing, employment, and education"
+    - "Transgender rights in sports, schools, and health care"
+    - "Hate-crime protections and enforcement"
+    - "Relationship to border culture war narratives"
+    - "Local ordinances versus statewide standards" 
+  
+  "Campaign finance and ethics":
+    - "Pennslyvania's lax campaign-finance limits and reform proposals"
+    - "Disclosure of dark-money spending and independent expenditures"
+    - "Lobbyist and gift rules for state officials"
+    - "Ethics enforcement and penalities for violations"
+    - "Public-financing or small-donor-matching ideas"   
+
+  "Criminal justice reform":
+    - "Sentencing reform and parole/probation changes"
+    - "Cash bail and pretrial detention debates"
+    - "Reentry support: housing, jobs, and education for returning citizens"
+    - "Juvenille justice policy and diversion programs"
+    - "Addressing racial disparities in arrests and incarceration"  
+  
+  "Rural-urban divide and regional equity":
+    - "Perceived neglect of rural areas vs urban political dominance"
+    - "Access to health care, broadband, and transportation in rural counties"
+    - "Farm policy, dairy and agriculture supports"
+    - "Cultural issues (guns, religion, education) that split regions"
+    - "Targeted economic-development zones for small towns"
+ 
+  "Governance style and bipartisanship":
+    - "Ability of the governor to work with a divided legislature"
+    - "Use of executive orders vs negotiated lawmaking"
+    - "Appointments to courts and key agencies as de-facto policy levers"
+    - "Responsiveness and tranparency of the administration"
+    - "Framing the race as a check on or partner to President Trump"   
+
+  "Pennslyvania's national role in 2026-2028":
+    - "Positioning Pennslyvania as most significant swing state with national stakes"
+    - "Tie-ins to 2026 semiquincentennial (America's 250th anniversary) events and spending"
+    - "Implications for control of the state legislature and U.S. House delegation"
+    - "Shapiro's perceived 2028 presidential prospects vs. GOP efforts to block that path"
+    - "how closely the race aligns with or diverges from presidential-year coalitions"
+  # ...continue for every issue defined in issues_20...
+
+# ======================
+# LLM configuration
+# ======================
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+
+# ======================
+# Optional context packs
+# ======================
+context_glob: "src/PA_governor_updates/context/*.jsonl"
+
+# ======================
+# CBG / precinct-level data configuration
+# scope: "state" means: all block groups for the given state
+# ======================
+cbg_data:
+  path: "data/cbg/block_level_census_voting_us_with_cd.csv"
+  scope: "state"
+  id_col: "block_group"
+  county_col: "county"
+  state_col: "state_postal"
+  shapes_root: "data/shapes/tl_2020_bg"   # optional
+  google_trends_csv: "data/trends/pa_2026_governor_google_trends.csv"

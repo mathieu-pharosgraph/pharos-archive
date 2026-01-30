@@ -1,0 +1,191 @@
+id: nj_2026_senate_gop_primary
+label: NJ 2026 GOP Senate Primary
+state: NJ
+context: In the context of the 2026 Senate race in New Jersey where incumbent Sen.
+  Cory Booker is seeking re-election.  This is the Republican primary for this race.
+candidates:
+- Edward Durr
+- Justin Murphy
+default candidates:
+- Cory Booker
+- Nicholas Carducci
+candidate_parties:
+  Edward Durr: GOP
+  Justin Murphy: GOP
+candidate_photos:
+  Edward Durr: https://whyy.org/wp-content/uploads/2021/11/243762753_249686077165504_5666307478275784113_n-1-768x431.jpg
+  Justin Murphy: https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/JustinMurphy24.jpg
+issues_20:
+- Economy, inflation, cost of living
+- Taxes and property tax relief
+- Housing affordability and cost of rent
+- Healthcare and insurance
+- Jobs, wages, and economic opportunity
+- Infrastructure and transportation
+- Crime, public safety, and gun violence
+- Abortion and reproductive rights
+- K-12 education and parental rights
+- Threats to democracy and elections
+- Energy, utilities, and climate resilience
+- Gun rights and gun regulation
+- Government spending, debt, and budget
+- Immigration and border security
+- Environment, water, and climate resilience
+- LGBTQ+ rights and culture war
+- Voting rights and access
+- Corruption, ethics, and extreism
+- Housing and homelessness services
+- Social Security, Medicare, veterns
+issue_hints:
+  Economy, inflation, cost of living:
+  - Inflation squeezing New Jersey family budgets
+  - Groceries and gas prices in Newark and Jersey City
+  - Utility bills during humid summers
+  - Wage growth lagging high regional costs
+  - Job market in pharma and logistics hubs
+  - Economic pressure on commuters to NYC/Philly
+  Taxes and property tax relief:
+  - Sky-high property taxes driving relocations
+  - Property tax rebates for seniors
+  - Income tax hikes vs. relief proposals
+  - Sales tax on essentials debate
+  - Corporate tax incentives for Amazon
+  - Local millage rate caps
+  Housing affordability and cost of rent:
+  - Rent spikes in Hoboken and Asbury Park
+  - Home prices pricing out millennials
+  - Property insurances post-Sandy storms
+  - Evictions amid tourism economy
+  - Homelessness in urban shelters
+  - Zoning for multifamily transit-oriented
+  Healthcare and insurance:
+  - Healthcare costs burdening working families
+  - Insurance premiums in small businesses
+  - Prescription drugs for aging boomers
+  - Hospital access in rural South Jersey
+  - Mental health post-COVID
+  - Medicaid expansion gaps
+  Jobs, wages, and economic opportunity:
+  - Job creation at ports and pharma plants
+  - Living wages without NYC commuting
+  - Workforce training for clean energy
+  - Small business survival post-inflation
+  - Union protections in construction
+  - Gig economy regulations
+  Infrastructure and transportation:
+  - NJ Transit delays and fare hikes
+  - Gateway tunnel project funding
+  - Road congestion on Turnpike/Garden State
+  - Rural broadband expansion
+  - Bridge repairs post storms
+  - EV chargers along shore routes
+  Crime, public safety, and gun violence:
+  - Carjackings in urban Essex County
+  - Fentanyl overdoses in suburbs
+  - Bail reform reversals
+  - School safety measures
+  - Law enforcement recruitment
+  - Gang violence prevention
+  Abortion and reproductive rights:
+  - Post-Dobbs clinic access protections
+  - Exceptions enforcements
+  - IVF safeguards
+  - Reproductive rights codification
+  - Late-term limits opposition
+  - Travel bans resistance
+  K-12 education and parental rights:
+  - School funding formula reform
+  - Teacher shortages in cities
+  - Curriculum on history/gender
+  - Parents' rights in books/sport
+  - Charter expansions in Camden
+  - Abbott district aid
+  Threats to democracy and elections:
+  - Election integrity in blue strongholds
+  - Voter ID/mail-in rules
+  - Gerrymandering avoidance
+  - Political extremism concerns
+  - Rule of law post national events
+  - Campaign finance reform
+  Energy, utilities, and climate resilience:
+  - PSE&G rate hikes
+  - Offshore wind farm jobs
+  - Grid hardening post-Ida floods
+  - Nuclear plant restarts
+  - Solar incentives expansion
+  - Carbon tax opposition
+  Gun rights and gun regulation:
+  - Assault weapons bans enforcement
+  - Red-flag laws expansion
+  - Concealed carry restrictions
+  - Background checks universal
+  - School safety funding
+  - NRA influence decline
+  Government spending, debt, and budget:
+  - State budget surplus allocation
+  - Pork in Trention spending
+  - Rainy-day fund for recessions
+  - Efficiency in pension systems
+  - Federal matching debates
+  - Deficit from expansions
+  Immigration and border security:
+  - Sanctuary state policies
+  - Asylum seeker services
+  - Work visas for farms/ports
+  - Deportation impacts
+  - Driver's licences for undocumented
+  - ICE cooperation limits
+  Environment, water, and climate resilience:
+  - Superstorm Sandy recovery
+  - Passaic River cleanup
+  - Beach erosion on shore
+  - PFAS in drinking water
+  - Flood insurance costs
+  - Raritan Bay pollution
+  LGBTQ+ rights and culture war:
+  - Gender affirming care access
+  - Bathroom policies opposition
+  - Sports participation rules
+  - DEI in schools/universities
+  - Conversion therapy bans
+  - Pride event protection
+  Voting rights and access:
+  - Automatic voter registration
+  - Early voting expansions
+  - Mail-in ballot security
+  - Polling access in cities
+  - Proof-of-residency rules
+  - Weekend voting
+  Corruption, ethics, and extreism:
+  - Menendez scandal fallout
+  - Ethics reforms in legislature
+  - Lobbyist influence curbing
+  - Campaign finance PAC limits
+  - Stock trading bans
+  - Transparency laws
+  Housing and homelessness services:
+  - Winter shelters in cities
+  - Supportive housing for addicts
+  - Encampments in parks
+  - Zoning density reforms
+  - Mental health response
+  - Eviction protection
+  Social Security, Medicare, veterns:
+  - Social Security solvency
+  - Medicare Advantage gaps
+  - VA access at Picatinny
+  - Pension protections
+  - Veteran housing
+  - Military base funding
+llm:
+  provider: deepseek
+  model: deepseek-chat
+context_glob: src/NJ_senate_updates/context/*.jsonl
+cbg_data:
+  path: data/cbg/block_level_census_voting_us.csv
+  scope: state
+  id_col: block_group
+  state_col: state_postal
+  shapes_root: data/shapes/tl_2020_bg
+  google_trends_csv: nj_2026_senate_google_trends.csv
+base_race_id: nj_2026_senate

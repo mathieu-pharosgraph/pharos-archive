@@ -1,0 +1,187 @@
+id: nc_2026_senate_dem_primary
+label: NC 2026 Democratic Senate Primary
+state: NC
+context: In the context of the 2026 Senate race in North Carolina for the open seat
+  following Sen. Thom Tillis' (R) retirement  This is the Democratic primary for this
+  race.
+candidates:
+- Roy Cooper
+- Wiley Nickel
+default candidates:
+- Roy Cooper
+candidate_parties:
+  Roy Cooper: DEM
+  Wiley Nickel: DEM
+candidate_photos:
+  Roy Cooper: https://en.wikipedia.org/wiki/Roy_Cooper#/media/File:Roy_Cooper_in_November_2023_(cropped2).jpg
+  Wiley Nickel: https://en.wikipedia.org/wiki/Wiley_Nickel#/media/File:Rep._Wiley_Nickel,_118th_Congress_(1).jpg
+issues_20:
+- Economy, inflation, cost of living
+- Healthcare and insurance
+- Jobs, wages, and economic opportunity
+- K-12 education and parental rights
+- Crime, public safety, and gun violence
+- Abortion and reproductive rights
+- Threats to democracy and elections
+- Housing affordability and cost of rent
+- Immigration and border security
+- Energy, utilities, and grid reliability
+- Taxes and property tax relief
+- Environment, water and climate resilience
+- Gun rights and gun regulation
+- Government spending, debt, and budget
+- Voting rights and access
+- Infrastructure and transportation
+- Housing and homelessness services
+- LGBTQ+ rights and culture wars
+- Corruption, ethics, and extremism
+- Race, policing, and civil rights
+issue_hints:
+  Economy, inflation, cost of living:
+  - Inflation impact on North Carolina households
+  - Affordability of groceries and essentials in Raleigh and Charlotte
+  - Rising cost of living in booming suburbs and rural areas
+  - Wage stagnation versus housing and utility costs
+  - Job market in manufacturing, tech, and agriculture
+  - Gas prices for long-haul trucking and commuters
+  - Grocery prices hitting family food budgets
+  - Electricity and utility bills post-storm surges
+  - Economic security for working-class families
+  Healthcare and insurance:
+  - Healthcare costs burdening North Carolina families
+  - Medicaid expansion and rural hospital closures
+  - Insurance premiums and marketplace affordability
+  - Prescription drug prices and access
+  - Mental health services in underserved counties
+  - Coverage gaps after hurricanes and disasters
+  - Co-pays and deductibles limiting doctor visits
+  Jobs, wages, and economic opportunity:
+  - Job creation in Research Triangle and costal ports
+  - Good-paying jobs without college degrees
+  - Wage growth and corporate relocations
+  - Small business support post-pandemic
+  - Union rights and right-to-work debates
+  - Economic growth from film incentives and tourism
+  K-12 education and parental rights:
+  - Public school funding and teacher pay rises
+  - Classroom sizes and teacher shortages
+  - School infrastructure after storm damage
+  - Parents' rights in school policies and books
+  - School vouchers and opportunity scholarships
+  - Charter schools and local control
+  Crime, public safety, and gun violence:
+  - Violent crime spikes in urban Charlotte and Greensboro
+  - Public safety and policing post-reform
+  - Gun violence in cities and rural areas
+  - School shootings and active-shooter drills
+  - Assault weapons and permitless carry laws
+  - Law enforcement recruitment and retention
+  - Bail reform and pretrial detention
+  Abortion and reproductive rights:
+  - State abortion bans and 12-week limits
+  - Exceptions for rape, incest, maternal health
+  - Enforcement of post-Dobbs restrictions
+  - Reproductive health access in rural clinics
+  - Bodily autonomy and IVF protections
+  - Taxpayer funding debates
+  Threats to democracy and elections:
+  - Election integrity after close 2024 races
+  - Voter ID and absentee ballot rules
+  - Mail-in voting security and drop boxes
+  - Gerrymandering and redistricting fights
+  - Political extremism in state legislature
+  - Rule of law post January 6
+  Housing affordability and cost of rent:
+  - Rent hikes in Raleigh-Durham and Asheville
+  - Affordable housing near job hubs
+  - Home insurance rates post-hurricanes
+  - Evictions and tenant protections
+  - Homelessness after storm displacement
+  - Gentrification in mountain and urban areas
+  Immigration and border security:
+  - Illegal immigration impacts on NC agriculture
+  - Border policy effects on local jobs
+  - Deportations and Dreamer protections
+  - Sanctuary policies in cities
+  - Drug trafficking via I-95 corridor
+  Energy, utilities, and grid reliability:
+  - Power outages from hurricanes and storms
+  - Utility rates from Duke Energy dominance
+  - Renewables vs. natural gas debates
+  - Offshore wind and solar incentives
+  - Grid hardening against extreme weather
+  - Pipeline expansions and fracking
+  Taxes and property tax relief:
+  - Property tax caps and homestead exemptions
+  - Income tax cuts or flat tax proposals
+  - Sales tax on groceries and gas
+  - Corporate incentives for Amazon, Apple
+  - Budget surplus allocation
+  Environment, water and climate resilience:
+  - Hurricane recovery and flood insurance
+  - Costal erosion and sea-level rise
+  - Water quality in Neuse and Cape Fear rivers
+  - Drought affecting tobacco and farming
+  - PFAs contamination cleanup
+  - Forest conservations vs. development
+  Gun rights and gun regulation:
+  - Second Amendment and constitutional carry
+  - Background checks and red-flag laws
+  - Assault weapons bans
+  - School safety and arming teachers
+  - NRA influence in NC policies
+  Government spending, debt, and budget:
+  - State budget surplus spending priorities
+  - Pork-barrel waste in legislature
+  - Rainy-day fund for disasters
+  - Deficit from Medicaid expansion
+  - Efficiency in hurricane relief
+  Voting rights and access:
+  - Voter registration drives and purges
+  - Early voting hours and Sundays
+  - Polling places in rural precincts
+  - Proof-of-citizenship requirements
+  - Absentee ballot deadlines
+  Infrastructure and transportation:
+  - I-40/I-95 congestion relief
+  - NC-540 toll road expansions
+  - Rail to Raleigh-Durham airport
+  - Broadband for rural counties
+  - Bridge repairs post-floods
+  - Port of Wilmington dredging
+  Housing and homelessness services:
+  - Storm-displaced shelters and aid
+  - Supportive housing for vets and addicts
+  - Encampments in Raleigh greenways
+  - Zoning for multifamily units
+  - Mental health crisis response
+  LGBTQ+ rights and culture wars:
+  - Gender-affirming care bans for minors
+  - Bathroom bills and sports participation
+  - Drag show restrictions
+  - DEI in universities and schools
+  - Religious liberty exemptions
+  Corruption, ethics, and extremism:
+  - Legislative bribery scandals
+  - Lobbyist influence at Dorothea Dix
+  - Trump loyalty vs. establishment fights
+  - Ethics reforms for gerrymandering
+  - Campaigns finance transparency
+  Race, policing, and civil rights:
+  - Police accountability post-George Floyd
+  - Racial disparities in traffic stops
+  - Confederate statues and history curricula
+  - Voting rights for Black voters
+  - Reparations or equity programs
+llm:
+  provider: deepseek
+  model: deepseek-chat
+context_glob: src/NC_senate_updates/context/*.jsonl
+cbg_data:
+  path: data/cbg/block_level_census_voting_us.csv
+  scope: state
+  id_col: block_group
+  state_col: state_postal
+  shapes_root: data/shapes/tl_2020_bg
+  google_trends_csv: nc_2026_senate_google_trends.csv
+base_race_id: nc_2026_senate

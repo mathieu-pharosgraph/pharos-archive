@@ -1,0 +1,80 @@
+# Each race has:
+# - id: short, filesystem-safe id
+# - label: human label you like seeing in dashboards/logs
+# - state: optional
+# - context: a one-liner injected into prompts (race framing)
+# - candidates: list of candidate display names
+# - issues_20: your canonical 20 issues for Step 0 selection
+# - llm: provider/model names used by your existing llm_clients.generate_response
+# - context_glob: where to find optional context packs (*.jsonl) for (candidate, issue|None)
+
+races:
+  - id: ark_2nd
+    label: "Arkansas 2nd District (2026)"
+    state: "AR"
+    context: "In the context of the upcoming 2026 election for the second congressional district in Arkansas."
+    candidates:
+      - "French Hill"
+      - "Chase McDowell"
+      - "Zack Huffman"
+      - "Chris Jones"
+    issues_20:
+      - "Inflation and Cost of Living"
+      - "Economic Development and Jobs"
+      - "National Debt and Fiscal Responsibility"
+      - "Healthcare Access and Costs"
+      - "Immigration and Border Security"
+      - "Energy Policy and Production"
+      - "Crime and Public Safety"
+      - "Education Policy"
+      - "Agriculture and Rural Development"
+      - "Infrastructure"
+      - "Abortion and Reproductive Rights"
+      - "Gun Rights and Gun Control"
+      - "Veterans' Affairs"
+      - "Social Security and Medicare Solvency"
+      - "Foreign Policy and International Conflict"
+      - "Taxes"
+      - "Election Integrity and Voting Rights"
+      - "Technology and Artificial Intelligence (AI) Regulation"
+      - "Water and Environmental Conservation"
+      - "Political Polarization and Bipartisanship"
+    llm:
+      provider: "deepseek"
+      model: "deepseek-chat"
+    context_glob: "src/Arkansas_2nd_district/*.jsonl"
+
+  - id: nyc_2025_mayor
+    label: "NYC 2025 Mayoral Race"
+    state: "NY"
+    context: "In the context of the NYC 2025 Mayoral race."
+    candidates:
+      - "Eric Adams"
+      - "Andrew Cuomo"
+      - "Jessica Ramos"
+      - "Brad Lander"
+    issues_20:
+      - "Crime and Public Safety"
+      - "Housing Affordability"
+      - "Public Transit and Infrastructure"
+      - "Budget and Fiscal Management"
+      - "Public Health and Hospitals"
+      - "Sanctuary City & Immigration"
+      - "Education Quality and Equity"
+      - "Jobs and Small Business"
+      - "Technology and AI Regulation"
+      - "Climate Resilience and Flooding"
+      - "Homelessness and Social Services"
+      - "Policing Reform and Accountability"
+      - "Sanitation and City Services"
+      - "Taxes"
+      - "Economic Development"
+      - "Environmental Justice"
+      - "Arts and Culture"
+      - "Public Integrity and Corruption"
+      - "Public Space and Parks"
+      - "Civic Participation and Voting"
+    llm:
+      provider: "deepseek"
+      model: "deepseek-chat"
+    context_glob: "src/NYC_mayoral_updates/context/*.jsonl"

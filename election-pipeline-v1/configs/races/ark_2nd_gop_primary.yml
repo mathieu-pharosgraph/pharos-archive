@@ -1,0 +1,247 @@
+id: ark_2nd_gop_primary
+label: AR 2026 GOP Senate Primary
+state: AR
+context: In the context of the upcoming 2026 election for the second congressional
+  district in Arkansas.  This is the Republican primary for this race.
+candidates:
+- French Hill
+- Chase McDowell
+default_candidates:
+- French Hill
+- Chris Jones
+candidate_parties:
+  French Hill: GOP
+  Chase McDowell: GOP
+candidate_photos:
+  French Hill: https://es.wikipedia.org/wiki/French_Hill_(político)#/media/Archivo:Rep._French_Hill_official_photo,_118th_Congress.jpg
+  Chase McDowell: https://example.com/....jpg
+issues_20:
+- Inflation and Cost of Living
+- Economic Development and Jobs
+- National Debt and Fiscal Responsibility
+- Healthcare Access and Costs
+- Immigration and Border Security
+- Energy Policy and Production
+- Crime and Public Safety
+- Education Policy
+- Agriculture and Rural Development
+- Infrastructure
+- Abortion and Reproductive Rights
+- Gun Rights and Gun Control
+- Veterans' Affairs
+- Social Security and Medicare Solvency
+- Foreign Policy and International Conflict
+- Taxes
+- Election Integrity and Voting Rights
+- Technology and Artificial Intelligence (AI) Regulation
+- Water and Environmental Conservation
+- Political Polarization and Bipartisanship
+issue_hints:
+  Inflation and Cost of Living:
+  - inflation
+  - cost of living
+  - grocery prices
+  - gas prices
+  - consumer prices
+  - household budgets
+  - wage growth
+  - supply chain
+  - CPI
+  Economic Development and Jobs:
+  - job creation
+  - small business
+  - workforce training
+  - manufacturing
+  - investment
+  - entrepreneurship
+  - tax incentives
+  - industrial parks
+  - rural jobs
+  National Debt and Fiscal Responsibility:
+  - national debt
+  - deficit
+  - balanced budget
+  - spending cuts
+  - entitlements
+  - budget caps
+  - debt ceiling
+  - waste fraud abuse
+  - PAYGO
+  Healthcare Access and Costs:
+  - premiums
+  - drug prices
+  - price transparency
+  - Medicare
+  - Medicaid
+  - rural hospitals
+  - telehealth
+  - preexisting conditions
+  - provider shortage
+  Immigration and Border Security:
+  - border security
+  - E-Verify
+  - asylum
+  - border wall
+  - visa system
+  - deportation
+  - sanctuary cities
+  - cartels
+  - human trafficking
+  Energy Policy and Production:
+  - oil and gas
+  - natural gas
+  - nuclear
+  - renewables
+  - pipelines
+  - permits
+  - EPA rules
+  - grid reliability
+  - domestic energy
+  Crime and Public Safety:
+  - violent crime
+  - policing
+  - law enforcement
+  - bail reform
+  - prosecution
+  - fentanyl
+  - drug trafficking
+  - community policing
+  - juvenile crime
+  Education Policy:
+  - school choice
+  - charter schools
+  - parents' rights
+  - curriculum
+  - teacher pay
+  - K-12
+  - career and technical
+  - STEM
+  - higher education
+  Agriculture and Rural Development:
+  - farm bill
+  - USDA
+  - crop insurance
+  - ag exports
+  - rural broadband
+  - livestock
+  - farm credit
+  - biofuels
+  - ag research
+  Infrastructure:
+  - roads and bridges
+  - highways
+  - airports
+  - rail
+  - ports
+  - broadband
+  - water systems
+  - IIJA
+  - permits
+  Abortion and Reproductive Rights:
+  - Dobbs
+  - abortion exceptions
+  - women's health
+  - fetal heartbeat
+  - late-term
+  - parental consent
+  - contraception
+  - clinic regulations
+  Gun Rights and Gun Control:
+  - Second Amendment
+  - background checks
+  - red flag laws
+  - assault weapons
+  - concealed carry
+  - school safety
+  - firearm safety
+  - NICS
+  Veterans' Affairs:
+  - VA care
+  - PACT Act
+  - mental health
+  - PTSD
+  - homelessness
+  - benefits backlog
+  - transition to civilian life
+  - TBI
+  Social Security and Medicare Solvency:
+  - trust fund
+  - solvency
+  - entitlement reform
+  - means testing
+  - retirement age
+  - COLA
+  - Part D
+  - fraud prevention
+  Foreign Policy and International Conflict:
+  - NATO
+  - Ukraine
+  - Israel
+  - Indo-Pacific
+  - China
+  - Iran
+  - sanctions
+  - defense spending
+  - alliances
+  Taxes:
+  - tax relief
+  - tax reform
+  - small business taxes
+  - corporate tax
+  - middle-class tax
+  - child tax credit
+  - R&D credit
+  - IRS enforcement
+  - marginal rates
+  Election Integrity and Voting Rights:
+  - voter ID
+  - vote by mail
+  - absentee ballots
+  - audits
+  - HAVA
+  - redistricting
+  - gerrymandering
+  - campaign finance
+  Technology and Artificial Intelligence (AI) Regulation:
+  - AI safety
+  - data privacy
+  - content moderation
+  - Section 230
+  - cybersecurity
+  - chips
+  - semiconductors
+  - misinformation
+  Water and Environmental Conservation:
+  - clean water
+  - watersheds
+  - flood mitigation
+  - drought
+  - wetlands
+  - Arkansas River
+  - water permits
+  - conservation
+  Political Polarization and Bipartisanship:
+  - civility
+  - cross-aisle cooperation
+  - regular order
+  - gridlock
+  - problem solvers
+  - compromise
+  - governance
+llm:
+  provider: deepseek
+  model: deepseek-chat
+context_glob: src/Arkansas_2nd_district/*.jsonl
+cbg_data:
+  path: data/cbg/block_level_census_voting_us.csv
+  scope: cd
+  id_col: block_group
+  county_col: county
+  state_col: state_postal
+  cd_col: cd119
+  cd_value: 2
+  shapes_root: data/shapes/tl_2020_bg
+  google_trends_csv: ark_2nd_google_trends.csv
+default candidates:
+- French Hill
+base_race_id: ark_2nd

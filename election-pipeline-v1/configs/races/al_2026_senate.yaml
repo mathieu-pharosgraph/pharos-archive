@@ -1,0 +1,216 @@
+# Each race has:
+# - id: short, filesystem-safe id
+# - label: human label you like seeing in dashboards/logs
+# - state: optional
+# - context: a one-liner injected into prompts (race framing)
+# - candidates: list of candidate display names
+# - issues_20: your canonical 20 issues for Step 0 selection
+# - llm: provider/model names used by your existing llm_clients.generate_response
+# - context_glob: where to find optional context packs (*.jsonl) for (candidate, issue|None)
+
+id: al_2026_senate
+label:  "AL 2026 Senate Race"
+state: "AL"
+context: "In the context of the 2026 Senate race in Alabama for the open seat after incumbent Sen. Tommy Tuberville opted to run for governor." 
+candidates:
+  -  "Jared Hudson"
+  -  "Steve Marshall"
+  -  "Barry Moore"
+  -  "Morgan Murphy"
+  -  "Jeremy Spratling"
+  -  "Rodney Walker"
+  -  "Dakarai Larriett"
+  -  "Kyle Sweetser"
+  -  "Mark Wheeler II"
+default candidates:
+  -  "Jared Hudson"  # Candidate A default
+  -  "Dakarai Larriett"  # Candidate B default
+candidate_parties:
+  "Jared Hudson":  GOP 
+  "Steve Marshall":  GOP 
+  "Barry Moore":  GOP
+  "Morgan Murphy":  GOP
+  "Jeremy Spratling":  GOP
+  "Rodney Walker":   GOP
+  "Dakarai Larriett":  DEM
+  "Kyle Sweetser":  DEM
+  "Mark Wheeler II":  DEM 
+candidate_photos:
+  "Jared Hudson":  "https://cloudfront-us-east-1.images.arcpublishing.com/advancelocal/NBFZSZRFTBCO5GGEYUL4WQKDPY.JPG" 
+  "Steve Marshall":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Steve_MarshallAG.jpg"
+  "Barry Moore":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Barry-Moore.jpg"
+  "Morgan Murphy":  "https://www.alreporter.com/wp-content/uploads/2025/09/morgan-murphy-e1758599307368.jpeg.webp"
+  "Jeremy Spratling":  "https://media.bizj.us/view/img/12951285/jeremy-spratling*320xx2693-4032-323-0.jpg"
+  "Rodney Walker":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/rwalker.jpeg"
+  "Darkarai Larriett":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Dakarai_Larriett_20250520_043429.jpeg"
+  "Kyle Sweetser":  "https://aldailynews.com/wp-content/cache/thumbnails/kyle-sweetser-e1764105447382-830x490-c.jpg"
+  "Mark Wheeler II":  "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Mark_Wheeler_20250204_044605.jpg"
+polymarket:
+  dem_primary_event_url: "https://polymarket.com/event/alabama-democratic-senate-primary-winner"
+  gop_primary_event_url: "https://polymarket.com/event/alabama-republican-senate-primary-winner"
+kalshi:
+issues_20:
+  -  "Economy, inflation, cost of living"
+  -  "Immigration and border security"
+  -  "Crime, public safety, and gun violence"
+  -  "Jobs, wages, and economic opportunity"
+  -  "Abortion and reproductive rights"
+  -  "Healthcare and insurance"
+  -  "Taxes and property tax relief"
+  -  "K-12 education and parental rights"
+  -  "Energy, oil & gas, and grid reliability"
+  -  "Gun rights and gun regulation"
+  -  "Government spending, debt, and budget"
+  -  "Threats to democracy and elections"
+  -  "Environment, water, and climate resilience"
+  -  "LGBTQ+ rights and culture wars"
+  -  "Voting rights and access"
+  -  "Infrastructure and transportation"
+  -  "Corruption, ethics, and extremism"
+  -  "Housing and homelessness services"
+  -  "Social Security, Medicare, veterns"
+issue_hints: 
+   "Economy, inflation, cost of living":
+     -  "Inflation hitting Alabama working families"
+     -  "Groceries and gas prices in Birmingham and Mobile"
+     -  "Utility bills during hot summers"
+     -  "Wage growth in manufacturing and ports"
+     -  "Job market in aerospace and auto plants"
+     -  "Economic security for rural households"
+   "Immigration and border security":
+     -  "Southern border crisis impacting Alabama"
+     -  "Illegal immigration and job competition"
+     -  "Cartels and drug trafficking via I-10"
+     -  "Deportations protecting local workers"
+     -  "Sanctuary policies in cities"
+     -  "Border wall funding priorities"
+   "Crime, public safety, and gun violence":
+     -  "Violent crime in Birmingham neighborhoods"
+     -  "Fentanyl overdoses ravaging small towns"
+     -  "Law enforcement support and recruitment"
+     -  "Bail reform and repeat offenders"
+     -  "School safety measures"
+     -  "Second Amendment protections"
+   "Jobs, wages, and economic opportunity":
+     - "Job creation at Huntsville rocket plants"
+     -  "Living wages without college degrees"
+     -  "Workforce training for shipbuilding"
+     -  "Small business tax relief"
+     -  "Union-free right-to-work state"
+     -  "Tourism and beach economy growth"
+   "Abortion and reproductive rights":
+     -  "State abortion bans post-Dobbs"
+     -  "Exceptions for rape,incest, health"
+     -  "IVF protections for families"
+     -  "Late-term abortion restrictions"
+     -  "Taxpayer funding bans"
+     -  "Parental consent laws"
+   "Healthcare and insurance": 
+     -  "Healthcare costs for rural Alabamans"
+     -  "Rural hospital closures in Black Belt"
+     -  "Prescription drugs for seniors"
+     -  "Mental health amid opioid crisis"
+     -  "Medicaid work requirements"
+     -  "Co-pays blocking doctor visits"
+   "Taxes and property tax relief":
+     -  "Property tax caps for homeowners"
+     -  "No state income tax preservation"
+     -  "Sales tax rebates for groceries"
+     -  "Business incentives for Boeing, Mazda"
+     -  "Local millage rate controls"
+     -  "Corporate franchise tax reform"
+   "K-12 education and parental rights":
+     -  "School choice and vouchers expansion"
+     -  "Teacher pay and classroom funding"
+     -  "Curriculum on history and gender"
+     -  "Parents' rights in books and sport"
+     -  "Charter schools in urban areas"
+     -  "infrastructure for rural schools"
+   "Energy, oil & gas, and grid reliability":
+     -  "Natural gas production in Black Warrior Basin"
+     -  "Utility rates from Alabama Power"
+     -  "Grid hardening post-hurricanes"
+     -  "Offshore oil drilling Gulf Coast"
+     -  "Renewables vs. fossil fuels debate"
+     -  "Pipeline infrastructure expansion" 
+   "Gun rights and gun regulation":
+     -  "Constitutional carry expansions"
+     -  "Second Amendment sanctuary counties"
+     -  "Background checks loopholes"
+     -  "Assault weapons protections"
+     -  "Red-flag law opposition"
+     -  "Hunting culture preservation"
+   "Government spending, debt, and budget":
+     -  "State budget surplus allocation"
+     -  "Waste cuts in Montgomery pork"
+     -  "Rainy-day fund for disasters"
+     -  "Efficiency in welfare programs"
+     -  "Federal overreach resistance"
+     -  "Deficit-free budgeting"
+   "Threats to democracy and elections":
+     -  "Election integrity and voter ID"
+     -  "Absentee ballot security"
+     -  "Gerrymandering reform debates"
+     -  "Political extremism concerns"
+     -  "Rule of law enforcement"
+     -  "Mail-in voting restrictions"
+   "Environment, water, and climate resilience":
+     -  "Gulf Coast beach erosion"
+     -  "Mobile Bay water quality"
+     -  "Hurricane recovery fund"
+     -  "Droughts hitting peanut farmers"
+     -  "Coal ash cleanup sites"
+     -  "PFAS contamination fears"
+   "LGBTQ+ rights and culture wars":
+     -  "Gender care bans for minors"
+     -  "Bathroom bills enforcement"
+     -  "Sports participation rules"
+     -  "DEI bans in schools and government"
+     -  "Religious liberty protections"
+     -  "Drag show restrictions"
+   "Voting rights and access":
+     -  "Voter ID requirements strengthening"
+     -  "Registration purges accuracy"
+     -  "Early voting hours expansions"
+     -  "Absentee request deadlines"
+     -  "Polling access in rural precincts"
+     -  "Proof-of-citizenship checks"
+   "Infrastructure and transportation":
+     -  "I-10/I-65 bridge repairs"
+     -  "Rural broadband for farms"
+     -  "Mobile port dredging expansion"
+     -  "High-speed rail to Atlanta"
+     -  "EV chargers along Gulf Coast"
+     -  "Airport upgrades at BHM"
+   "Corruption, ethics, and extremism":
+     -  "Ethics reforms post-Ivey scandals"
+     -  "Lobbyist influence curbing"
+     -  "Campaign finance transparency"
+     -  "Trump loyality vs. establishment"
+     -  "Special prosecutor accountability"
+     -  "Bribery prevention laws"
+   "Housing and homelessness services":
+     -  "Storm-displaced shelters"
+     -  "Supportive housing for vets"
+     -  "Encampments in Birmingham parks"
+     -  "Mental health crisis response"
+     -  "Zoning for tiny homes"
+     -  "Eviction prevention aid"
+   "Social Security, Medicare, veterns":
+     -  "Social Security Solvency"
+     -  "Medicare gaps in rural clinics"
+     -  "VA access at Maxwell AFB"
+     -  "Pension protections for teachers"
+     -  "Military base funding"
+     -  "Vetern job training"
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+context_glob:  "src/AL_senate_updates/context/*.jsonl"
+cbg_data:
+  path:  "data/cbg/block_level_census_voting_us.csv"
+  scope:  "state"
+  id_col:  "block_group"
+  state_col:  "state_postal"
+  shapes_root:  "data/shapes/tl_2020_bg"   #  optional;  default  if  omitted
+  google_trends_csv:  "AL_2026_senate_google_trends.csv" 

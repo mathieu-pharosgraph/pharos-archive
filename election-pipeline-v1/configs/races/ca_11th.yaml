@@ -1,0 +1,256 @@
+# Each race has:
+# - id: short, filesystem-safe id
+# - label: human label you like seeing in dashboards/logs
+# - state: optional
+# - context: a one-liner injected into prompts (race framing)
+# - candidates: list of candidate display names
+# - issues_20: your canonical 20 issues for Step 0 selection
+# - llm: provider/model names used by your existing llm_clients.generate_response
+# - context_glob: where to find optional context packs (*.jsonl) for (candidate, issue|None)
+
+id: ca_11th
+label:  "CA 11th District (2026)"
+state: "CA"
+context: "In the context of the 2026 House of Representatives race for California's eleventh congressional district being vacated by Nancy Pelosi." 
+candidates:
+  -  "Cole Bettles"
+  -  "Saikat Chakrabarti"
+  -  "Connie Chan"
+  -  "Omed Hamid"
+  -  "Darren Helton"
+  -  "Daniel Wheeler"
+  -  "Scott Wiener"
+  -  "Jingchao Xion"
+  -  "David Ganezer"
+default candidates:
+  -  "Scott Wiener"  # Candidate A default
+  -  "David Ganezer"  # Candidate B default
+candidate_parties:
+  "Cole Bettles":  DEM 
+  "Saikat Chakrabarti":  DEM 
+  "Connie Chan":  DEM
+  "Darren Helton":  DEM
+  "Daniel Wheeler":  DEM
+  "Scott Wiener":  DEM
+  "Jingchao Xion":  DEM
+  "David Ganezer":  GOP
+candidate_photos: 
+  "Cole Bettles":  ""
+  "Saikat Chakrabarti":  "https://www.saikat.us/_next/image" 
+  "Connie Chan":  "https://run.imgix.net/53e59a3a-ff97-4c43-aa89-78d37131906f/1216dfcf-2331-455e-b64d-6915c2e1b641/1216dfcf-2331-455e-b64d-6915c2e1b641.png"
+  "Darren Helton":  "https://cdn.prod.website-files.com/67ff0d1ae2c2de29d7bb7c55/690a91f9f46dcf5bad93b8c7_helton-halfie-2025.jpg"
+  "Daniel Wheeler":  "https://i0.wp.com/danwheeler.vote/wp-content/uploads/2025/12/IMG_4799-rotated.jpeg"
+  "Scott Wiener":  "https://cdn.prod.website-files.com/66232e42420708fcbd70a3a4/66232e42420708fcbd70a3c2_CastroStPort-5-web.jpg"
+  "Jingchao Xion":  "https://sfbah.carrd.co/assets/images/image01.jpg"
+  "David Ganezer":  ""
+polymarket:
+  dem_primary_event_url: "https://polymarket.com/event/who-will-place-first-in-the-primary-for-nancy-pelosis-congressional-seat-ca-11" #rep primary missing from polymarket
+kalshi: 
+  dem_primary_event_url: "https://kalshi.com/markets/kxca11primary/ca11-primary/kxca11primary-26" #rep primary missing from kalshi
+issues_20:
+   - "Housing Affordability and Federal Housing Policy"
+   - "Civil Liberties, Federal Troop Deployments, and Militarization of Enforcement"
+   - "Immigration Enforcement, ICE Raids, and Due Process Protections"
+   - "Government Accountability, Oversight, and Abuse of Power"
+   - "Democracy, Rule of Law, and Election Protection"
+   - "Public Safety, Drug Trafficking, and Federal Enforcement"
+   - "Mental Health and Substance Use Treatment Policy"
+   - "Homelessness, Behavioral Health, and Federal Funding"
+   - "Healthcare Access, Costs, and Public Health Preparedness"
+   - "Cost of Living and Household Affordability"
+   - "Technology, Artificial Intelligence, and Data Privacy Regulation"
+   - "Climate Change, Climate Resilience, and Disaster Preparedness"
+   - "Civil Rights Enforcement (including LGBTQ+ Rights)"
+   - "Abortion and Reproductive Rights (Federal Protections)"
+   - "Gun Violence Prevention and Firearms Regulation"
+   - "Federal Transportation and Transit Funding"
+   - "Economic Inequality, Wages, and Worker Protections"
+   - "Federal Budget Priorities and Spending Oversight"
+   - "Education Funding, Student Debt, and Workforce Development"
+   - "National Security and Domestic Extremism"
+   - "Foreign Policy, Human Rights, and International Conflict"
+   - "Ethics, Corruption, and Congressional Accountability"
+   - "Small Business Support and Federal Economic Programs"
+   - "Immigration Reform and Humanitarian Pathways"
+issue_hints: 
+   "Housing Affordability and Federal Housing Policy":
+    - "federal housing funding"
+    - "HUD programs"
+    - "LIHTC"
+    - "housing supply incentives"
+    - "zoning reform incentives"
+    - "housing vouchers"
+   "Civil Liberties, Federal Troop Deployments, and Militarization of Enforcement":
+    - "federal troop deployment"
+    - "National Guard use"
+    - "militarization of law enforcement"
+    - "civil liberties violations"
+    - "protest suppression"
+    - "Posse Comitatus"
+   "Immigration Enforcement, ICE Raids, and Due Process Protections":
+    - "ICE raids"
+    - "immigration enforcement"
+    - "due process rights"
+    - "detention conditions"
+    - "family separation"
+    - "asylum protections"
+   "Government Accountability, Oversight, and Abuse of Power":
+    - "congressional oversight"
+    - "abuse of power"
+    - "weaponization of DOJ"
+    - "executive overreach"
+    - "whistleblower protections"
+    - "checks and balances"
+   "Democracy, Rule of Law, and Election Protection":
+    - "election interference"
+    - "rule of law"
+    - "democratic institutions"
+    - "election subversion"
+    - "peaceful transfer of power"
+    - "authoritarianism"
+   "Public Safety, Drug Trafficking, and Federal Enforcement":
+    - "drug trafficking networks"
+    - "federal law enforcement"
+    - "fentanyl supply chains"
+    - "interstate crime"
+    - "DOJ enforcement"
+    - "organized crime"
+   "Mental Health and Substance Use Treatment Policy":
+    - "mental health funding"
+    - "behavioral health policy"
+    - "treatment access"
+    - "Medicaid behavioral health"
+    - "crisis intervention"
+    - "substance use treatment"
+   "Homelessness, Behavioral Health, and Federal Funding":
+    - "federal homelessness grants"
+    - "HUD homelessness programs"
+    - "supportive housing funding"
+    - "behavioral health services"
+    - "continuum of care"
+    - "housing first policy"
+   "Healthcare Access, Costs, and Public Health Preparedness":
+    - "healthcare affordability"
+    - "ACA protections"
+    - "Medicare policy"
+    - "drug pricing reform"
+    - "pandemic preparedness"
+    - "public health funding"
+   "Cost of Living and Household Affordability":
+    - "everyday expenses"
+    - "childcare costs"
+    - "consumer prices"
+    - "utility costs"
+    - "wage stagnation"
+    - "affordability crisis"
+   "Technology, Artificial Intelligence, and Data Privacy Regulation":
+    - "AI regulation"
+    - "data privacy"
+    - "algorithm accountability"
+    - "surveillance technology"
+    - "platform regulation"
+    - "tech oversight"
+   "Climate Change, Climate Resilience, and Disaster Preparedness":
+    - "climate legislation"
+    - "disaster preparedness"
+    - "climate adaptation funding"
+    - "emissions reduction"
+    - "resilience infrastructure"
+    - "federal climate policy"
+   "Civil Rights Enforcement (including LGBTQ+ Rights)":
+    - "civil rights enforcement"
+    - "LGBTQ+ protections"
+    - "anti-discrimination law"
+    - "Title IX"
+    - "federal civil rights law"
+    - "equal protection"
+   "Abortion and Reproductive Rights (Federal Protections)":
+    - "federal abortion protections"
+    - "reproductive freedom"
+    - "codifying Roe"
+    - "national abortion ban"
+    - "women's healthcare rights"
+    - "Dobbs response"
+   "Gun Violence Prevention and Firearms Regulation":
+    - "gun violence prevention"
+    - "assault weapons ban"
+    - "background checks"
+    - "firearms regulation"
+    - "gun safety laws"
+    - "federal gun policy"
+   "Federal Transportation and Transit Funding":
+    - "transit funding"
+    - "federal transportation grants"
+    - "public transit investment"
+    - "infrastructure bills"
+    - "rail and transit systems"
+    - "transportation reauthorization"
+   "Economic Inequality, Wages, and Worker Protections":
+    - "income inequality"
+    - "worker protections"
+    - "minimum wage policy"
+    - "labor standards"
+    - "collective bargaining"
+    - "economic justice"
+   "Federal Budget Priorities and Spending Oversight":
+    - "federal budget"
+    - "appropriations"
+    - "spending oversight"
+    - "budget priorities"
+    - "deficit spending"
+    - "fiscal accountability"
+   "Education Funding, Student Debt, and Workforce Development":
+    - "student loan debt"
+    - "education funding"
+    - "Pell grants"
+    - "workforce training"
+    - "higher education policy"
+    - "loan forgiveness"
+   "National Security and Domestic Extremism":
+    - "domestic extremism"
+    - "national security threats"
+    - "political violence"
+    - "counterterrorism"
+    - "homeland security"
+    - "radicalization"
+   "Foreign Policy, Human Rights, and International Conflict":
+    - "human rights policy"
+    - "foreign conflicts"
+    - "diplomacy"
+    - "international law"
+    - "military aid"
+    - "global alliances"
+   "Ethics, Corruption, and Congressional Accountability":
+    - "ethics reform"
+    - "corruption investigations"
+    - "financial disclosures"
+    - "insider trading bans"
+    - "campaign finance reform"
+    - "congressional ethics"
+   "Small Business Support and Federal Economic Programs":
+    - "small business loans"
+    - "SBA programs"
+    - "federal economic relief"
+    - "entrepreneurship support"
+    - "business tax credits"
+    - "startup funding"
+   "Immigration Reform and Humanitarian Pathways":
+    - "immigration reform"
+    - "pathway to citizenship"
+    - "refugee admissions"
+    - "humanitarian parole"
+    - "DACA protections"
+    - "asylum reform"
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+context_glob:  "src/CA_11th_updates/context/*.jsonl"
+cbg_data:
+  path:  "data/cbg/block_level_census_voting_us.csv"
+  scope:  "cd"
+  id_col:  "block_group"
+  state_col:  "state_postal"
+  cd_col: "cd119"
+  cd_value: 11
+  shapes_root:  "data/shapes/tl_2020_bg"   #  optional;  default  if  omitted
+  google_trends_csv:  "ca_11th_2026_cd_google_trends.csv" 

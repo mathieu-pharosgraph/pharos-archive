@@ -1,0 +1,246 @@
+# ======================
+# Basic race metadata
+# ======================
+id: ga_2026_governor
+label: "GA 2026 GOVERNOR Race"
+state: "GA"
+context: "In the context of the GA 2026 Governor race is an open contest due to term limits for incumbent Brian Kemp (GOP)."
+# ======================
+# Candidates
+# ======================
+candidates:
+  - "Burt Jones"
+  - "Chris Carr"
+  - "Brand Raffensperger"
+  - "Keisha Lance Bottoms"
+  - "Jason Esteves"
+  - "Michael Thurmond"
+  - "Olujimi Brown"
+  - "Derrick Jackson"
+  - "Geoff Duncan"
+    
+default_candidates:
+  - "Burt Jones" #Candidate A default
+  - "Keisha Lance Bottoms" #Candidate B default
+candidate_parties:
+  - "Burt Jones": GOP
+  - "Chris Carr": GOP
+  - "Brad Raffensperger": GOP
+  - "Keisha Lance Bottoms": DEM
+  - "Jason Esteves": DEM
+  - "Michael Thurmond": DEM
+  - "Olujimi Brown": DEM
+  - "Geoff Duncan": DEM
+
+candidate_photos:
+  - "Burt Jones": "https://gfagrow.org/annualconference/wp-content/uploads/sites/4/2022/07/burt-jones.jpg"
+  - "Chris Carr": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRlnljRTsHd-dG7tZdmETpktVqBzOtl5tCDx8Va3YQ56En13n1h2nyE1LRi1WPlQYrIO57B_0jtfoeHj3U"
+  - "Brad Raffensperger": "https://cdn2.atlantamagazine.com/wp-content/uploads/sites/4/2018/10/bradraffensperger_courtesy-600x787.jpg"
+  - "Keisha Lance Bottoms": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSNFfE1GJG-un96IwDBD4AjDEx4O3ZeRM3bpt6Mn3ZN2jNorN7bkrz831VV5ZZlJkGRP909bhxU1S1n7WY"
+  - "Jason Esteves": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvNyWgB5PpJWBDuTGvgeIzcaolAVOzFpAq6IDSOeMS_c4TVEcerBMahT2cv45Hnunpwmes3m8BOvFPB1V7EnTHBORPp64fYV9QRK4PdA&s=10"
+  - "Michael Thurmond": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSsWwnReNWfTb4zL9zXd3AxaKJONgXuWObP58YYaW3w2sQpvsoTXQSUOkyrmWjtLA2hVmg6Ry1Xer6e9tPi0J2o9XlCPwZhA8h9UUfTcQ&s=10"
+  - "Olujimi Brown": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSsWwnReNWfTb4zL9zXd3AxaKJONgXuWObP58YYaW3w2sQpvsoTXQSUOkyrmWjtLA2hVmg6Ry1Xer6e9tPi0J2o9XlCPwZhA8h9UUfTcQ&s=10"
+  - "Geoff Duncan": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSsWwnReNWfTb4zL9zXd3AxaKJONgXuWObP58YYaW3w2sQpvsoTXQSUOkyrmWjtLA2hVmg6Ry1Xer6e9tPi0J2o9XlCPwZhA8h9UUfTcQ&s=10"
+
+polymarket:
+  
+  dem_primary_event_url: "https://polymarket.com/event/georgia-governor-democratic-primary-winner"  
+  gop_primary_event_url: "https://polymarket.com/event/pennsylvania-governor-republican-primary-winner"
+ 
+kalshi:
+  gop_primary_market_url: "https://kalshi.com/markets/kxgovganomr/georgia-governor-republican-nominee/kxgovganomr-26"
+# ======================
+# Issues (pick ~20 canonical issues for this race)
+# ======================
+issues_20:
+  - "Economy and jobs"
+  - "Taxes and state budget"
+  - "Housing affordability"
+  - "Health care access"
+  - "Education funding"
+  - "Crime and public safety"
+  - "Immigration"
+  - "Abortion and Reproductive Rights"
+  - "Infrastructure and transportation"
+  - "Workforce and labor"
+  - "Energy and Environment"
+  - "Child care and family supports"
+  - "Criminal justice reform"
+  - "Rural Development"
+  - "Election integrity"
+  - "Social Security and seniors"
+  - "Business climate"
+  - "Water and agriculture"
+  - "Civil rights and voting"
+  - "National alignment"
+  # If you include more than 20, be aware that some scripts may only use the first 20.
+# ======================
+# Issue hints
+# IMPORTANT: keys must exactly match items from issues_20 above
+# ======================
+issue_hints:
+  "Economy and jobs":
+    - "Inflation, cost of living, and wage stagnation amid strong GDP growth"
+    - "Employment expansion, especially in manufacturing and logistics hubs"
+    - "Business incentives and attracting investment from tech/film sectors"
+    - "Unemployment disparities in rural vs. metro areas"
+    - "balancing growth with worker protections and training"
+    
+  "Taxes and state budget":
+    - "Eliminating or cutting state income tax (GOP priority like Jones)"
+    - "Property and sales tax relief for families and seniors"
+    - "Corporate tax breaks vs. accountability for job creation"
+    - "Fiscal conservatism amid rising spending pressures"
+    - "Redirecting funds from tax cuts or services"
+  
+  "Housing affordability":
+    - "Rising rents and home prices in Atlanta suburbs and cities"
+    - "Rental assistance, standards, and zoning reforms"
+    - "Expanding affordable housing funds and homeownership aid"
+    - "Homelessness growth in metro areas despite slowdowns"
+    - "Rural housing shortages tied to job migration"
+
+  "Health care access":
+    - "Medicaid expansion (universal Dem position, GOP opposition)"
+    - "Rural hospital closures and coverage gaps"
+    - "Reproductive health, including abortion post-Dobbs"
+    - "Mental health and addiction services"
+    - "Insurance affordability and provider shortages"
+
+  "Education funding":
+    - "Fully funding public K-12 schools and teacher pay rises"
+    - "Free community college and technical training"
+    - "School vouchers and charter expansion debates"
+    - "Addressing achievement gaps in low-income districts"
+    - "Curriculum fights over history and social issues"
+ 
+  "Crime and public safety":
+    - "Violent and property crime spikes in cities like Atlanta"
+    - "Policing resources, prosecution, and bail reform"
+    - "Gang activity and fentanyl trafficking"
+    - "Community prevention vs. tough-on-crime stances"
+    - "Gun violence in urban and suburban areas"   
+
+  "Immigration":
+    - "State response to federal border policies and enforcement"
+    - "Impacts on workforce (14% immigrant labor force)"
+    - "Services for immigrants in agriculture and construction"
+    - "sanctuary policies vs. cooperation with ICE"
+    - "Ties to economic growth arguments" 
+   
+  "Abortion and Reproductive Rights":
+    - "Protecting access after state's six week ban"
+    - "Ballot measures or legislative overrides"
+    - "Exceptions for rape, incest, health risks"
+    - "Rural access barriers and travel burdens"
+    - "Gender gap in voter salience" 
+     
+  "Infrastructure and transportation":
+    - "Road/bridge repairs and MARTA funding in Atlanta"
+    - "Broadband rollout to rural counties"
+    - "EV charging and airport/port expansions"
+    - "Freight logistics for economic hubs"
+    - "Federal funds allocation debates"
+      
+  "Workforce and labor":
+    - "Livable wages, minimum wage hikes"
+    - "Paid family/sick leave expansions"
+    - "Gig worker classifications and protections"
+    - "Union rights in growing sectors"
+    - "Reentry programs for formerly incarcerated" 
+       
+  "Energy and Environment":
+    - "Natural gas, renewables, and data-center power demands"
+    - "Coastal erosion and flood risks from climate change"
+    - "Clean energy incentives vs. fossil fuel jobs"
+    - "Water rights and Atlanta supply disputes"
+    - "Industrial pollution in legacy sites"
+     
+  "Child care and family supports":
+    - "Child-care shortages and provider wages"
+    - "Subsidies for working families"
+    - "Early education investments"
+    - "Elder care and caregiver supports"
+    - "Work-family balance policies"
+     
+  "Criminal justice reform":
+    - "Cash bail and pretrial dention changes"
+    - "Sentencing and parole reforms"
+    - "Racial disparities in policing/incarceration"
+    - "Juvenile justice and diversion"
+    - "Reentry housing and employment"   
+     
+  "Rural Development":
+    - "Economic diversification beyond agriculture"
+    - "Health/education access in small towns"
+    - "Farm supports and broadband"
+    - "Population decline and youth outmigration"
+    - "Cultural preservation vs. growth" 
+   
+  "Election integrity":
+    - "Voter ID, mail voting, and drop boxes"
+    - "Raffensperger's role in 2020 certification"
+    - "Partisan vs. nonpartisan administration"
+    - "Redistricting and fair maps fights"
+    - "National influence from Trump allies" 
+  
+  "Social Security and seniors":
+    - "Data breaches and benefit access issues"
+    - "Rural office closures and backlogs"
+    - "Pension protections for state workers"
+    - "Long-term care affordabilty"
+    - "Fraud prevention measures"   
+
+  "Business climate":
+    - "Tax incentives for film, tech, EV plants"
+    - "Regulatory relief for small businesses"
+    - "Workforce development partnerships"
+    - "Trade and port expansions"
+    - "Competition with neighboring states"  
+  
+  "Water and agriculture":
+    - "Interstate water compacts with neighbors"
+    - "Drought resilience and irrigation"
+    - "Poultry/farm subsidies and regulations"
+    - "Food supply chain vulnerabilities"
+    - "Urban sprawl impacts on farmland"
+ 
+  "Civil rights and voting":
+    - "Non-discrimination in employment/housing"
+    - "Felony disenfranchisement restoration"
+    - "LGBTQ+ protections and youth issues"
+    - "Hate crime responses"
+    - "Ties to federal voting rights acts"   
+
+  "National alignment":
+    - "Stance toward President Trump and GOP policies"
+    - "Georgia's swing state influence on 2028"
+    - "Bipartisan vs partisan loyalty"
+    - "Federal funding fights (infrastructure, disaster aid)"
+    - "Kemp legacy: anti-Trump resiliance or MAGA shift"
+  # ...continue for every issue defined in issues_20...
+
+# ======================
+# LLM configuration
+# ======================
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+
+# ======================
+# Optional context packs
+# ======================
+context_glob: "src/GA_governor_updates/context/*.jsonl"
+
+# ======================
+# CBG / precinct-level data configuration
+# scope: "state" means: all block groups for the given state
+# ======================
+cbg_data:
+  path: "data/cbg/block_level_census_voting_us_with_cd.csv"
+  scope: "state"
+  id_col: "block_group"
+  county_col: "county"
+  state_col: "state_postal"
+  shapes_root: "data/shapes/tl_2020_bg"   # optional
+  google_trends_csv: "data/trends/ga_2026_governor_google_trends.csv"
